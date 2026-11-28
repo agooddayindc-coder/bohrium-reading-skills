@@ -1,0 +1,25 @@
+{
+  "notice": "Synthetic teaching examples only; not an evaluation case or a complete work-file schema. Claims remain attributable to the provided sentences, not independently verified scientific facts.",
+  "examples": [
+    {"id":"S01","source":"The assay tested 20 samples from pigs.","claim":"The assay tested 20 samples from pigs.","lesson":"Keep sample count and population."},
+    {"id":"S02","source":"Of 20 samples from pigs, 4 tested positive.","claim":"Four of the 20 pig samples tested positive.","lesson":"Keep the denominator; a positive proportion is not a population prevalence."},
+    {"id":"S03","source":"In cultured cells, treatment A increased signal X compared with control.","claim":"In cultured cells, treatment A increased signal X compared with control.","lesson":"Carry setting and comparator."},
+    {"id":"S04","source":"In cultured cells, treatment A increased X and decreased Y compared with control.","claim":"In cultured cells, treatment A increased X compared with control.","lesson":"Split distinct outcomes and retain their shared comparator."},
+    {"id":"S05","source":"In cultured cells, treatment A increased X and decreased Y compared with control.","claim":"In cultured cells, treatment A decreased Y compared with control.","lesson":"Do not reverse the direction of the second outcome."},
+    {"id":"S06","source":"Marker X was associated with outcome Y in this observational cohort.","claim":"Marker X was associated with outcome Y in this observational cohort.","lesson":"Association is not causation."},
+    {"id":"S07","source":"No association between X and Y was detected in the cohort.","claim":"No association between X and Y was detected in the cohort.","lesson":"Preserve negation and the study context."},
+    {"id":"S08","source":"There was no statistically significant difference between groups at day 7.","claim":"At day 7, the reported group difference was not statistically significant.","lesson":"Do not rewrite a nonsignificant test as proof of equivalence."},
+    {"id":"S09","source":"Among treated mice, median survival was 12 days; controls had a median of 8 days.","claim":"In the treated mice, median survival was 12 days.","lesson":"Keep the measure, population and treatment group."},
+    {"id":"S10","source":"Among treated mice, median survival was 12 days; controls had a median of 8 days.","claim":"In the control mice, median survival was 8 days.","lesson":"Do not assign a value to the wrong group."},
+    {"id":"S11","source":"The risk fell from 10% to 8% over one year in the observed group.","claim":"The observed group's risk fell from 10% to 8% over one year.","lesson":"Keep both time and baseline; distinguish percentage points from relative change."},
+    {"id":"S12","source":"The test detected RNA A in 3 of 12 specimens.","claim":"RNA A was detected in 3 of 12 specimens.","lesson":"The count pertains to specimens, not animals or patients unless stated."},
+    {"id":"S13","source":"The detection limit was 100 copies per reaction under the reported conditions.","claim":"Under the reported conditions, the detection limit was 100 copies per reaction.","lesson":"A detection limit is not clinical sensitivity or accuracy."},
+    {"id":"S14","source":"Method A and method B agreed in 95 of 100 samples.","claim":"Methods A and B agreed in 95 of 100 samples.","lesson":"Agreement does not establish accuracy against a gold standard."},
+    {"id":"S15","source":"At 4 °C, the mixture was stored for 24 hours.","claim":"The mixture was stored at 4 °C for 24 hours.","lesson":"Do not omit time or temperature from a protocol condition."},
+    {"id":"S16","source":"In experiment 1 the mean was 2.1 mg; in experiment 2 it was 3.4 mg.","claim":"The reported mean in experiment 1 was 2.1 mg.","lesson":"Keep the experiment-to-value mapping."},
+    {"id":"S17","source":"In experiment 1 the mean was 2.1 mg; in experiment 2 it was 3.4 mg.","claim":"The reported mean in experiment 2 was 3.4 mg.","lesson":"Separate independently verifiable measurements."},
+    {"id":"S18","source":"The authors did not test the method against virus Z.","claim":"The authors did not test the method against virus Z.","lesson":"Record a stated limitation without inferring the test's result for Z."},
+    {"id":"S19","source":"The authors propose that X may influence Y, but the mechanism remains unknown.","claim":"The authors propose that X may influence Y; the mechanism remains unknown.","lesson":"Preserve proposal and uncertainty; do not upgrade to an observed causal mechanism."},
+    {"id":"S20","source":"A result appears in a figure whose image is unreadable; the caption only names the experimental groups.","claim":"The numerical result cannot be verified from the available caption alone.","lesson":"Mark figure-only results unavailable until the visual data are inspected."}
+  ]
+}
