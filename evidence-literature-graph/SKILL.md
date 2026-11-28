@@ -49,3 +49,22 @@ Execute at least three relevant actual queries, unless the case explicitly requi
 `check-export` produces structured graph JSON, node/edge CSV, GraphML, and audit JSON. GraphML retains distinct parallel directed edges and their evidence as JSON attributes, and marks whether each was eligible for traversal. Validate with an available graph parser if practical. For incremental updates, prepare a patch using the documented `add_sources`, `add_nodes`, `add_edges`, and `attach_mentions` operations, then run `graph_workflow.py update BASE.json PATCH.json --map ... --out NEW.json`. This is append-only: existing IDs are not changed, cross-source sample instances cannot be merged, and a reason is mandatory to attach a new mention. Keep prior files and record non-merges/conflicts; do not overwrite an input. Finally adapt graph, source locations, query results, statuses and uncertainty to the actual output contract.
 
 The approach borrows RDF/graph export ideas from [document-to-kg-skill](https://github.com/OpenLinkSoftware/ai-agent-skills/blob/main/document-to-kg-skill/SKILL.md), source grounding from `nature-reader`, and the directed multiedge model described by [NetworkX](https://networkx.org/documentation/stable/reference/classes/multidigraph.html). These are references, not runtime dependencies.
+
+## Example output
+
+The bundled fictional example must be indexed first; pass the resulting maps to the demo builder, then check and export:
+
+```bash
+python3 scripts/index_jats.py examples/paper-a.json --type json --source-id P1 --single-source --out /tmp/s1.json
+python3 scripts/index_jats.py examples/paper-b.json --type json --source-id P2 --single-source --out /tmp/s2.json
+python3 examples/build_synthetic.py --p1 /tmp/s1.json --p2 /tmp/s2.json --out /tmp/graph.json
+python3 scripts/graph_workflow.py check-export /tmp/graph.json --map P1=/tmp/s1.json --map P2=/tmp/s2.json --out-dir /tmp/graph
+```
+
+Real output of the last step: `Checked 2 nodes and 2 edges; 0 findings`, writing `graph.json`, `audit.json`, `nodes.csv`, `edges.csv` and `graph.graphml`. The audit reports:
+
+```json
+{"status": "no_automated_findings", "node_count": 2, "edge_count": 2, "issues": []}
+```
+
+This example is deliberately trivial: one method, one metric, two sources with different populations, so it exercises the interface rather than graph quality. Its `scope` is `Fictional example only.` and `unresolved` states that the sentences are not real observations. It is not a case answer.
