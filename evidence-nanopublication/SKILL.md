@@ -49,3 +49,19 @@ The optional N-Quads draft uses a head, assertion, provenance and publication-in
 After automated checks, perform the semantic review yourself and complete the actual case contract. Explicitly include unsourced, contradictory, unreadable or unavailable material and reason where the case permits. Preserve real traceability rather than expanding scope or fabricating precision.
 
 The workflow borrows claim/evidence separation from `paper-read`, source-block grounding from `nature-reader`, and machine-readable RDF validation ideas from `document-to-kg-skill`; none is a runtime dependency. The graph model follows the Nanopublication Association's [guidelines](https://nanopub.net/docs/guidelines/).
+
+## Example output
+
+Running the init step on the bundled synthetic source (`examples/synthetic-paper.txt`, one sentence) produces a real working file with an empty claim list, ready for the agent to fill:
+
+```json
+{
+  "schema_version": "evidence-nanopub-work/v1",
+  "extraction_agent": null,
+  "claims": [],
+  "scope": "Not yet reviewed.",
+  "unresolved": []
+}
+```
+
+`sources` is omitted above only for length; it records each map's id, path, sha256 and block count. `claims` is empty because only the agent can write claims from the actual material — this is an interface illustration, not a formal case result and not a measure of extraction quality. `examples/atomicity-examples.json` shows how a compound sentence is split into independently interpretable claims and which splits are rejected; it is illustrative data, not a case answer.
