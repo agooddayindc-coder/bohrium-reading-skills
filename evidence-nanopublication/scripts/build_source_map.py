@@ -111,6 +111,7 @@ def from_layout(layout, selected_pages=None):
              if selected_pages is None or page.get('page') in selected_pages]
     margin_repeats = _repeated_margins(pages)
     blocks, page_items, all_ids = [], [], []
+    current_section, paragraph = None, 0
     for page in pages:
         page_no = page.get('page')
         if not isinstance(page_no, int) or page_no < 1 or not isinstance(page.get('lines'), list):
@@ -134,9 +135,14 @@ def from_layout(layout, selected_pages=None):
             if page.get('sparse_text'):
                 flags.append('sparse_page_requires_review')
             ids.append(block_id)
-            blocks.append({'id': block_id, 'type': _kind(group[0]),
+            paragraph += 1
+            block_type = _kind(group[0])
+            if block_type == 'heading_candidate' and len(' '.join(line['text'] for line in group)) <= 140:
+                current_section = ' '.join(line['text'] for line in group).strip()
+            blocks.append({'id': block_id, 'type': block_type,
                            'text': '\n'.join(line['text'] for line in group),
-                           'locator': {'page': page_no, 'bbox': _bbox(group),
+                           'locator': {'page': page_no, 'section': current_section, 'paragraph': paragraph,
+                                       'bbox': _bbox(group),
                                        'line_ids': [line['id'] for line in group]},
                            'candidate_tables': table_ids, 'flags': flags,
                            'verification': 'unverified'})
@@ -170,10 +176,15 @@ def from_layout(layout, selected_pages=None):
                 'This inventory does not establish that the PDF text layer is complete or correct.']}
 
 
+PAGE_MARKER = re.compile(r'^\s*(?:-{2,3}|={2,3})\s*(?:PAGE|Page|page)\s+(\d+)\s*(?:-{2,3}|={2,3})?\s*$')
+
+
 def from_text(source, source_name):
     if not isinstance(source, str):
         raise ValueError('Text source must be a string.')
     blocks = []
+    state = {'section': None, 'top_section': None, 'page': 1, 'paragraph': 0,
+             'page_count': 1}
 
     def append_block(start, end, kind='text'):
         while start < end and source[start].isspace():
@@ -183,8 +194,20 @@ def from_text(source, source_name):
         if start == end:
             return
         number = len(blocks) + 1
-        blocks.append({'id': f's{number:05d}', 'type': kind, 'text': source[start:end],
-                       'locator': {'char_start': start, 'char_end': end},
+        text = source[start:end]
+        if kind == 'heading_candidate' and len(text.strip()) <= 140:
+            state['section'] = text.strip().replace('\n', ' ')
+            state['paragraph'] = 0
+            if not re.match(r'^\d+\.\d', state['section']):
+                state['top_section'] = state['section']
+        if kind == 'text':
+            state['paragraph'] += 1
+        blocks.append({'id': f's{number:05d}', 'type': kind, 'text': text,
+                       'locator': {'page': state['page'], 'page_label': str(state['page']),
+                                   'char_start': start, 'char_end': end,
+                                   'paragraph': state['paragraph'] or None,
+                                   'section': state['section'],
+                                   'top_section': state['top_section']},
                        'flags': [], 'verification': 'unverified'})
 
     start = end = None
@@ -193,6 +216,14 @@ def from_text(source, source_name):
         content = raw_line.rstrip('\r\n')
         line_start, line_end = offset, offset + len(content)
         offset += len(raw_line)
+        marker = PAGE_MARKER.match(content)
+        if marker:
+            if start is not None:
+                append_block(start, end)
+                start = end = None
+            state['page'] = max(1, int(marker.group(1)))
+            state['page_count'] = max(state['page_count'], state['page'])
+            continue
         if not content.strip() or _heading(content):
             if start is not None:
                 append_block(start, end)
@@ -205,10 +236,15 @@ def from_text(source, source_name):
             end = line_end
     if start is not None:
         append_block(start, end)
+    page_count = state['page_count']
     return {'schema_version': 'evidence-source-map/v1', 'source_type': 'text',
             'source_name': source_name,
             'source_sha256': hashlib.sha256(source.encode('utf-8')).hexdigest(),
-            'pages': [], 'blocks': blocks, 'coverage': {'segment_count': len(blocks)},
+            'page_count': page_count,
+            'pages': [{'page': n, 'block_ids': [b['id'] for b in blocks
+                                                if b['locator'].get('page') == n]}
+                      for n in range(1, page_count + 1)],
+            'blocks': blocks, 'coverage': {'segment_count': len(blocks)},
             'warnings': ['Blank separators and surrounding whitespace are not mapped.',
                          'Headings and paragraph boundaries are candidates requiring review.']}
 
@@ -241,7 +277,7 @@ def main():
     try:
         if args.input.resolve() == args.out.resolve():
             raise ValueError('Output must not overwrite input.')
-        text = args.input.read_bytes().decode('utf-8')
+        text = args.input.read_bytes().decode('utf-8-sig')
         if args.pages and args.type != 'layout':
             raise ValueError('--pages applies only to PDF layouts.')
         result = (from_layout(json.loads(text), parse_pages(args.pages) if args.pages else None)

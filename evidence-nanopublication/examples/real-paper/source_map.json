@@ -1,0 +1,6480 @@
+{
+  "schema_version": "evidence-source-map/v1",
+  "source_type": "pdf_layout",
+  "source_name": "paper.pdf",
+  "source_sha256": "1325187990c43711b73494a5b8716dc0f057d26a032fb978c13f95931fed1fcf",
+  "engine": "pymupdf",
+  "extraction_status": "first_pass_complete",
+  "page_count": 12,
+  "scope": {
+    "selected_pages": null
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p1-b0001",
+        "p1-b0002",
+        "p1-b0003",
+        "p1-b0004",
+        "p1-b0005",
+        "p1-b0006",
+        "p1-b0007",
+        "p1-b0008",
+        "p1-b0009",
+        "p1-b0010",
+        "p1-b0011",
+        "p1-b0012",
+        "p1-b0013",
+        "p1-b0014",
+        "p1-b0015",
+        "p1-b0016",
+        "p1-b0017",
+        "p1-b0018",
+        "p1-b0019",
+        "p1-b0020",
+        "p1-b0021",
+        "p1-b0022",
+        "p1-b0023",
+        "p1-b0024",
+        "p1-b0025",
+        "p1-b0026",
+        "p1-b0027",
+        "p1-b0028",
+        "p1-b0029",
+        "p1-b0030",
+        "p1-b0031",
+        "p1-b0032",
+        "p1-b0033",
+        "p1-b0034",
+        "p1-b0035",
+        "p1-b0036",
+        "p1-b0037",
+        "p1-b0038",
+        "p1-b0039"
+      ],
+      "sparse_text": false,
+      "characters": 4454,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 2,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p2-b0001",
+        "p2-b0002",
+        "p2-b0003",
+        "p2-b0004",
+        "p2-b0005",
+        "p2-b0006",
+        "p2-b0007"
+      ],
+      "sparse_text": false,
+      "characters": 4293,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 3,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p3-b0001",
+        "p3-b0002",
+        "p3-b0003",
+        "p3-b0004",
+        "p3-b0005",
+        "p3-b0006",
+        "p3-b0007",
+        "p3-b0008",
+        "p3-b0009",
+        "p3-b0010",
+        "p3-b0011",
+        "p3-b0012",
+        "p3-b0013",
+        "p3-b0014",
+        "p3-b0015",
+        "p3-b0016",
+        "p3-b0017",
+        "p3-b0018",
+        "p3-b0019",
+        "p3-b0020"
+      ],
+      "sparse_text": false,
+      "characters": 3145,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 4,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p4-b0001",
+        "p4-b0002",
+        "p4-b0003",
+        "p4-b0004",
+        "p4-b0005",
+        "p4-b0006",
+        "p4-b0007",
+        "p4-b0008",
+        "p4-b0009",
+        "p4-b0010",
+        "p4-b0011",
+        "p4-b0012",
+        "p4-b0013",
+        "p4-b0014",
+        "p4-b0015",
+        "p4-b0016",
+        "p4-b0017"
+      ],
+      "sparse_text": false,
+      "characters": 3333,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 5,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p5-b0001",
+        "p5-b0002",
+        "p5-b0003",
+        "p5-b0004",
+        "p5-b0005",
+        "p5-b0006"
+      ],
+      "sparse_text": false,
+      "characters": 1047,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 6,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p6-b0001",
+        "p6-b0002",
+        "p6-b0003",
+        "p6-b0004",
+        "p6-b0005",
+        "p6-b0006",
+        "p6-b0007",
+        "p6-b0008",
+        "p6-b0009",
+        "p6-b0010",
+        "p6-b0011",
+        "p6-b0012"
+      ],
+      "sparse_text": false,
+      "characters": 2189,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 7,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p7-b0001",
+        "p7-b0002",
+        "p7-b0003",
+        "p7-b0004",
+        "p7-b0005",
+        "p7-b0006",
+        "p7-b0007",
+        "p7-b0008",
+        "p7-b0009",
+        "p7-b0010",
+        "p7-b0011",
+        "p7-b0012",
+        "p7-b0013",
+        "p7-b0014",
+        "p7-b0015",
+        "p7-b0016",
+        "p7-b0017",
+        "p7-b0018"
+      ],
+      "sparse_text": false,
+      "characters": 1848,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 8,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p8-b0001",
+        "p8-b0002",
+        "p8-b0003",
+        "p8-b0004",
+        "p8-b0005",
+        "p8-b0006",
+        "p8-b0007",
+        "p8-b0008",
+        "p8-b0009",
+        "p8-b0010",
+        "p8-b0011",
+        "p8-b0012",
+        "p8-b0013",
+        "p8-b0014",
+        "p8-b0015",
+        "p8-b0016",
+        "p8-b0017",
+        "p8-b0018",
+        "p8-b0019",
+        "p8-b0020",
+        "p8-b0021",
+        "p8-b0022",
+        "p8-b0023",
+        "p8-b0024",
+        "p8-b0025",
+        "p8-b0026",
+        "p8-b0027",
+        "p8-b0028",
+        "p8-b0029"
+      ],
+      "sparse_text": false,
+      "characters": 3436,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 9,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p9-b0001",
+        "p9-b0002",
+        "p9-b0003",
+        "p9-b0004"
+      ],
+      "sparse_text": false,
+      "characters": 4569,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 10,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p10-b0001",
+        "p10-b0002",
+        "p10-b0003",
+        "p10-b0004",
+        "p10-b0005",
+        "p10-b0006",
+        "p10-b0007",
+        "p10-b0008",
+        "p10-b0009",
+        "p10-b0010",
+        "p10-b0011",
+        "p10-b0012",
+        "p10-b0013"
+      ],
+      "sparse_text": false,
+      "characters": 4486,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 11,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p11-b0001",
+        "p11-b0002"
+      ],
+      "sparse_text": false,
+      "characters": 6231,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    },
+    {
+      "page": 12,
+      "width": 595.2760009765625,
+      "height": 841.8900146484375,
+      "block_ids": [
+        "p12-b0001",
+        "p12-b0002"
+      ],
+      "sparse_text": false,
+      "characters": 1923,
+      "layout": "unclassified",
+      "needs_visual_review": false,
+      "error": null
+    }
+  ],
+  "blocks": [
+    {
+      "id": "p1-b0001",
+      "type": "text",
+      "text": "veterinary\nsciences",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 1,
+        "bbox": [
+          73.2,
+          51.9,
+          141.4,
+          82.1
+        ],
+        "line_ids": [
+          "p1-b0001-l1",
+          "p1-b0001-l2"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0002",
+      "type": "text",
+      "text": "Article\nA Quadruplex qRT-PCR for Differential Detection of",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 2,
+        "bbox": [
+          35.0,
+          105.9,
+          468.4,
+          137.0
+        ],
+        "line_ids": [
+          "p1-b0002-l1",
+          "p1-b0002-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0003",
+      "type": "text",
+      "text": "Four Porcine Enteric Coronaviruses",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 3,
+        "bbox": [
+          35.7,
+          137.9,
+          325.1,
+          155.8
+        ],
+        "line_ids": [
+          "p1-b0003-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0004",
+      "type": "text",
+      "text": "Hongjin Zhou 1,†, Kaichuang Shi 1,2,*,†, Feng Long 2,†, Kang Zhao 1\n, Shuping Feng 2, Yanwen Yin 2,\nChenyong Xiong 1, Sujie Qu 2, Wenjun Lu 2 and Zongqiang Li 1,*",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 4,
+        "bbox": [
+          35.7,
+          166.3,
+          495.4,
+          190.7
+        ],
+        "line_ids": [
+          "p1-b0004-l1",
+          "p1-b0004-l2",
+          "p1-b0004-l3"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "1,†",
+          "bbox": [
+            103.2,
+            166.3,
+            113.8,
+            173.9
+          ]
+        },
+        {
+          "text": "1,2,",
+          "bbox": [
+            189.1,
+            166.3,
+            201.9,
+            173.9
+          ]
+        },
+        {
+          "text": ",†",
+          "bbox": [
+            206.9,
+            166.3,
+            213.1,
+            173.9
+          ]
+        },
+        {
+          "text": "2,†",
+          "bbox": [
+            269.1,
+            166.3,
+            279.7,
+            173.9
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            337.8,
+            166.3,
+            341.6,
+            173.9
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            422.6,
+            166.3,
+            426.4,
+            173.9
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            488.7,
+            166.3,
+            492.5,
+            173.9
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            114.9,
+            178.8,
+            118.7,
+            186.4
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            167.3,
+            178.8,
+            171.1,
+            186.4
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            229.5,
+            178.8,
+            233.3,
+            186.4
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            233.3,
+            177.1,
+            236.3,
+            187.1
+          ]
+        },
+        {
+          "text": "1,",
+          "bbox": [
+            320.1,
+            178.8,
+            326.3,
+            186.4
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0005",
+      "type": "text",
+      "text": "1\nCollege of Animal Science and Technology, Guangxi University, Nanning 530005, China\n2\nGuangxi Center for Animal Disease Control and Prevention, Nanning 530001, China\n*\nCorrespondence: shikaichuang@126.com (K.S.); lizq20@163.com (Z.L.)\n†\nThese authors contributed equally to this work.",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 5,
+        "bbox": [
+          165.7,
+          213.5,
+          488.4,
+          255.2
+        ],
+        "line_ids": [
+          "p1-b0005-l1",
+          "p1-b0005-l2",
+          "p1-b0005-l3",
+          "p1-b0005-l4",
+          "p1-b0005-l5",
+          "p1-b0005-l6",
+          "p1-b0005-l7",
+          "p1-b0005-l8"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0006",
+      "type": "heading_candidate",
+      "text": "Simple Summary: Porcine epidemic diarrhea virus (PEDV), transmissible gastroenteritis virus",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 5,
+        "bbox": [
+          166.4,
+          272.1,
+          559.3,
+          281.2
+        ],
+        "line_ids": [
+          "p1-b0006-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0007",
+      "type": "text",
+      "text": "(TGEV), porcine deltacoronavirus (PDCoV), and swine acute diarrhea syndrome coronavirus (SADS-\nCoV) cause similar manifestations of diarrhea, vomiting, and dehydration. In this study, a quadruplex\nreal-time quantitative PCR (qRT-PCR) assay was developed for the differential detection of PEDV,\nTGEV, PDCoV, and SADS-CoV. A total of 3236 clinical fecal samples from Guangxi province, China,\nwere tested to evaluate the application of the quadruplex qRT-PCR, and the positive rates of PEDV,\nTGEV, PDCoV, and SADS-CoV were 18.26%, 0.46%, 13.16%, and 0.15%, respectively. The developed\nassay showed extreme speciﬁcity, high sensitivity, and excellent reproducibility for the simultaneous\ndetection and differentiation of PEDV, TGEV, PDCoV, and SADS-CoV.",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 6,
+        "bbox": [
+          166.0,
+          285.2,
+          560.8,
+          384.9
+        ],
+        "line_ids": [
+          "p1-b0007-l1",
+          "p1-b0007-l2",
+          "p1-b0007-l3",
+          "p1-b0007-l4",
+          "p1-b0007-l5",
+          "p1-b0007-l6",
+          "p1-b0007-l7",
+          "p1-b0007-l8"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0008",
+      "type": "text",
+      "text": "Citation: Zhou, H.; Shi, K.; Long, F.;",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 7,
+        "bbox": [
+          35.7,
+          427.0,
+          146.6,
+          434.0
+        ],
+        "line_ids": [
+          "p1-b0008-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0009",
+      "type": "text",
+      "text": "Zhao, K.; Feng, S.; Yin, Y.; Xiong, C.;",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 8,
+        "bbox": [
+          35.7,
+          439.0,
+          146.3,
+          445.9
+        ],
+        "line_ids": [
+          "p1-b0009-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0010",
+      "type": "text",
+      "text": "Qu, S.; Lu, W.; Li, Z. A Quadruplex",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 9,
+        "bbox": [
+          35.7,
+          450.9,
+          143.9,
+          457.9
+        ],
+        "line_ids": [
+          "p1-b0010-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0011",
+      "type": "text",
+      "text": "qRT-PCR for Differential Detection of",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 10,
+        "bbox": [
+          35.5,
+          462.8,
+          150.6,
+          469.8
+        ],
+        "line_ids": [
+          "p1-b0011-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0012",
+      "type": "text",
+      "text": "Four Porcine Enteric Coronaviruses.",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 11,
+        "bbox": [
+          35.7,
+          474.8,
+          147.2,
+          481.7
+        ],
+        "line_ids": [
+          "p1-b0012-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0013",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634. https://",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 12,
+        "bbox": [
+          35.2,
+          486.6,
+          128.0,
+          493.6
+        ],
+        "line_ids": [
+          "p1-b0013-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0014",
+      "type": "text",
+      "text": "doi.org/10.3390/vetsci9110634",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 13,
+        "bbox": [
+          35.7,
+          498.6,
+          131.0,
+          505.6
+        ],
+        "line_ids": [
+          "p1-b0014-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0015",
+      "type": "text",
+      "text": "Academic Editors: Hanchun Yang,",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 14,
+        "bbox": [
+          35.7,
+          516.5,
+          142.3,
+          523.5
+        ],
+        "line_ids": [
+          "p1-b0015-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0016",
+      "type": "text",
+      "text": "Raymond Rowland and",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 15,
+        "bbox": [
+          35.7,
+          528.4,
+          109.4,
+          535.4
+        ],
+        "line_ids": [
+          "p1-b0016-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0017",
+      "type": "text",
+      "text": "Changjiang Weng",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 16,
+        "bbox": [
+          35.7,
+          540.4,
+          90.6,
+          547.3
+        ],
+        "line_ids": [
+          "p1-b0017-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0018",
+      "type": "text",
+      "text": "Received: 7 October 2022",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 17,
+        "bbox": [
+          35.7,
+          559.3,
+          113.2,
+          566.2
+        ],
+        "line_ids": [
+          "p1-b0018-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0019",
+      "type": "text",
+      "text": "Accepted: 11 November 2022",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": null,
+        "top_section": null,
+        "paragraph": 18,
+        "bbox": [
+          35.4,
+          571.2,
+          125.8,
+          578.2
+        ],
+        "line_ids": [
+          "p1-b0019-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0020",
+      "type": "heading_candidate",
+      "text": "Abstract: Porcine epidemic diarrhea virus (PEDV), transmissible gastroenteritis virus (TGEV), porcine",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Abstract",
+        "top_section": "Abstract",
+        "paragraph": null,
+        "bbox": [
+          166.0,
+          400.8,
+          559.3,
+          409.8
+        ],
+        "line_ids": [
+          "p1-b0020-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0021",
+      "type": "text",
+      "text": "deltacoronavirus (PDCoV), and swine acute diarrhea syndrome coronavirus (SADS-CoV) are four\nidentiﬁed porcine enteric coronaviruses. Pigs infected with these viruses show similar manifestations\nof diarrhea, vomiting, and dehydration. Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples. The assay showed extreme speciﬁcity, high sensitivity, and excellent\nreproducibility, with the limit of detection (LOD) of 121 copies/µL (ﬁnal reaction concentration of\n12.1 copies/µL) for each virus. The 3236 clinical fecal samples from Guangxi province in China\ncollected between October 2020 and October 2022 were evaluated by the quadruplex qRT-PCR,\nand the positive rates of PEDV, TGEV, PDCoV, and SADS-CoV were 18.26% (591/3236), 0.46%\n(15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively. The samples were also evaluated by\nthe multiplex qRT-PCR reported previously by other scientists, and the compliance rate between the\ntwo methods was more than 99%. This illustrated that the developed quadruplex qRT-PCR assay can\nprovide an accurate method for the differential detection of four porcine enteric coronaviruses.",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Abstract",
+        "top_section": "Abstract",
+        "paragraph": 1,
+        "bbox": [
+          165.9,
+          413.8,
+          560.8,
+          578.5
+        ],
+        "line_ids": [
+          "p1-b0021-l1",
+          "p1-b0021-l2",
+          "p1-b0021-l3",
+          "p1-b0021-l4",
+          "p1-b0021-l5",
+          "p1-b0021-l6",
+          "p1-b0021-l7",
+          "p1-b0021-l8",
+          "p1-b0021-l9",
+          "p1-b0021-l10",
+          "p1-b0021-l11",
+          "p1-b0021-l12",
+          "p1-b0021-l13"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0022",
+      "type": "text",
+      "text": "Published: 16 November 2022",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Abstract",
+        "top_section": "Abstract",
+        "paragraph": 2,
+        "bbox": [
+          35.7,
+          583.1,
+          128.0,
+          590.1
+        ],
+        "line_ids": [
+          "p1-b0022-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0023",
+      "type": "text",
+      "text": "Publisher’s Note: MDPI stays neutral",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Abstract",
+        "top_section": "Abstract",
+        "paragraph": 3,
+        "bbox": [
+          35.7,
+          600.9,
+          151.9,
+          608.0
+        ],
+        "line_ids": [
+          "p1-b0023-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0024",
+      "type": "text",
+      "text": "with regard to jurisdictional claims in",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Abstract",
+        "top_section": "Abstract",
+        "paragraph": 4,
+        "bbox": [
+          35.4,
+          612.9,
+          151.9,
+          619.9
+        ],
+        "line_ids": [
+          "p1-b0024-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0025",
+      "type": "heading_candidate",
+      "text": "Keywords: porcine enteric coronavirus; porcine epidemic diarrhea virus (PEDV); transmissible",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Keywords",
+        "top_section": "Keywords",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          594.4,
+          559.3,
+          603.5
+        ],
+        "line_ids": [
+          "p1-b0025-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0026",
+      "type": "text",
+      "text": "gastroenteritis virus (TGEV); porcine deltacoronavirus (PDCoV); swine acute diarrhea syndrome\ncoronavirus (SADS-CoV); multiplex qRT-PCR; detection method",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Keywords",
+        "top_section": "Keywords",
+        "paragraph": 1,
+        "bbox": [
+          166.4,
+          607.4,
+          559.3,
+          629.4
+        ],
+        "line_ids": [
+          "p1-b0026-l1",
+          "p1-b0026-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0027",
+      "type": "text",
+      "text": "published maps and institutional afﬁl-",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Keywords",
+        "top_section": "Keywords",
+        "paragraph": 2,
+        "bbox": [
+          35.5,
+          624.9,
+          153.1,
+          631.8
+        ],
+        "line_ids": [
+          "p1-b0027-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0028",
+      "type": "text",
+      "text": "iations.",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "Keywords",
+        "top_section": "Keywords",
+        "paragraph": 3,
+        "bbox": [
+          35.7,
+          636.8,
+          58.1,
+          643.8
+        ],
+        "line_ids": [
+          "p1-b0028-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0029",
+      "type": "heading_candidate",
+      "text": "1. Introduction",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          669.7,
+          234.5,
+          679.7
+        ],
+        "line_ids": [
+          "p1-b0029-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0030",
+      "type": "text",
+      "text": "Copyright:\n© 2022 by the authors.",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 1,
+        "bbox": [
+          35.7,
+          683.6,
+          153.2,
+          690.6
+        ],
+        "line_ids": [
+          "p1-b0030-l1",
+          "p1-b0030-l2"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0031",
+      "type": "text",
+      "text": "Licensee MDPI, Basel, Switzerland.",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 2,
+        "bbox": [
+          35.7,
+          695.6,
+          153.2,
+          702.5
+        ],
+        "line_ids": [
+          "p1-b0031-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0032",
+      "type": "text",
+      "text": "This article is an open access article",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 3,
+        "bbox": [
+          35.5,
+          707.5,
+          151.9,
+          714.5
+        ],
+        "line_ids": [
+          "p1-b0032-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0033",
+      "type": "text",
+      "text": "distributed\nunder\nthe\nterms\nand",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 4,
+        "bbox": [
+          35.7,
+          719.4,
+          151.9,
+          726.4
+        ],
+        "line_ids": [
+          "p1-b0033-l1",
+          "p1-b0033-l2",
+          "p1-b0033-l3",
+          "p1-b0033-l4",
+          "p1-b0033-l5"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0034",
+      "type": "text",
+      "text": "conditions of the Creative Commons",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 5,
+        "bbox": [
+          35.7,
+          731.3,
+          151.9,
+          738.3
+        ],
+        "line_ids": [
+          "p1-b0034-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0035",
+      "type": "text",
+      "text": "Attribution (CC BY) license (https://",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 6,
+        "bbox": [
+          35.4,
+          743.3,
+          153.2,
+          750.2
+        ],
+        "line_ids": [
+          "p1-b0035-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0036",
+      "type": "text",
+      "text": "creativecommons.org/licenses/by/",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 7,
+        "bbox": [
+          35.7,
+          755.2,
+          146.2,
+          762.2
+        ],
+        "line_ids": [
+          "p1-b0036-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0037",
+      "type": "text",
+      "text": "Coronaviruses (CoVs) in the Coronaviridae family are enveloped RNA viruses with\nsingle-stranded, positive-sense genomes [1], and they cause gastrointestinal and respiratory\ndiseases in animals and humans [2]. To date, six CoVs have been identiﬁed as causing\nrespiratory illness or gastroenteritis in pigs, which include transmissible gastroenteritis\nvirus (TGEV), porcine hemagglutinating encephalomyelitis virus (PHEV), porcine epidemic\ndiarrhea virus (PEDV), porcine respiratory coronavirus (PRCoV), porcine deltacoronavirus\n(PDCoV), and swine acute diarrhea syndrome coronavirus (SADS-CoV) [3]. Of these,",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 8,
+        "bbox": [
+          166.1,
+          685.1,
+          560.5,
+          770.6
+        ],
+        "line_ids": [
+          "p1-b0037-l1",
+          "p1-b0037-l2",
+          "p1-b0037-l3",
+          "p1-b0037-l4",
+          "p1-b0037-l5",
+          "p1-b0037-l6",
+          "p1-b0037-l7"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0038",
+      "type": "text",
+      "text": "4.0/).",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 9,
+        "bbox": [
+          35.7,
+          767.1,
+          52.7,
+          774.1
+        ],
+        "line_ids": [
+          "p1-b0038-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p1-b0039",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634. https://doi.org/10.3390/vetsci9110634\nhttps://www.mdpi.com/journal/vetsci",
+      "locator": {
+        "page": 1,
+        "page_label": "1",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 10,
+        "bbox": [
+          35.1,
+          814.8,
+          559.3,
+          822.9
+        ],
+        "line_ids": [
+          "p1-b0039-l1",
+          "p1-b0039-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p2-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n2 of 12",
+      "locator": {
+        "page": 2,
+        "page_label": "2",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 11,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p2-b0001-l1",
+          "p2-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p2-b0002",
+      "type": "text",
+      "text": "the four porcine enteric coronaviruses, PEDV, TGEV, PDCoV, and SADS-CoV, have been\nreported to cause acute gastroenteritis in neonatal piglets, characterized by loss of weight,\ndiarrhea, vomiting, and dehydration [4,5]. In 1971, PEDV was ﬁrst identiﬁed in England,\nand has been reported worldwide since then [6]. In 2010, PED, caused by a novel mutant\nPEDV strain, outbroke in China, which resulted in an almost 100% morbidity rate and\nabout an 80–100% mortality rate in neonatal piglets under seven days of age [7]. In 2013, the\nmutant PEDV strain was also discovered in the United States, and, subsequently, in other\ncountries of America, Asia, and Europe [8–10]. TGEV was ﬁrst reported in the United States\nin 1946, and has been identiﬁed in America, Europe, Asia, and Africa [4,11]. TGEV was ﬁrst\nidentiﬁed in China in the 1980s, and has still been circulating in recent years [12,13]. In 2017,\nSADS-CoV was ﬁrst found in suckling piglets with acute diarrhea symptoms in Guangdong\nprovince, Southern China [14]. Subsequently, SADS-CoV was found in Guangdong, Fujian,\nand Guangxi provinces in Southern China, while no SADS-CoV has been discovered in\nother countries until now [15–17]. A new porcine deltacoronavirus (PDCoV) called HKU15\ncoronavirus was found in Hong Kong, China, in 2009 [18]. In 2014, PDCoV was reported to\nbe associated with an outbreak of severe acute pig diarrhea in the United States [19], and\nwas subsequently identiﬁed in diarrheal piglets in major pig breeding countries around\nthe world [20–22]. These enteric CoVs have caused huge damage to the swine industry\nthroughout the world [11,23].",
+      "locator": {
+        "page": 2,
+        "page_label": "2",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 12,
+        "bbox": [
+          166.0,
+          97.6,
+          560.5,
+          333.6
+        ],
+        "line_ids": [
+          "p2-b0002-l1",
+          "p2-b0002-l2",
+          "p2-b0002-l3",
+          "p2-b0002-l4",
+          "p2-b0002-l5",
+          "p2-b0002-l6",
+          "p2-b0002-l7",
+          "p2-b0002-l8",
+          "p2-b0002-l9",
+          "p2-b0002-l10",
+          "p2-b0002-l11",
+          "p2-b0002-l12",
+          "p2-b0002-l13",
+          "p2-b0002-l14",
+          "p2-b0002-l15",
+          "p2-b0002-l16",
+          "p2-b0002-l17",
+          "p2-b0002-l18",
+          "p2-b0002-l19"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p2-b0003",
+      "type": "text",
+      "text": "PEDV, TGEV, PDCoV, and SADS-CoV cause similar signs of diarrhea, vomiting, and\ndehydration in neonatal piglets and it is hard to differentiate by clinical manifestations [4,5].\nFurthermore, co-infection of two or more of these viruses has been reported in some pig\nfarms [13,24,25]. Thus, it is necessary to differentiate these diseases through laboratory\ndiagnosis since it is hard to differentiate these diseases based solely on clinical manifes-\ntations. To date, the multiplex RT-PCR [26–33] and the multiplex quantitative RT-PCR\n(qRT-PCR) [34–39] are two common methods that have been used in the laboratory for\nthe differential detection of two or more than two of the four porcine enteric CoVs, and\nalso used for differentiation of the porcine enteric CoVs and other circulating porcine\nviruses. Of the previous reports, there were two reports on the multiplex qRT-PCR for\nthe differentiation of PEDV, TGEV, PDCoV, and SADS-CoV [37,39], and one report used\nPEDV M, TGEV N, PDCoV M, and SADS-CoV N genes as target templates, while the other\nreport used PEDV N, TGEV S, PDCoV N, and SADS-CoV N genes as target templates. The\nqRT-PCR has advantages of a low chance of contamination, fast reaction speed, and high\nsensitivity, and has been widely used for the detection of viral nucleic acids. In this study, a\nquadruplex qRT-PCR based on PEDV N, TGEV M, PDCoV M, and SADS-CoV N genes was\ndeveloped for the differential detection of the four porcine enteric CoVs, and its application\nwas evaluated for clinical samples.",
+      "locator": {
+        "page": 2,
+        "page_label": "2",
+        "section": "1. Introduction",
+        "top_section": "1. Introduction",
+        "paragraph": 13,
+        "bbox": [
+          166.0,
+          336.2,
+          561.0,
+          559.5
+        ],
+        "line_ids": [
+          "p2-b0003-l1",
+          "p2-b0003-l2",
+          "p2-b0003-l3",
+          "p2-b0003-l4",
+          "p2-b0003-l5",
+          "p2-b0003-l6",
+          "p2-b0003-l7",
+          "p2-b0003-l8",
+          "p2-b0003-l9",
+          "p2-b0003-l10",
+          "p2-b0003-l11",
+          "p2-b0003-l12",
+          "p2-b0003-l13",
+          "p2-b0003-l14",
+          "p2-b0003-l15",
+          "p2-b0003-l16",
+          "p2-b0003-l17",
+          "p2-b0003-l18"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p2-b0004",
+      "type": "heading_candidate",
+      "text": "2. Materials and Methods",
+      "locator": {
+        "page": 2,
+        "page_label": "2",
+        "section": "2. Materials and Methods",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          571.9,
+          282.6,
+          581.9
+        ],
+        "line_ids": [
+          "p2-b0004-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p2-b0005",
+      "type": "heading_candidate",
+      "text": "2.1. Vaccine Strains and Clinical Samples",
+      "locator": {
+        "page": 2,
+        "page_label": "2",
+        "section": "2.1. Vaccine Strains and Clinical Samples",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          585.3,
+          334.8,
+          595.2
+        ],
+        "line_ids": [
+          "p2-b0005-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p2-b0006",
+      "type": "text",
+      "text": "The vaccine strains were as follows: CV777 strain of PEDV, H strain of TGEV, NX strain\nof porcine rotavirus (PoRV), O strain of foot-and-mouth disease virus (FMDV), C strain of\nclassical swine fever virus (CSFV), TJM-F92 strain of porcine reproductive and respiratory\nsyndrome virus (PRRSV), Bartha-K61 strain of pseudorabies virus (PRV), and SX07 strain\nof porcine circovirus type 2 (PCV2), which came from commercial attenuated live or\ninactivated vaccines. The positive samples of African swine fever virus (ASFV), PCV1, and\nPDCoV came from the clinical samples and were conﬁrmed by genetic sequencing. The\nvaccine solutions and the clinical positive samples were used to construct the standard\nrecombinant plasmids of PEDV, TGEV, and PDCoV or used as viral control samples in the\nspeciﬁcity test during experiments.",
+      "locator": {
+        "page": 2,
+        "page_label": "2",
+        "section": "2.1. Vaccine Strains and Clinical Samples",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.1,
+          601.1,
+          559.7,
+          723.9
+        ],
+        "line_ids": [
+          "p2-b0006-l1",
+          "p2-b0006-l2",
+          "p2-b0006-l3",
+          "p2-b0006-l4",
+          "p2-b0006-l5",
+          "p2-b0006-l6",
+          "p2-b0006-l7",
+          "p2-b0006-l8",
+          "p2-b0006-l9",
+          "p2-b0006-l10"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p2-b0007",
+      "type": "text",
+      "text": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022. All clinical samples and vaccine strains were stored at −80 ◦C.",
+      "locator": {
+        "page": 2,
+        "page_label": "2",
+        "section": "2.1. Vaccine Strains and Clinical Samples",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 2,
+        "bbox": [
+          166.4,
+          726.4,
+          560.5,
+          761.6
+        ],
+        "line_ids": [
+          "p2-b0007-l1",
+          "p2-b0007-l2",
+          "p2-b0007-l3"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "◦",
+          "bbox": [
+            452.3,
+            748.9,
+            456.2,
+            756.8
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n3 of 12",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.1. Vaccine Strains and Clinical Samples",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 3,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p3-b0001-l1",
+          "p3-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0002",
+      "type": "heading_candidate",
+      "text": "2.2. Design of Primers and Probes",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          97.5,
+          304.0,
+          107.5
+        ],
+        "line_ids": [
+          "p3-b0002-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0003",
+      "type": "text",
+      "text": "Based on the genomic sequences of PEDV (AF353511), TGEV (DQ811789), PDCoV\n(JQ065042), and SADS-CoV (FJ617209) published in NCBI GenBank, the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.1,
+          113.1,
+          559.7,
+          173.4
+        ],
+        "line_ids": [
+          "p3-b0003-l1",
+          "p3-b0003-l2",
+          "p3-b0003-l3",
+          "p3-b0003-l4",
+          "p3-b0003-l5"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0004",
+      "type": "table_caption_candidate",
+      "text": "Table 1. The sequences of the primers and probes used to differentiate PEDV, TGEV, PDCoV, and\nSADS-CoV.",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.1,
+          187.4,
+          559.3,
+          209.3
+        ],
+        "line_ids": [
+          "p3-b0004-l1",
+          "p3-b0004-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0005",
+      "type": "text",
+      "text": "Primer/Probe\nSequence (5′→3′)\nProduct/bp",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 2,
+        "bbox": [
+          179.4,
+          218.8,
+          552.5,
+          230.2
+        ],
+        "line_ids": [
+          "p3-b0005-l1",
+          "p3-b0005-l2",
+          "p3-b0005-l3"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "′",
+          "bbox": [
+            387.1,
+            218.8,
+            389.1,
+            226.0
+          ]
+        },
+        {
+          "text": "′",
+          "bbox": [
+            403.8,
+            218.8,
+            405.8,
+            226.0
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0006",
+      "type": "text",
+      "text": "PEDV(N)-U\nCTGGAATGAGCAAATTCGCTG",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 3,
+        "bbox": [
+          182.8,
+          237.1,
+          440.9,
+          246.1
+        ],
+        "line_ids": [
+          "p3-b0006-l1",
+          "p3-b0006-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0007",
+      "type": "text",
+      "text": "140\nPEDV(N)-D\nCAACCCAGAAAACACCCTCAG\nPEDV(N)-P\nJOE-AGCGAATTGAACAACCTTCCAATTGGCA-BHQ1\nTGEV(M)-U\nGCAATTCTTTGCGTTAGTGCAT",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 4,
+        "bbox": [
+          182.3,
+          248.1,
+          536.3,
+          279.0
+        ],
+        "line_ids": [
+          "p3-b0007-l1",
+          "p3-b0007-l2",
+          "p3-b0007-l3",
+          "p3-b0007-l4",
+          "p3-b0007-l5",
+          "p3-b0007-l6",
+          "p3-b0007-l7"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0008",
+      "type": "text",
+      "text": "102\nTGEV(M)-D\nAGCGTACAAATTCCCTGAAAGC\nTGEV(M)-P\nTexas Red-CTTCCTCTCGAAGGTGTGCCAACTGG-BHQ2\nPDCoV(M)-U\nATCGACCACATGGCTCCAA",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 5,
+        "bbox": [
+          179.4,
+          281.0,
+          536.3,
+          311.8
+        ],
+        "line_ids": [
+          "p3-b0008-l1",
+          "p3-b0008-l2",
+          "p3-b0008-l3",
+          "p3-b0008-l4",
+          "p3-b0008-l5",
+          "p3-b0008-l6",
+          "p3-b0008-l7"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0009",
+      "type": "text",
+      "text": "72\nPDCoV(M)-D\nCAGCTCTTGCCCATGTAGCTT\nPDCoV(M)-P\nFAM-CACACCAGTCGTTAAGCATGGCAAGCT-BHQ1\nSADS-CoV(N)-U\nTACTGGTCCTCACGCAGATG",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 6,
+        "bbox": [
+          173.0,
+          313.8,
+          534.3,
+          344.7
+        ],
+        "line_ids": [
+          "p3-b0009-l1",
+          "p3-b0009-l2",
+          "p3-b0009-l3",
+          "p3-b0009-l4",
+          "p3-b0009-l5",
+          "p3-b0009-l6",
+          "p3-b0009-l7"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0010",
+      "type": "text",
+      "text": "120\nSADS-CoV(N)-D\nACGATTGCGAACACCAAGAC\nSADS-CoV(N)-P\nCy5-CAACAGCGACCCAATGCACACCCT-BHQ3",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.2. Design of Primers and Probes",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 7,
+        "bbox": [
+          173.0,
+          346.7,
+          536.3,
+          366.6
+        ],
+        "line_ids": [
+          "p3-b0010-l1",
+          "p3-b0010-l2",
+          "p3-b0010-l3",
+          "p3-b0010-l4",
+          "p3-b0010-l5"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0011",
+      "type": "heading_candidate",
+      "text": "2.3. Nucleic Acid Extraction",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.3. Nucleic Acid Extraction",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          384.3,
+          282.0,
+          394.3
+        ],
+        "line_ids": [
+          "p3-b0011-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0012",
+      "type": "text",
+      "text": "The clinical fecal samples were resuspended with phosphate-buffered saline (PBS,\npH 7.2) (in a ratio of 1:4, W/V), vortexed (5 min), and centrifuged at 4 ◦C (12,000 rpm,\n10 min) to obtain the supernatants for extraction of total DNA and RNA, and then stored at\n–80 ◦C until used to test PEDV, TGEV, PDCoV, and SADS-CoV.",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.3. Nucleic Acid Extraction",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          164.9,
+          400.0,
+          560.5,
+          447.6
+        ],
+        "line_ids": [
+          "p3-b0012-l1",
+          "p3-b0012-l2",
+          "p3-b0012-l3",
+          "p3-b0012-l4"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "◦",
+          "bbox": [
+            489.7,
+            409.8,
+            493.6,
+            417.7
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            182.4,
+            434.9,
+            186.4,
+            442.8
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0013",
+      "type": "heading_candidate",
+      "text": "2.4. Construction of the Standard Plasmids",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.4. Construction of the Standard Plasmids",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          459.9,
+          340.7,
+          469.9
+        ],
+        "line_ids": [
+          "p3-b0013-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0014",
+      "type": "text",
+      "text": "The PEDV and TGEV vaccines, PDCoV positive samples, synthesized plasmid con-\ntaining SADS-CoV N gene (TaKaRa, Dalian, China) were used to construct the standard\nplasmids according to the procedure reported by Liu et al. [40] with some modifica-\ntions. The standard plasmids were named p-PEDV, p-TGEV, p-PDCoV, and p-SADS-\nCoV, respectively. The following formula was used to determine their concentration:",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.4. Construction of the Standard Plasmids",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.1,
+          475.7,
+          560.9,
+          535.8
+        ],
+        "line_ids": [
+          "p3-b0014-l1",
+          "p3-b0014-l2",
+          "p3-b0014-l3",
+          "p3-b0014-l4",
+          "p3-b0014-l5"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0015",
+      "type": "text",
+      "text": "plasmid (copies/µL) = (6.02×1023)×(X ng/µL×10−9)",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.4. Construction of the Standard Plasmids",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 2,
+        "bbox": [
+          166.1,
+          536.2,
+          383.0,
+          553.2
+        ],
+        "line_ids": [
+          "p3-b0015-l1"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "(",
+          "bbox": [
+            271.6,
+            536.5,
+            275.7,
+            546.9
+          ]
+        },
+        {
+          "text": "6.02",
+          "bbox": [
+            275.8,
+            538.5,
+            289.0,
+            546.0
+          ]
+        },
+        {
+          "text": "×",
+          "bbox": [
+            289.1,
+            537.6,
+            295.3,
+            545.5
+          ]
+        },
+        {
+          "text": "10",
+          "bbox": [
+            295.3,
+            538.5,
+            302.9,
+            546.0
+          ]
+        },
+        {
+          "text": "23",
+          "bbox": [
+            302.9,
+            536.9,
+            308.9,
+            542.8
+          ]
+        },
+        {
+          "text": ")",
+          "bbox": [
+            309.5,
+            536.5,
+            313.6,
+            546.9
+          ]
+        },
+        {
+          "text": "×",
+          "bbox": [
+            313.8,
+            537.6,
+            319.9,
+            545.5
+          ]
+        },
+        {
+          "text": "(",
+          "bbox": [
+            320.1,
+            536.5,
+            324.1,
+            546.9
+          ]
+        },
+        {
+          "text": "X",
+          "bbox": [
+            324.5,
+            538.3,
+            329.9,
+            545.9
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            329.9,
+            538.5,
+            332.7,
+            546.0
+          ]
+        },
+        {
+          "text": "ng/",
+          "bbox": [
+            332.7,
+            538.5,
+            346.0,
+            546.0
+          ]
+        },
+        {
+          "text": "µ",
+          "bbox": [
+            346.1,
+            537.9,
+            351.8,
+            545.5
+          ]
+        },
+        {
+          "text": "L",
+          "bbox": [
+            351.8,
+            538.5,
+            356.5,
+            546.0
+          ]
+        },
+        {
+          "text": "×",
+          "bbox": [
+            356.5,
+            537.6,
+            362.7,
+            545.5
+          ]
+        },
+        {
+          "text": "10",
+          "bbox": [
+            362.8,
+            538.5,
+            370.3,
+            546.0
+          ]
+        },
+        {
+          "text": "−",
+          "bbox": [
+            370.4,
+            536.2,
+            375.3,
+            542.4
+          ]
+        },
+        {
+          "text": "9",
+          "bbox": [
+            375.3,
+            536.9,
+            378.3,
+            542.8
+          ]
+        },
+        {
+          "text": ")",
+          "bbox": [
+            378.9,
+            536.5,
+            383.0,
+            546.9
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0016",
+      "type": "text",
+      "text": "plasmid length (bp)×660\n.",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.4. Construction of the Standard Plasmids",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 3,
+        "bbox": [
+          285.4,
+          543.1,
+          386.8,
+          556.4
+        ],
+        "line_ids": [
+          "p3-b0016-l1",
+          "p3-b0016-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0017",
+      "type": "heading_candidate",
+      "text": "2.5. Optimization of the Multiplex qRT-PCR",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.5. Optimization of the Multiplex qRT-PCR",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          569.3,
+          347.3,
+          579.3
+        ],
+        "line_ids": [
+          "p3-b0017-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0018",
+      "type": "text",
+      "text": "All qRT-PCR experiments were performed using the Q5 qPCR system (ABI, Carlsbad,\nCA, USA). The optimal conditions were determined by altering the annealing temperature\n(56 ◦C–62 ◦C) and the concentration of each primer and probe (0.2–0.5 µL) (20 pmol/µL).\nThe reaction systems of the multiplex qRT-PCR contained: 10 µL 2 × TaKaRa One-Step\nRT-PCR Buffer III, 0.4 µL TaKaRa Ex Taq HS (5 U/µL), 0.4 µL TaKaRa PrimeScript RT\nEnzyme Mix II (RNA/DNA), 0.2–0.3 µL primer mixtures [PEDV(N)-U/D, TGEV(M)-\nU/D, PDCoV(M)-U/D, and SADS-CoV(N)-U/D] (20 pmol/µL), 0.2–0.3 µL probe mixtures\n[PEDV(N)-P, TGEV(M)-P, PDCoV(M)-P, and SADS-CoV(N)-P] (20 pmol/µL), 2 µL tem-\nplates, and nuclease-free distilled water to a ﬁnal volume of 20 µL. The following parameters\nwere used: 42 ◦C 5 min, 95 ◦C 10 s, and then 40 cycles of 95 ◦C 5 s, 57 ◦C 34 s. At the end of\neach cycle, the ﬂuorescence signals were automatically recorded. The optimal conditions\nwere determined to obtain the maximum ∆Rn and the minimal cycle threshold (Ct) value.",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.5. Optimization of the Multiplex qRT-PCR",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.0,
+          585.1,
+          561.0,
+          733.1
+        ],
+        "line_ids": [
+          "p3-b0018-l1",
+          "p3-b0018-l2",
+          "p3-b0018-l3",
+          "p3-b0018-l4",
+          "p3-b0018-l5",
+          "p3-b0018-l6",
+          "p3-b0018-l7",
+          "p3-b0018-l8",
+          "p3-b0018-l9",
+          "p3-b0018-l10",
+          "p3-b0018-l11",
+          "p3-b0018-l12"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "◦",
+          "bbox": [
+            182.1,
+            607.4,
+            186.0,
+            615.3
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            211.4,
+            607.4,
+            215.4,
+            615.3
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            228.2,
+            695.3,
+            232.1,
+            703.2
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            284.0,
+            695.3,
+            287.9,
+            703.2
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            423.9,
+            695.3,
+            427.9,
+            703.2
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            466.7,
+            695.3,
+            470.6,
+            703.2
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0019",
+      "type": "heading_candidate",
+      "text": "2.6. Construction of Standard Curves",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.6. Construction of Standard Curves",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          745.4,
+          318.3,
+          755.3
+        ],
+        "line_ids": [
+          "p3-b0019-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p3-b0020",
+      "type": "text",
+      "text": "The four standard plasmids were adjusted to 1.21 × 109 copies/µL, mixed together at a\nratio of 1:1:1:1, and ten-fold serially diluted (1.21 × 109–1.21 × 102 copies/µL). Then, 2 µL of",
+      "locator": {
+        "page": 3,
+        "page_label": "3",
+        "section": "2.6. Construction of Standard Curves",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.4,
+          757.5,
+          559.3,
+          783.6
+        ],
+        "line_ids": [
+          "p3-b0020-l1",
+          "p3-b0020-l2"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            420.7,
+            759.2,
+            424.5,
+            766.7
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            424.5,
+            757.5,
+            427.1,
+            767.4
+          ]
+        },
+        {
+          "text": "9",
+          "bbox": [
+            395.1,
+            771.7,
+            398.9,
+            779.3
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            443.6,
+            771.7,
+            447.4,
+            779.3
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            447.4,
+            770.1,
+            449.9,
+            779.9
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n4 of 12",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.6. Construction of Standard Curves",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 2,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p4-b0001-l1",
+          "p4-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0002",
+      "type": "text",
+      "text": "each concentration of the mixed plasmids were used as a template and ampliﬁed according\nto the optimized quadruplex qRT-PCR reaction conditions to construct a standard curve.",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.6. Construction of Standard Curves",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 3,
+        "bbox": [
+          166.4,
+          97.7,
+          559.3,
+          120.2
+        ],
+        "line_ids": [
+          "p4-b0002-l1",
+          "p4-b0002-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0003",
+      "type": "heading_candidate",
+      "text": "2.7. Speciﬁcity Analysis",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.7. Speciﬁcity Analysis",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          132.5,
+          263.9,
+          142.4
+        ],
+        "line_ids": [
+          "p4-b0003-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0004",
+      "type": "text",
+      "text": "The RNA or DNA of PEDV, TGEV, PDCoV, SADS-CoV, ASFV, FMDV, CSFV, PRRSV,\nPRV, PoRV, PCV1, and PCV2 were used as templates, and the four standard plasmids and\ndistilled water were used as positive and negative controls for ampliﬁcation to evaluate the\nspeciﬁcity of the quadruplex qRT-PCR.",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.7. Speciﬁcity Analysis",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.4,
+          148.1,
+          560.5,
+          195.8
+        ],
+        "line_ids": [
+          "p4-b0004-l1",
+          "p4-b0004-l2",
+          "p4-b0004-l3",
+          "p4-b0004-l4"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0005",
+      "type": "heading_candidate",
+      "text": "2.8. Sensitivity Analysis",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.8. Sensitivity Analysis",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          208.1,
+          266.1,
+          218.1
+        ],
+        "line_ids": [
+          "p4-b0005-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0006",
+      "type": "text",
+      "text": "The four standard plasmids were mixed together with a ratio of 1:1:1:1, then ten-fold\nserially diluted. The plasmid mixtures from 1.21 × 109 to 1.21 × 100 copies/µL (ﬁnal\nreaction concentrations ranging from 1.21 × 108 to 1.21 × 10−1 copies/µL) were used as\ntemplates for ampliﬁcation to determine the limit of detection (LOD) of each plasmid for\nthe quadruplex qRT-PCR.",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.8. Sensitivity Analysis",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.4,
+          223.8,
+          559.5,
+          284.0
+        ],
+        "line_ids": [
+          "p4-b0006-l1",
+          "p4-b0006-l2",
+          "p4-b0006-l3",
+          "p4-b0006-l4",
+          "p4-b0006-l5"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            415.0,
+            234.5,
+            418.8,
+            242.0
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            418.8,
+            232.7,
+            422.7,
+            242.7
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            477.9,
+            234.5,
+            481.7,
+            242.0
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            481.7,
+            232.7,
+            485.6,
+            242.7
+          ]
+        },
+        {
+          "text": "8",
+          "bbox": [
+            376.2,
+            247.0,
+            380.0,
+            254.6
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            380.0,
+            245.2,
+            383.0,
+            255.3
+          ]
+        },
+        {
+          "text": "−",
+          "bbox": [
+            435.7,
+            246.2,
+            441.8,
+            254.1
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            441.9,
+            247.0,
+            445.7,
+            254.6
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            445.7,
+            245.2,
+            448.7,
+            255.3
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0007",
+      "type": "heading_candidate",
+      "text": "2.9. Repeatability Analysis",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.9. Repeatability Analysis",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          296.3,
+          275.1,
+          306.2
+        ],
+        "line_ids": [
+          "p4-b0007-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0008",
+      "type": "text",
+      "text": "The repeatability of the quadruplex qRT-PCR was determined by evaluating the\ncoefﬁcients of variance (CVs) of the intra-assay and inter-assay. The four standard plasmids\nwere mixed together with a ratio of 1:1:1:1 and ten-fold serially diluted, and the plasmids of\n1.21 × 109, 1.21 × 107, 1.21 × 105 copies/µL (1.21 × 108, 1.21 × 105, 1.21 × 104 copies/µL for\nﬁnal reaction concentrations) were used as templates. For the intra-assay of repeatability, all\ntemplates were performed in triplicate. For the inter-assay of reproducibility, all templates\nwere performed on three different days.",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.9. Repeatability Analysis",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          165.9,
+          311.9,
+          559.5,
+          397.3
+        ],
+        "line_ids": [
+          "p4-b0008-l1",
+          "p4-b0008-l2",
+          "p4-b0008-l3",
+          "p4-b0008-l4",
+          "p4-b0008-l5",
+          "p4-b0008-l6",
+          "p4-b0008-l7"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            205.1,
+            347.7,
+            208.9,
+            355.3
+          ]
+        },
+        {
+          "text": "7",
+          "bbox": [
+            253.2,
+            347.7,
+            257.0,
+            355.3
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            301.3,
+            347.7,
+            305.1,
+            355.3
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            305.1,
+            346.1,
+            307.6,
+            355.9
+          ]
+        },
+        {
+          "text": "8",
+          "bbox": [
+            397.3,
+            347.7,
+            401.1,
+            355.3
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            445.4,
+            347.7,
+            449.2,
+            355.3
+          ]
+        },
+        {
+          "text": "4",
+          "bbox": [
+            493.5,
+            347.7,
+            497.3,
+            355.3
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            497.3,
+            346.1,
+            499.8,
+            355.9
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0009",
+      "type": "heading_candidate",
+      "text": "2.10. Detection of the Clinical Samples",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.10. Detection of the Clinical Samples",
+        "top_section": "2. Materials and Methods",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          409.5,
+          322.6,
+          419.5
+        ],
+        "line_ids": [
+          "p4-b0009-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0010",
+      "type": "text",
+      "text": "The 3236 clinical fecal samples were resuspended, vortexed, and centrifuged. Then,\nthe total nucleic acids were extracted, and used to test PEDV, TGEV, PDCoV, and SADS-CoV\nby the developed quadruplex qRT-PCR. At the same time, these samples were also tested\nby the multiplex qRT-PCR developed by Huang et al. with some modiﬁcations [37], and\nthe compliance rate of these two methods was further evaluated.",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "2.10. Detection of the Clinical Samples",
+        "top_section": "2. Materials and Methods",
+        "paragraph": 1,
+        "bbox": [
+          166.4,
+          425.2,
+          560.5,
+          485.4
+        ],
+        "line_ids": [
+          "p4-b0010-l1",
+          "p4-b0010-l2",
+          "p4-b0010-l3",
+          "p4-b0010-l4",
+          "p4-b0010-l5"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0011",
+      "type": "heading_candidate",
+      "text": "3. Results",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "3. Results",
+        "top_section": "3. Results",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          497.8,
+          210.7,
+          507.7
+        ],
+        "line_ids": [
+          "p4-b0011-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0012",
+      "type": "heading_candidate",
+      "text": "3.1. Construction of Standard Plasmids",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "3.1. Construction of Standard Plasmids",
+        "top_section": "3. Results",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          511.2,
+          326.0,
+          521.1
+        ],
+        "line_ids": [
+          "p4-b0012-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0013",
+      "type": "text",
+      "text": "After PCR ampliﬁcation, the puriﬁed target fragments of PEDV N, TGEV M, PDCoV M,\nand SADS-CoV N genes were used to construct the standard plasmids. Finally, the original\nconcentrations of the standard plasmids named p-PEDV, p-TGEV, p-PDCoV, and p-SADS-\nCoV were 3.53 × 1010, 1.34 × 1010, 2.13 × 1010, and 1.21 × 1010 copies/µL, respectively.",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "3.1. Construction of Standard Plasmids",
+        "top_section": "3. Results",
+        "paragraph": 1,
+        "bbox": [
+          166.4,
+          526.9,
+          560.9,
+          574.5
+        ],
+        "line_ids": [
+          "p4-b0013-l1",
+          "p4-b0013-l2",
+          "p4-b0013-l3",
+          "p4-b0013-l4"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "10",
+          "bbox": [
+            253.4,
+            562.6,
+            260.9,
+            570.2
+          ]
+        },
+        {
+          "text": "10",
+          "bbox": [
+            307.1,
+            562.6,
+            314.7,
+            570.2
+          ]
+        },
+        {
+          "text": "10",
+          "bbox": [
+            360.9,
+            562.6,
+            368.4,
+            570.2
+          ]
+        },
+        {
+          "text": "10",
+          "bbox": [
+            434.0,
+            562.6,
+            441.6,
+            570.2
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            441.6,
+            560.9,
+            444.5,
+            570.9
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0014",
+      "type": "heading_candidate",
+      "text": "3.2. Determination of the Optimal Reaction Conditions",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "3.2. Determination of the Optimal Reaction Conditions",
+        "top_section": "3. Results",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          586.8,
+          388.6,
+          596.7
+        ],
+        "line_ids": [
+          "p4-b0014-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0015",
+      "type": "text",
+      "text": "After optimizing the annealing temperature, and the concentrations of primer and\nprobe, the total 20 µL volume of the optimal reaction system for the quadruplex qRT-PCR\nwas determined (Table 2). The following ampliﬁed parameters were obtained: 42 ◦C\nfor 5 min, 95 ◦C for 10 s, and then 40 cycles of 95 ◦C for 5 s and 57 ◦C for 34 s. The\nﬂuorescence signals were recorded for each cycle. The cutoff Ct value of 36 cycles was set\nfor a positive sample.",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "3.2. Determination of the Optimal Reaction Conditions",
+        "top_section": "3. Results",
+        "paragraph": 1,
+        "bbox": [
+          166.0,
+          602.4,
+          559.3,
+          675.2
+        ],
+        "line_ids": [
+          "p4-b0015-l1",
+          "p4-b0015-l2",
+          "p4-b0015-l3",
+          "p4-b0015-l4",
+          "p4-b0015-l5",
+          "p4-b0015-l6"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "◦",
+          "bbox": [
+            547.5,
+            624.9,
+            551.5,
+            632.7
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            230.1,
+            637.4,
+            234.0,
+            645.3
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            402.2,
+            637.4,
+            406.2,
+            645.3
+          ]
+        },
+        {
+          "text": "◦",
+          "bbox": [
+            485.8,
+            637.4,
+            489.8,
+            645.3
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0016",
+      "type": "heading_candidate",
+      "text": "3.3. Generation of Standard Curves",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          687.5,
+          309.8,
+          697.5
+        ],
+        "line_ids": [
+          "p4-b0016-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p4-b0017",
+      "type": "text",
+      "text": "The four standard plasmids were mixed together with a ratio of 1:1:1:1, ten-fold serially\ndiluted, and ampliﬁed with the optimized quadruplex qRT-PCR system at a concentra-\ntion of 1.21 × 109 to 1.21 × 102 copies/µL (ﬁnal reaction concentration: 1.21 × 108 to\n1.21 × 101 copies/µL). The standard curves were generated, indicating that the slope of\nequation, correlation coefﬁcient (R2), and ampliﬁcation efﬁciency (E) were −3.130, 0.999,",
+      "locator": {
+        "page": 4,
+        "page_label": "4",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 1,
+        "bbox": [
+          165.9,
+          703.3,
+          560.9,
+          763.4
+        ],
+        "line_ids": [
+          "p4-b0017-l1",
+          "p4-b0017-l2",
+          "p4-b0017-l3",
+          "p4-b0017-l4",
+          "p4-b0017-l5"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            243.1,
+            726.4,
+            246.9,
+            734.0
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            246.9,
+            724.6,
+            250.8,
+            734.7
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            306.2,
+            726.4,
+            310.0,
+            734.0
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            310.0,
+            724.6,
+            314.0,
+            734.7
+          ]
+        },
+        {
+          "text": "8",
+          "bbox": [
+            542.7,
+            726.4,
+            546.5,
+            734.0
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            546.5,
+            724.6,
+            550.4,
+            734.7
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            206.6,
+            739.0,
+            210.4,
+            746.5
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            210.4,
+            737.2,
+            213.4,
+            747.2
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            320.0,
+            751.5,
+            323.8,
+            759.1
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p5-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n5 of 12",
+      "locator": {
+        "page": 5,
+        "page_label": "5",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 2,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p5-b0001-l1",
+          "p5-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p5-b0002",
+      "type": "text",
+      "text": "and 108.684% for PEDV; −3.148, 0.999, and 107.798% for TGEV; −3.189, 0.999, and 105.858%\nfor PDCoV; and −3.100, 0.999, and 110.185% for SADS-CoV, respectively (Figure 1).",
+      "locator": {
+        "page": 5,
+        "page_label": "5",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 3,
+        "bbox": [
+          166.4,
+          96.6,
+          560.1,
+          120.2
+        ],
+        "line_ids": [
+          "p5-b0002-l1",
+          "p5-b0002-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p5-b0003",
+      "type": "figure_caption_candidate",
+      "text": "Figure 1. Generation of the standard curves. The ampliﬁcation curves were generated from the\nstandard plasmid p-PEDV (A), p-TGEV (B), p-PDCoV (C), and p-SADS-CoV (D) with different\nconcentrations from 1.21 × 109 to 1.21 × 102 copies/µL (ﬁnal reaction concentration: 1.21 × 108 to\n1.21 × 101 copies/µL), respectively. The standard curves (E) showed excellent linear relationship\n(R2 ≥0.999) between logarithm of templates and their Ct values.",
+      "locator": {
+        "page": 5,
+        "page_label": "5",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 3,
+        "bbox": [
+          165.9,
+          546.9,
+          559.5,
+          607.2
+        ],
+        "line_ids": [
+          "p5-b0003-l1",
+          "p5-b0003-l2",
+          "p5-b0003-l3",
+          "p5-b0003-l4",
+          "p5-b0003-l5"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            286.3,
+            570.8,
+            289.8,
+            577.7
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            289.8,
+            569.3,
+            292.5,
+            578.3
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            339.7,
+            570.8,
+            343.2,
+            577.7
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            343.2,
+            569.3,
+            345.9,
+            578.3
+          ]
+        },
+        {
+          "text": "8",
+          "bbox": [
+            545.1,
+            570.8,
+            548.6,
+            577.7
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            548.6,
+            569.3,
+            551.3,
+            578.3
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            203.6,
+            583.6,
+            207.1,
+            590.6
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            207.1,
+            582.1,
+            210.1,
+            591.2
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            175.1,
+            596.4,
+            178.6,
+            603.4
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            178.6,
+            594.0,
+            181.4,
+            603.3
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p5-b0004",
+      "type": "table_caption_candidate",
+      "text": "Table 2. The components of the optimal reaction system.",
+      "locator": {
+        "page": 5,
+        "page_label": "5",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 3,
+        "bbox": [
+          166.1,
+          623.9,
+          390.1,
+          633.0
+        ],
+        "line_ids": [
+          "p5-b0004-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p5-b0005",
+      "type": "text",
+      "text": "Reagent\nVolume (µL)\nFinal Concentration (nM)",
+      "locator": {
+        "page": 5,
+        "page_label": "5",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 4,
+        "bbox": [
+          244.0,
+          644.5,
+          553.0,
+          654.0
+        ],
+        "line_ids": [
+          "p5-b0005-l1",
+          "p5-b0005-l2",
+          "p5-b0005-l3"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p5-b0006",
+      "type": "text",
+      "text": "2× One-Step RT-PCR Buffer III (TaKaRa)\n10\n/\nEx Taq HS (5 U/µL) (TaKaRa)\n0.4\n/\nPrimeScript RT Enzyme Mix II (TaKaRa)\n0.4\n/\nPEDV(N)-U (20 pmol/µL)\n0.2\n200\nPEDV(N)-D (20 pmol/µL)\n0.2\n200\nPEDV(N)-P (20 pmol/µL)\n0.3\n300\nTGEV(M)-U (20 pmol/µL)\n0.3\n300\nTGEV(M)-D (20 pmol/µL)\n0.3\n300\nTGEV(M)-P (20 pmol/µL)\n0.3\n300",
+      "locator": {
+        "page": 5,
+        "page_label": "5",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 5,
+        "bbox": [
+          179.9,
+          659.9,
+          507.7,
+          757.5
+        ],
+        "line_ids": [
+          "p5-b0006-l1",
+          "p5-b0006-l2",
+          "p5-b0006-l3",
+          "p5-b0006-l4",
+          "p5-b0006-l5",
+          "p5-b0006-l6",
+          "p5-b0006-l7",
+          "p5-b0006-l8",
+          "p5-b0006-l9",
+          "p5-b0006-l10",
+          "p5-b0006-l11",
+          "p5-b0006-l12",
+          "p5-b0006-l13",
+          "p5-b0006-l14",
+          "p5-b0006-l15",
+          "p5-b0006-l16",
+          "p5-b0006-l17",
+          "p5-b0006-l18",
+          "p5-b0006-l19",
+          "p5-b0006-l20",
+          "p5-b0006-l21",
+          "p5-b0006-l22",
+          "p5-b0006-l23",
+          "p5-b0006-l24",
+          "p5-b0006-l25",
+          "p5-b0006-l26",
+          "p5-b0006-l27"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n6 of 12",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 6,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p6-b0001-l1",
+          "p6-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0002",
+      "type": "table_caption_candidate",
+      "text": "Table 2. Cont.",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 6,
+        "bbox": [
+          166.1,
+          97.2,
+          220.4,
+          106.3
+        ],
+        "line_ids": [
+          "p6-b0002-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0003",
+      "type": "text",
+      "text": "Reagent\nVolume (µL)\nFinal Concentration (nM)",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 7,
+        "bbox": [
+          244.0,
+          117.9,
+          553.0,
+          127.4
+        ],
+        "line_ids": [
+          "p6-b0003-l1",
+          "p6-b0003-l2",
+          "p6-b0003-l3"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0004",
+      "type": "text",
+      "text": "PDCoV(M)-U (20 pmol/µL)\n0.2\n200\nPDCoV(M)-D (20 pmol/µL)\n0.2\n200\nPDCoV(M)-P (20 pmol/µL)\n0.2\n200\nSADS-CoV(N)-U (20 pmol/µL)\n0.3\n300\nSADS-CoV(N)-D (20 pmol/µL)\n0.3\n300\nSADS-CoV(N)-P (20 pmol/µL)\n0.3\n300\nNucleic acid template\n2.0\n/\nRNase-free distilled H2O\nUp to 20\n/",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "paragraph": 8,
+        "bbox": [
+          198.6,
+          133.6,
+          507.7,
+          221.1
+        ],
+        "line_ids": [
+          "p6-b0004-l1",
+          "p6-b0004-l2",
+          "p6-b0004-l3",
+          "p6-b0004-l4",
+          "p6-b0004-l5",
+          "p6-b0004-l6",
+          "p6-b0004-l7",
+          "p6-b0004-l8",
+          "p6-b0004-l9",
+          "p6-b0004-l10",
+          "p6-b0004-l11",
+          "p6-b0004-l12",
+          "p6-b0004-l13",
+          "p6-b0004-l14",
+          "p6-b0004-l15",
+          "p6-b0004-l16",
+          "p6-b0004-l17",
+          "p6-b0004-l18",
+          "p6-b0004-l19",
+          "p6-b0004-l20",
+          "p6-b0004-l21",
+          "p6-b0004-l22",
+          "p6-b0004-l23",
+          "p6-b0004-l24"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0005",
+      "type": "heading_candidate",
+      "text": "3.4. Speciﬁcity Analysis",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.4. Speciﬁcity Analysis",
+        "top_section": "3. Results",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          238.3,
+          263.9,
+          248.2
+        ],
+        "line_ids": [
+          "p6-b0005-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0006",
+      "type": "text",
+      "text": "Different porcine viruses were tested to evaluate the speciﬁcity of the quadruplex\nqRT-PCR. The results illustrated that only PEDV, TGEV, PDCoV, and SADS-CoV recorded\ncorresponding signals and generated speciﬁc ampliﬁcation curves, while ASFV, FMDV,\nCSFV, PRRSV, PRV, PoRV, PCV1, and PCV2, could not detect any positive signals and did\nnot demonstrate any ampliﬁcation curves (Figure 2), indicating the extreme speciﬁcity of\nthe quadruplex qRT-PCR.",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.4. Speciﬁcity Analysis",
+        "top_section": "3. Results",
+        "paragraph": 1,
+        "bbox": [
+          166.1,
+          253.9,
+          560.5,
+          326.7
+        ],
+        "line_ids": [
+          "p6-b0006-l1",
+          "p6-b0006-l2",
+          "p6-b0006-l3",
+          "p6-b0006-l4",
+          "p6-b0006-l5",
+          "p6-b0006-l6"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0007",
+      "type": "figure_caption_candidate",
+      "text": "Figure 2. Speciﬁcity analysis. 1: p-TGEV; 2: p-PDCoV; 3: p-SADS-CoV; 4: p-PEDV; 5: PEDV; 6:\nSADS-CoV; 7: PDCoV; 8: TGEV; 9–16: ASFV, FMDV, CSFV, PRRSV, PRV, PoRV, PCV1, and PCV2;\n17: negative control. There were speciﬁc ampliﬁcation curves only for PEDV, TGEV, PDCoV, and\nSADS-CoV.",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.4. Speciﬁcity Analysis",
+        "top_section": "3. Results",
+        "paragraph": 1,
+        "bbox": [
+          165.9,
+          503.4,
+          560.4,
+          550.9
+        ],
+        "line_ids": [
+          "p6-b0007-l1",
+          "p6-b0007-l2",
+          "p6-b0007-l3",
+          "p6-b0007-l4"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0008",
+      "type": "heading_candidate",
+      "text": "3.5. Sensitivity Analysis",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.5. Sensitivity Analysis",
+        "top_section": "3. Results",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          561.3,
+          266.1,
+          571.3
+        ],
+        "line_ids": [
+          "p6-b0008-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0009",
+      "type": "text",
+      "text": "The four standard plasmids were mixed together with a ratio of 1:1:1:1, ten-fold serially\ndiluted from 1.21 × 109 to 1.21 × 100 copies/µL (ﬁnal reaction concentrations: 1.21 × 108",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.5. Sensitivity Analysis",
+        "top_section": "3. Results",
+        "paragraph": 1,
+        "bbox": [
+          166.4,
+          577.1,
+          559.7,
+          599.6
+        ],
+        "line_ids": [
+          "p6-b0009-l1",
+          "p6-b0009-l2"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            265.8,
+            587.7,
+            269.6,
+            595.3
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            269.6,
+            586.0,
+            272.6,
+            596.0
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            324.7,
+            587.7,
+            328.5,
+            595.3
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            328.5,
+            586.0,
+            331.4,
+            596.0
+          ]
+        },
+        {
+          "text": "8",
+          "bbox": [
+            555.0,
+            587.7,
+            558.8,
+            595.3
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0010",
+      "type": "text",
+      "text": "to 1.21 × 10−1 copies/µL), and the sensitivity of the assay was determined. A Ct value\nhigher than 36 cycles was considered as a negative sample. The LOD of each of PEDV,\nTGEV, PDCoV, and SADS-CoV was 1.21 × 102 copies/µL (ﬁnal reaction concentration:\n1.21 × 101 copies/µL) (Figure 3), indicating the high sensitivity of the quadruplex qRT PCR.",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.5. Sensitivity Analysis",
+        "top_section": "3. Results",
+        "paragraph": 2,
+        "bbox": [
+          165.9,
+          598.5,
+          561.0,
+          649.8
+        ],
+        "line_ids": [
+          "p6-b0010-l1",
+          "p6-b0010-l2",
+          "p6-b0010-l3",
+          "p6-b0010-l4"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "−",
+          "bbox": [
+            220.1,
+            599.4,
+            226.2,
+            607.3
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            226.3,
+            600.3,
+            230.1,
+            607.8
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            230.1,
+            598.5,
+            233.4,
+            608.5
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            373.4,
+            625.4,
+            377.2,
+            632.9
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            377.2,
+            623.6,
+            380.8,
+            633.6
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            206.6,
+            637.9,
+            210.4,
+            645.5
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            210.4,
+            636.2,
+            213.4,
+            646.2
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0011",
+      "type": "heading_candidate",
+      "text": "3.6. Repeatability Analysis",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          662.1,
+          275.1,
+          672.0
+        ],
+        "line_ids": [
+          "p6-b0011-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p6-b0012",
+      "type": "text",
+      "text": "To estimate the repeatability of the assay, three plasmid mixtures of 1.21 × 109,\n1.21 × 107, and 1.21 × 105 copies/µL (ﬁnal reaction concentrations: 1.21 × 108, 1.21 × 106,\nand 1.21 × 104 copies/µL) were used to determine the intra-assay and inter-assay variation.\nThe coefﬁcients of variation (CVs) of the intra-assay, and the inter-assay for all the four\nplasmids ranged from 0.16% to 1.48%, and from 0.34% to 1.87%, respectively (Table 3),\nindicating the excellent repeatability of the quadruplex qRT-PCR.",
+      "locator": {
+        "page": 6,
+        "page_label": "6",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 1,
+        "bbox": [
+          165.9,
+          675.9,
+          561.0,
+          750.5
+        ],
+        "line_ids": [
+          "p6-b0012-l1",
+          "p6-b0012-l2",
+          "p6-b0012-l3",
+          "p6-b0012-l4",
+          "p6-b0012-l5",
+          "p6-b0012-l6"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            553.7,
+            675.9,
+            557.5,
+            683.4
+          ]
+        },
+        {
+          "text": "7",
+          "bbox": [
+            206.6,
+            688.4,
+            210.4,
+            696.0
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            275.6,
+            688.4,
+            279.4,
+            696.0
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            279.4,
+            686.7,
+            282.4,
+            696.7
+          ]
+        },
+        {
+          "text": "8",
+          "bbox": [
+            503.8,
+            688.4,
+            507.6,
+            696.0
+          ]
+        },
+        {
+          "text": "6",
+          "bbox": [
+            553.8,
+            688.4,
+            557.5,
+            696.0
+          ]
+        },
+        {
+          "text": "4",
+          "bbox": [
+            225.1,
+            701.0,
+            228.8,
+            708.6
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            228.8,
+            699.3,
+            231.7,
+            709.2
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n7 of 12",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 2,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p7-b0001-l1",
+          "p7-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0002",
+      "type": "figure_caption_candidate",
+      "text": "Figure 3. Sensitivity analysis. 1–10: 1.21 × 109–1.21 × 100 copies/µL (ﬁnal reaction concentrations:\n1.21 × 108 to 1.21 × 10−1 copies/µL) of the standard plasmids. The limit of detection (LOD) of\nall PEDV, TGEV, PDCoV, and SADS-CoV was 1.21 × 102 copies/µL (ﬁnal reaction concentration:\n1.21 × 101 copies/µL).",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 2,
+        "bbox": [
+          165.9,
+          320.5,
+          560.4,
+          371.3
+        ],
+        "line_ids": [
+          "p7-b0002-l1",
+          "p7-b0002-l2",
+          "p7-b0002-l3",
+          "p7-b0002-l4"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            346.4,
+            322.0,
+            349.9,
+            329.0
+          ]
+        },
+        {
+          "text": "0",
+          "bbox": [
+            391.8,
+            322.0,
+            395.3,
+            329.0
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            395.3,
+            320.5,
+            398.0,
+            329.6
+          ]
+        },
+        {
+          "text": "8",
+          "bbox": [
+            204.4,
+            334.8,
+            207.9,
+            341.8
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            207.9,
+            333.3,
+            211.3,
+            342.4
+          ]
+        },
+        {
+          "text": "−",
+          "bbox": [
+            260.8,
+            334.1,
+            266.5,
+            341.3
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            266.5,
+            334.8,
+            270.0,
+            341.8
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            270.0,
+            333.3,
+            273.5,
+            342.4
+          ]
+        },
+        {
+          "text": "2",
+          "bbox": [
+            392.7,
+            347.6,
+            396.2,
+            354.6
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            396.2,
+            346.2,
+            399.3,
+            355.2
+          ]
+        },
+        {
+          "text": "1",
+          "bbox": [
+            202.6,
+            360.5,
+            206.1,
+            367.4
+          ]
+        },
+        {
+          "text": " ",
+          "bbox": [
+            206.1,
+            359.0,
+            208.8,
+            368.0
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0003",
+      "type": "table_caption_candidate",
+      "text": "Table 3. The Ct values and coefﬁcients of variation for repeatability analysis.",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 2,
+        "bbox": [
+          166.1,
+          388.0,
+          469.1,
+          397.0
+        ],
+        "line_ids": [
+          "p7-b0003-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0004",
+      "type": "text",
+      "text": "Intra-Assay\nInter-Assay",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 3,
+        "bbox": [
+          347.0,
+          409.1,
+          520.0,
+          418.0
+        ],
+        "line_ids": [
+          "p7-b0004-l1",
+          "p7-b0004-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0005",
+      "type": "text",
+      "text": "Plasmid\nConcentration",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 4,
+        "bbox": [
+          185.1,
+          411.6,
+          301.6,
+          427.2
+        ],
+        "line_ids": [
+          "p7-b0005-l1",
+          "p7-b0005-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0006",
+      "type": "text",
+      "text": "(Copies/µL)",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 5,
+        "bbox": [
+          248.6,
+          422.0,
+          296.9,
+          431.5
+        ],
+        "line_ids": [
+          "p7-b0006-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0007",
+      "type": "text",
+      "text": "x\nSD\nCV (%)\nx\nSD\nCV (%)",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 6,
+        "bbox": [
+          326.5,
+          424.8,
+          553.1,
+          433.8
+        ],
+        "line_ids": [
+          "p7-b0007-l1",
+          "p7-b0007-l2",
+          "p7-b0007-l3",
+          "p7-b0007-l4",
+          "p7-b0007-l5",
+          "p7-b0007-l6"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0008",
+      "type": "text",
+      "text": "p-PEDV",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 7,
+        "bbox": [
+          185.4,
+          451.4,
+          218.1,
+          460.4
+        ],
+        "line_ids": [
+          "p7-b0008-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0009",
+      "type": "text",
+      "text": "1.21 × 109\n11.96\n0.13\n1.09\n11.88\n0.04\n0.34\n1.21 × 107\n18.36\n0.14\n0.76\n18.30\n0.18\n0.98\n1.21 × 105\n24.44\n0.06\n0.25\n24.52\n0.16\n0.65",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 8,
+        "bbox": [
+          252.2,
+          439.3,
+          546.2,
+          472.8
+        ],
+        "line_ids": [
+          "p7-b0009-l1",
+          "p7-b0009-l2",
+          "p7-b0009-l3",
+          "p7-b0009-l4",
+          "p7-b0009-l5",
+          "p7-b0009-l6",
+          "p7-b0009-l7",
+          "p7-b0009-l8",
+          "p7-b0009-l9",
+          "p7-b0009-l10",
+          "p7-b0009-l11",
+          "p7-b0009-l12",
+          "p7-b0009-l13",
+          "p7-b0009-l14",
+          "p7-b0009-l15",
+          "p7-b0009-l16",
+          "p7-b0009-l17",
+          "p7-b0009-l18",
+          "p7-b0009-l19",
+          "p7-b0009-l20",
+          "p7-b0009-l21"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            288.8,
+            439.3,
+            292.3,
+            446.2
+          ]
+        },
+        {
+          "text": "7",
+          "bbox": [
+            288.8,
+            450.6,
+            292.3,
+            457.6
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            288.8,
+            462.0,
+            292.3,
+            469.0
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0010",
+      "type": "text",
+      "text": "p-TGEV",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 9,
+        "bbox": [
+          185.4,
+          485.6,
+          218.1,
+          494.5
+        ],
+        "line_ids": [
+          "p7-b0010-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0011",
+      "type": "text",
+      "text": "1.21 × 109\n12.97\n0.05\n0.39\n12.87\n0.12\n0.93\n1.21 × 107\n19.26\n0.03\n0.16\n19.12\n0.17\n0.89\n1.21 × 105\n25.12\n0.19\n0.76\n25.10\n0.09\n0.36",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 10,
+        "bbox": [
+          252.2,
+          473.4,
+          546.2,
+          506.9
+        ],
+        "line_ids": [
+          "p7-b0011-l1",
+          "p7-b0011-l2",
+          "p7-b0011-l3",
+          "p7-b0011-l4",
+          "p7-b0011-l5",
+          "p7-b0011-l6",
+          "p7-b0011-l7",
+          "p7-b0011-l8",
+          "p7-b0011-l9",
+          "p7-b0011-l10",
+          "p7-b0011-l11",
+          "p7-b0011-l12",
+          "p7-b0011-l13",
+          "p7-b0011-l14",
+          "p7-b0011-l15",
+          "p7-b0011-l16",
+          "p7-b0011-l17",
+          "p7-b0011-l18",
+          "p7-b0011-l19",
+          "p7-b0011-l20",
+          "p7-b0011-l21"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            288.8,
+            473.4,
+            292.3,
+            480.4
+          ]
+        },
+        {
+          "text": "7",
+          "bbox": [
+            288.8,
+            484.8,
+            292.3,
+            491.7
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            288.8,
+            496.1,
+            292.3,
+            503.1
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0012",
+      "type": "text",
+      "text": "p-PDCoV",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 11,
+        "bbox": [
+          182.5,
+          519.7,
+          221.0,
+          528.7
+        ],
+        "line_ids": [
+          "p7-b0012-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0013",
+      "type": "text",
+      "text": "1.21 × 109\n11.84\n0.10\n0.84\n11.72\n0.12\n1.02\n1.21 × 107\n18.27\n0.27\n1.48\n18.55\n0.10\n0.54\n1.21 × 105\n24.41\n0.14\n0.57\n24.67\n0.15\n0.61",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 12,
+        "bbox": [
+          252.2,
+          507.5,
+          546.2,
+          541.1
+        ],
+        "line_ids": [
+          "p7-b0013-l1",
+          "p7-b0013-l2",
+          "p7-b0013-l3",
+          "p7-b0013-l4",
+          "p7-b0013-l5",
+          "p7-b0013-l6",
+          "p7-b0013-l7",
+          "p7-b0013-l8",
+          "p7-b0013-l9",
+          "p7-b0013-l10",
+          "p7-b0013-l11",
+          "p7-b0013-l12",
+          "p7-b0013-l13",
+          "p7-b0013-l14",
+          "p7-b0013-l15",
+          "p7-b0013-l16",
+          "p7-b0013-l17",
+          "p7-b0013-l18",
+          "p7-b0013-l19",
+          "p7-b0013-l20",
+          "p7-b0013-l21"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            288.8,
+            507.5,
+            292.3,
+            514.5
+          ]
+        },
+        {
+          "text": "7",
+          "bbox": [
+            288.8,
+            518.9,
+            292.3,
+            525.9
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            288.8,
+            530.3,
+            292.3,
+            537.2
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0014",
+      "type": "text",
+      "text": "p-SADS-CoV",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 13,
+        "bbox": [
+          175.6,
+          553.8,
+          228.0,
+          562.8
+        ],
+        "line_ids": [
+          "p7-b0014-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0015",
+      "type": "text",
+      "text": "1.21 × 109\n11.51\n0.02\n0.17\n11.79\n0.22\n1.87\n1.21 × 107\n17.81\n0.06\n0.34\n17.95\n0.18\n1.00\n1.21 × 105\n24.51\n0.35\n1.43\n24.75\n0.11\n0.44",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.6. Repeatability Analysis",
+        "top_section": "3. Results",
+        "paragraph": 14,
+        "bbox": [
+          252.2,
+          541.6,
+          546.2,
+          575.2
+        ],
+        "line_ids": [
+          "p7-b0015-l1",
+          "p7-b0015-l2",
+          "p7-b0015-l3",
+          "p7-b0015-l4",
+          "p7-b0015-l5",
+          "p7-b0015-l6",
+          "p7-b0015-l7",
+          "p7-b0015-l8",
+          "p7-b0015-l9",
+          "p7-b0015-l10",
+          "p7-b0015-l11",
+          "p7-b0015-l12",
+          "p7-b0015-l13",
+          "p7-b0015-l14",
+          "p7-b0015-l15",
+          "p7-b0015-l16",
+          "p7-b0015-l17",
+          "p7-b0015-l18",
+          "p7-b0015-l19",
+          "p7-b0015-l20",
+          "p7-b0015-l21"
+        ]
+      },
+      "flags": [
+        "small_glyph_requires_visual_review"
+      ],
+      "small_glyph_candidates": [
+        {
+          "text": "9",
+          "bbox": [
+            288.8,
+            541.6,
+            292.3,
+            548.6
+          ]
+        },
+        {
+          "text": "7",
+          "bbox": [
+            288.8,
+            553.0,
+            292.3,
+            560.0
+          ]
+        },
+        {
+          "text": "5",
+          "bbox": [
+            288.8,
+            564.4,
+            292.3,
+            571.4
+          ]
+        }
+      ],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0016",
+      "type": "heading_candidate",
+      "text": "3.7. Detection Results of the Clinical Samples",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          593.5,
+          350.0,
+          603.5
+        ],
+        "line_ids": [
+          "p7-b0016-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0017",
+      "type": "text",
+      "text": "The developed assay was used to evaluate the 3236 clinical fecal samples from Guangxi\nprovince, China. The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).\nFurthermore, the co-infection rates of PEDV/TGEV and PEDV/PDCoV were 0.06% (2/3236)\nand 1.42% (46/3236), respectively (Table 4).",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 1,
+        "bbox": [
+          166.1,
+          609.3,
+          561.0,
+          669.4
+        ],
+        "line_ids": [
+          "p7-b0017-l1",
+          "p7-b0017-l2",
+          "p7-b0017-l3",
+          "p7-b0017-l4",
+          "p7-b0017-l5"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p7-b0018",
+      "type": "text",
+      "text": "All of the 3236 clinical samples were also evaluated by the multiplex qRT-PCR estab-\nlished by Huang et al. [37], and the positive rates of PEDV, TGEV, PDCoV, and SADS-CoV\nwere 17.67% (572/3236), 0.46% (15/3236), 12.89% (417/3236), and 0.15% (5/3236), respec-\ntively. The coincidence rates between these two methods were 99.41%, 100%, 99.72%, and\n100%, respectively (Table 5).",
+      "locator": {
+        "page": 7,
+        "page_label": "7",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 2,
+        "bbox": [
+          165.9,
+          672.0,
+          560.9,
+          732.2
+        ],
+        "line_ids": [
+          "p7-b0018-l1",
+          "p7-b0018-l2",
+          "p7-b0018-l3",
+          "p7-b0018-l4",
+          "p7-b0018-l5"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n8 of 12",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 3,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p8-b0001-l1",
+          "p8-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0002",
+      "type": "table_caption_candidate",
+      "text": "Table 4. Evaluation results of the clinical samples.",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 3,
+        "bbox": [
+          166.1,
+          97.3,
+          363.8,
+          106.4
+        ],
+        "line_ids": [
+          "p8-b0002-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0003",
+      "type": "text",
+      "text": "Number of Positive Samples",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 4,
+        "bbox": [
+          298.7,
+          120.4,
+          416.0,
+          129.4
+        ],
+        "line_ids": [
+          "p8-b0003-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0004",
+      "type": "text",
+      "text": "Date\nNumber",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 5,
+        "bbox": [
+          64.1,
+          134.8,
+          152.3,
+          144.0
+        ],
+        "line_ids": [
+          "p8-b0004-l1",
+          "p8-b0004-l2"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0005",
+      "type": "text",
+      "text": "PEDV + TGEV",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 6,
+        "bbox": [
+          410.6,
+          136.2,
+          471.9,
+          145.1
+        ],
+        "line_ids": [
+          "p8-b0005-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0006",
+      "type": "text",
+      "text": "PEDV + PDCoV",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 7,
+        "bbox": [
+          485.9,
+          136.2,
+          552.6,
+          145.1
+        ],
+        "line_ids": [
+          "p8-b0006-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0007",
+      "type": "text",
+      "text": "PEDV (%)\nTGEV (%)\nPDCoV (%)\nSADS-CoV",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 8,
+        "bbox": [
+          165.8,
+          136.2,
+          395.7,
+          150.6
+        ],
+        "line_ids": [
+          "p8-b0007-l1",
+          "p8-b0007-l2",
+          "p8-b0007-l3",
+          "p8-b0007-l4"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0008",
+      "type": "text",
+      "text": "(%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 9,
+        "bbox": [
+          364.9,
+          147.1,
+          378.9,
+          156.1
+        ],
+        "line_ids": [
+          "p8-b0008-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0009",
+      "type": "text",
+      "text": "(%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 10,
+        "bbox": [
+          434.0,
+          147.1,
+          447.9,
+          156.1
+        ],
+        "line_ids": [
+          "p8-b0009-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0010",
+      "type": "text",
+      "text": "(%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 11,
+        "bbox": [
+          512.0,
+          147.1,
+          525.9,
+          156.1
+        ],
+        "line_ids": [
+          "p8-b0010-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0011",
+      "type": "text",
+      "text": "October, 2020\n200\n26 (13.00%)\n3 (1.50%)\n30 (15.00%)\n0\n0\n15 (7.50%)\nMarch, 2021\n112\n32 (28.57%)\n1 (0.89%)\n71 (63.39%)\n0\n1 (0.89%)\n12 (10.71%)\nOctober, 2021\n37\n6 (16.22%)\n0\n0\n0\n0\n0\nNovember, 2021\n217\n3 (1.38%)\n0\n1 (0.46%)\n0\n0\n0\nJanuary, 2022\n314\n90 (28.66%)\n0\n64 (20.38%)\n0\n0\n4 (1.27%)\nFebruary, 2022\n394\n110 (27.92%)\n0\n74 (18.78%)\n0\n0\n1 (0.25%)\nMarch, 2022\n244\n16 (6.56%)\n0\n40 (16.39%)\n0\n0\n0\nApril, 2022\n378\n95 (25.13%)\n1 (0.26%)\n26 (6.88%)\n0\n0\n2 (0.53%)\nMay, 2022\n30\n4 (13.33%)\n0\n0\n0\n0\n0\nJune, 2022\n496\n58 (11.69%)\n0\n2 (0.40%)\n0\n0\n0\nJuly, 2022\n287\n47 (16.38%)\n0\n33 (11.50%)\n0\n0\n4 (1.39%)\nAugust, 2022\n76\n14 (18.42%)\n2 (2.63%)\n11 (14.47%)\n0\n0\n0\nSeptember, 2022\n92\n23 (25.00%)\n2 (2.17%)\n16 (17.39%)\n1 (1.09%)\n0\n2 (2.17%)\nOctober, 2022\n359\n67 (18.66%)\n6 (1.67%)\n58 (16.16%)\n4 (1.11%)\n1 (0.28%)\n6 (1.67%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 12,
+        "bbox": [
+          41.7,
+          163.0,
+          541.5,
+          314.4
+        ],
+        "line_ids": [
+          "p8-b0011-l1",
+          "p8-b0011-l2",
+          "p8-b0011-l3",
+          "p8-b0011-l4",
+          "p8-b0011-l5",
+          "p8-b0011-l6",
+          "p8-b0011-l7",
+          "p8-b0011-l8",
+          "p8-b0011-l9",
+          "p8-b0011-l10",
+          "p8-b0011-l11",
+          "p8-b0011-l12",
+          "p8-b0011-l13",
+          "p8-b0011-l14",
+          "p8-b0011-l15",
+          "p8-b0011-l16",
+          "p8-b0011-l17",
+          "p8-b0011-l18",
+          "p8-b0011-l19",
+          "p8-b0011-l20",
+          "p8-b0011-l21",
+          "p8-b0011-l22",
+          "p8-b0011-l23",
+          "p8-b0011-l24",
+          "p8-b0011-l25",
+          "p8-b0011-l26",
+          "p8-b0011-l27",
+          "p8-b0011-l28",
+          "p8-b0011-l29",
+          "p8-b0011-l30",
+          "p8-b0011-l31",
+          "p8-b0011-l32",
+          "p8-b0011-l33",
+          "p8-b0011-l34",
+          "p8-b0011-l35",
+          "p8-b0011-l36",
+          "p8-b0011-l37",
+          "p8-b0011-l38",
+          "p8-b0011-l39",
+          "p8-b0011-l40",
+          "p8-b0011-l41",
+          "p8-b0011-l42",
+          "p8-b0011-l43",
+          "p8-b0011-l44",
+          "p8-b0011-l45",
+          "p8-b0011-l46",
+          "p8-b0011-l47",
+          "p8-b0011-l48",
+          "p8-b0011-l49",
+          "p8-b0011-l50",
+          "p8-b0011-l51",
+          "p8-b0011-l52",
+          "p8-b0011-l53",
+          "p8-b0011-l54",
+          "p8-b0011-l55",
+          "p8-b0011-l56",
+          "p8-b0011-l57",
+          "p8-b0011-l58",
+          "p8-b0011-l59",
+          "p8-b0011-l60",
+          "p8-b0011-l61",
+          "p8-b0011-l62",
+          "p8-b0011-l63",
+          "p8-b0011-l64",
+          "p8-b0011-l65",
+          "p8-b0011-l66",
+          "p8-b0011-l67",
+          "p8-b0011-l68",
+          "p8-b0011-l69",
+          "p8-b0011-l70",
+          "p8-b0011-l71",
+          "p8-b0011-l72",
+          "p8-b0011-l73",
+          "p8-b0011-l74",
+          "p8-b0011-l75",
+          "p8-b0011-l76",
+          "p8-b0011-l77",
+          "p8-b0011-l78",
+          "p8-b0011-l79",
+          "p8-b0011-l80",
+          "p8-b0011-l81",
+          "p8-b0011-l82",
+          "p8-b0011-l83",
+          "p8-b0011-l84",
+          "p8-b0011-l85",
+          "p8-b0011-l86",
+          "p8-b0011-l87",
+          "p8-b0011-l88",
+          "p8-b0011-l89",
+          "p8-b0011-l90",
+          "p8-b0011-l91",
+          "p8-b0011-l92",
+          "p8-b0011-l93",
+          "p8-b0011-l94",
+          "p8-b0011-l95",
+          "p8-b0011-l96",
+          "p8-b0011-l97",
+          "p8-b0011-l98",
+          "p8-b0011-l99",
+          "p8-b0011-l100",
+          "p8-b0011-l101",
+          "p8-b0011-l102",
+          "p8-b0011-l103",
+          "p8-b0011-l104",
+          "p8-b0011-l105",
+          "p8-b0011-l106",
+          "p8-b0011-l107",
+          "p8-b0011-l108",
+          "p8-b0011-l109",
+          "p8-b0011-l110",
+          "p8-b0011-l111",
+          "p8-b0011-l112"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0012",
+      "type": "text",
+      "text": "Total\n3236\n591 (18.26%)\n15 (0.46%)\n426 (13.16%)\n5 (0.15%)\n2 (0.06%)\n46 (1.42%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 13,
+        "bbox": [
+          64.0,
+          321.2,
+          539.3,
+          330.1
+        ],
+        "line_ids": [
+          "p8-b0012-l1",
+          "p8-b0012-l2",
+          "p8-b0012-l3",
+          "p8-b0012-l4",
+          "p8-b0012-l5",
+          "p8-b0012-l6",
+          "p8-b0012-l7",
+          "p8-b0012-l8"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0013",
+      "type": "table_caption_candidate",
+      "text": "Table 5. Agreements of the detection results by the developed and the reference multiplex qRT-PCR.",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 13,
+        "bbox": [
+          166.1,
+          356.8,
+          559.3,
+          365.8
+        ],
+        "line_ids": [
+          "p8-b0013-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0014",
+      "type": "text",
+      "text": "Positive Samples",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 14,
+        "bbox": [
+          381.5,
+          377.9,
+          451.5,
+          386.8
+        ],
+        "line_ids": [
+          "p8-b0014-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0015",
+      "type": "text",
+      "text": "Method",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 15,
+        "bbox": [
+          203.9,
+          387.0,
+          236.3,
+          396.0
+        ],
+        "line_ids": [
+          "p8-b0015-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0016",
+      "type": "text",
+      "text": "PEDV (%)\nTGEV (%)\nPDCoV (%)\nSADS-CoV (%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 16,
+        "bbox": [
+          288.7,
+          393.6,
+          551.5,
+          402.6
+        ],
+        "line_ids": [
+          "p8-b0016-l1",
+          "p8-b0016-l2",
+          "p8-b0016-l3",
+          "p8-b0016-l4"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0017",
+      "type": "text",
+      "text": "The developed\nquadruplex qRT-PCR",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 17,
+        "bbox": [
+          177.5,
+          409.5,
+          262.4,
+          429.4
+        ],
+        "line_ids": [
+          "p8-b0017-l1",
+          "p8-b0017-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0018",
+      "type": "text",
+      "text": "591/3236\n(18.26%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 18,
+        "bbox": [
+          291.0,
+          409.5,
+          327.9,
+          429.4
+        ],
+        "line_ids": [
+          "p8-b0018-l1",
+          "p8-b0018-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0019",
+      "type": "text",
+      "text": "15/3236\n(0.46%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 19,
+        "bbox": [
+          361.1,
+          409.5,
+          393.4,
+          429.4
+        ],
+        "line_ids": [
+          "p8-b0019-l1",
+          "p8-b0019-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0020",
+      "type": "text",
+      "text": "426/3236\n(13.16%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 20,
+        "bbox": [
+          426.6,
+          409.5,
+          463.4,
+          429.4
+        ],
+        "line_ids": [
+          "p8-b0020-l1",
+          "p8-b0020-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0021",
+      "type": "text",
+      "text": "5/3236\n(0.15%)\nThe reference multiplex",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 21,
+        "bbox": [
+          173.2,
+          409.5,
+          534.4,
+          440.4
+        ],
+        "line_ids": [
+          "p8-b0021-l1",
+          "p8-b0021-l2",
+          "p8-b0021-l3"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0022",
+      "type": "text",
+      "text": "qRT-PCR",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 22,
+        "bbox": [
+          201.7,
+          442.4,
+          238.2,
+          451.3
+        ],
+        "line_ids": [
+          "p8-b0022-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0023",
+      "type": "text",
+      "text": "572/3236\n(17.67%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 23,
+        "bbox": [
+          291.0,
+          431.4,
+          327.9,
+          451.3
+        ],
+        "line_ids": [
+          "p8-b0023-l1",
+          "p8-b0023-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0024",
+      "type": "text",
+      "text": "15/3236\n(0.46%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 24,
+        "bbox": [
+          361.1,
+          431.4,
+          393.4,
+          451.3
+        ],
+        "line_ids": [
+          "p8-b0024-l1",
+          "p8-b0024-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0025",
+      "type": "text",
+      "text": "417/3236\n(12.89%)",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 25,
+        "bbox": [
+          426.6,
+          431.4,
+          463.4,
+          451.3
+        ],
+        "line_ids": [
+          "p8-b0025-l1",
+          "p8-b0025-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0026",
+      "type": "text",
+      "text": "5/3236\n(0.15%)\nAgreements\n99.41%\n100%\n99.72%\n100%",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "paragraph": 26,
+        "bbox": [
+          196.0,
+          431.4,
+          534.4,
+          462.3
+        ],
+        "line_ids": [
+          "p8-b0026-l1",
+          "p8-b0026-l2",
+          "p8-b0026-l3",
+          "p8-b0026-l4",
+          "p8-b0026-l5",
+          "p8-b0026-l6",
+          "p8-b0026-l7"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0027",
+      "type": "heading_candidate",
+      "text": "4. Discussion",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          480.7,
+          227.3,
+          490.7
+        ],
+        "line_ids": [
+          "p8-b0027-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0028",
+      "type": "text",
+      "text": "PEDV, TGEV, PDCoV, and SADS-CoV cause similar symptoms of dehydration, diar-\nrhea, vomiting, and loss of weight in infected piglets [4,5], and the accurate differential\ndiagnosis of these diseases has depended on laboratory testing and diagnosis. The multi-\nplex RT-PCR/qRT-PCR have been reported for the differential detection of two or more than\ntwo of these four porcine enteric CoVs [26–39]. In our developed quadruplex qRT-PCR, the\nspeciﬁc primers and probes targeted the conserved regions of PEDV N, TGEV M, PDCoV\nM, and SADS-CoV N genes, respectively. The assay could speciﬁcally detect PEDV, TGEV,\nPDCoV, and SADS-CoV, and had no cross-reaction with other porcine viruses that are\ncirculating in Chinese pig herds at present. The LOD was 121 copies/µL (ﬁnal reaction\nconcentration of 12.1 copies/µL) for four standard plasmids, and the intra- and inter-assay\nCVs were between 0.16% and 1.87%. These showed the extreme speciﬁcity, high sensitivity,\nand excellent repeatability of the assay. Furthermore, to validate its application in the\nﬁeld, the 3236 clinical samples were tested by the developed assay. Meanwhile, these 3236\nclinical samples were also tested by the multiplex qRT-PCR established by Huang et al. [37],\nand the results indicated that the two methods had a compliance rate of more than 99%,\nwhich conﬁrmed the usefulness of the developed quadruplex qRT-PCR. This assay used\nthe combination of PEDV N, TGEV M, PDCoV M, and SADS-CoV N genes, which was\ndifferent from the combination of the different genes in the previous reports [37,39], and\nprovided a new choice for the detection of these four porcine enteric coronaviruses.",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": 1,
+        "bbox": [
+          166.0,
+          496.3,
+          560.9,
+          732.3
+        ],
+        "line_ids": [
+          "p8-b0028-l1",
+          "p8-b0028-l2",
+          "p8-b0028-l3",
+          "p8-b0028-l4",
+          "p8-b0028-l5",
+          "p8-b0028-l6",
+          "p8-b0028-l7",
+          "p8-b0028-l8",
+          "p8-b0028-l9",
+          "p8-b0028-l10",
+          "p8-b0028-l11",
+          "p8-b0028-l12",
+          "p8-b0028-l13",
+          "p8-b0028-l14",
+          "p8-b0028-l15",
+          "p8-b0028-l16",
+          "p8-b0028-l17",
+          "p8-b0028-l18",
+          "p8-b0028-l19"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p8-b0029",
+      "type": "text",
+      "text": "The 3236 ﬁeld samples from Guangxi province between October 2020 and October\n2022 were tested by the developed assay. The positive rates of PEDV, TGEV, PDCoV,\nand SADS-CoV were 18.26% (591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15%,\nrespectively, indicating that PEDV and PDCoV were the predominant porcine enteric",
+      "locator": {
+        "page": 8,
+        "page_label": "8",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": 2,
+        "bbox": [
+          166.4,
+          734.8,
+          560.5,
+          782.5
+        ],
+        "line_ids": [
+          "p8-b0029-l1",
+          "p8-b0029-l2",
+          "p8-b0029-l3",
+          "p8-b0029-l4"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p9-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n9 of 12",
+      "locator": {
+        "page": 9,
+        "page_label": "9",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": 3,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p9-b0001-l1",
+          "p9-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p9-b0002",
+      "type": "text",
+      "text": "CoVs circulating in Guangxi province, and TGEV still occasionally occurred in pig herds,\nwhile positive samples of SADS-CoV were also found in three pig farms in 2022. It was\nnoteworthy that the co-infection rates of PEDV/PDCoV and PEDV/TGEV were 1.42%\n(46/3236), and 0.06% (2/3236), respectively, indicating that PEDV and PDCoV co-infection\nremained prevalent in pig herds in Guangxi province. Recently, some reports showed\nthat PEDV, TGEV, and PDCoV were common in many pig herds in China, and PEDV was\nusually more frequently found than other porcine enteric CoVs, while the co-infection of\nPEDV/PDCoV was the most common [13,24,32,33,36–39,41]. For example, Li et al. reported\nthat 7107 samples from South–Central China showed positive rates of 56.13%, 0.91%, 8.24%,\nand 2.11% for PEDV, TGEV, PoRV-A, and PDCoV, respectively, and co-infection rates of\n1.36%, 0.31%, and 0.04% for PEDV and PoRV-A, PEDV and PDCoV, and PEDV and TGEV,\nrespectively [13]. Zhang et al. reported that 2987 samples from Eastern–Southern China\nshowed positive rates of 57.32%, 27.22%, 0.70%, 0.84%, and 0.23% for PEDV, PDCoV, TGEV,\nPoRV, and SADS-CoV, respectively, and PEDV/PDCoV co-infection was the most frequent\n(12.72%) [24]. Si et al. reported that 181 samples from Southern China showed positive\nrates of 30.94%, 17.67%, 11.6%, 9.39%, and 0.55% for PEDV, PDCoV, SADS-CoV, PoRV-A,\nand TGEV, respectively, with the highest co-infection rate (9.39%) of PEDV/PDCoV [32].\nCompared with PEDV and PDCoV, the positive rate of TGEV was relatively low in many\nprovinces in China [13,24,32,39], but more attention still needs to be paid to this virus\nsince it might cause high morbidity and mortality [42]. Furthermore, since co-infections\nof different enteric CoVs enhance the disease severity in piglets, aggravating the diseases\nand resulting in heavy losses [43,44], great attention should be attached to the harm of the\nco-infection of porcine enteric CoVs to the pig industry.",
+      "locator": {
+        "page": 9,
+        "page_label": "9",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": 4,
+        "bbox": [
+          165.9,
+          97.6,
+          561.0,
+          383.8
+        ],
+        "line_ids": [
+          "p9-b0002-l1",
+          "p9-b0002-l2",
+          "p9-b0002-l3",
+          "p9-b0002-l4",
+          "p9-b0002-l5",
+          "p9-b0002-l6",
+          "p9-b0002-l7",
+          "p9-b0002-l8",
+          "p9-b0002-l9",
+          "p9-b0002-l10",
+          "p9-b0002-l11",
+          "p9-b0002-l12",
+          "p9-b0002-l13",
+          "p9-b0002-l14",
+          "p9-b0002-l15",
+          "p9-b0002-l16",
+          "p9-b0002-l17",
+          "p9-b0002-l18",
+          "p9-b0002-l19",
+          "p9-b0002-l20",
+          "p9-b0002-l21",
+          "p9-b0002-l22",
+          "p9-b0002-l23"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p9-b0003",
+      "type": "text",
+      "text": "From October 2016 to May 2017, SADS was observed in Guangdong province, South-\nern China, with up to 90% mortality for piglets younger than 5 days old. The causative\nagent, SADS-CoV, was identiﬁed in 2017 [14]. SADS-CoV was subsequently reported in\nFujian province in 2018 [24], and in Guangxi province in 2021 [17]. To date, SADS-CoV\nhas only been reported in Guangdong, Fujian, Liaoning, Gansu, and Guangxi provinces\nof China, and not yet discovered in other countries [16,17,24,37,45]. However, the disease\nre-emerged in Guangdong province one year after the ﬁrst outbreak [46]. Therefore, this\nvirus needs to be continuously surveyed in Guangxi province in case of it re-emerging. In\nour study, the 3236 clinical samples from Guangxi province were evaluated for SADS-CoV,\nand 0.15% (5/3236) of the samples were found to be positive for SADS-CoV, indicating that\nSADS-CoV has been circulating in some pig herds since it was ﬁrst identiﬁed in Guangxi\nprovince in 2021, even if the virus has not yet caused massive piglet diarrhea in Guangxi\nprovince since the outbreak of SADS in Guangdong province in 2017. Furthermore, since\nGuangxi province is located to the west of Guangdong province and has a border of nearly\n1000 km with Guangdong province, and a huge amount of people and vehicles travel\nbetween the two provinces, and with a large volume of animal and animal product trades,\nthere is a great risk of SADS-CoV spreading from Guangdong to Guangxi province, which\nraises more than 40-million pigs each year. Therefore, it is necessary to strengthen mon-\nitoring, ensure a timely grasp of any epidemic situation, and provide basic data for the\naccurate prevention and control of SADS, and this developed assay can provide a speciﬁc,\nsensitive, and accurate method for testing this pathogen.",
+      "locator": {
+        "page": 9,
+        "page_label": "9",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": 5,
+        "bbox": [
+          165.9,
+          386.4,
+          560.9,
+          647.4
+        ],
+        "line_ids": [
+          "p9-b0003-l1",
+          "p9-b0003-l2",
+          "p9-b0003-l3",
+          "p9-b0003-l4",
+          "p9-b0003-l5",
+          "p9-b0003-l6",
+          "p9-b0003-l7",
+          "p9-b0003-l8",
+          "p9-b0003-l9",
+          "p9-b0003-l10",
+          "p9-b0003-l11",
+          "p9-b0003-l12",
+          "p9-b0003-l13",
+          "p9-b0003-l14",
+          "p9-b0003-l15",
+          "p9-b0003-l16",
+          "p9-b0003-l17",
+          "p9-b0003-l18",
+          "p9-b0003-l19",
+          "p9-b0003-l20",
+          "p9-b0003-l21"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p9-b0004",
+      "type": "text",
+      "text": "It is noteworthy that only ASFV, FMDV, CSFV, PRRSV, PRV, PoRV, PCV1, and PCV2\nwere used to evaluate the speciﬁcity of the developed quadruplex qRT-PCR in this study.\nThese viruses are the common pathogens circulating in the ﬁeld in China nowadays, so\nthey were used as the control viruses for speciﬁcity analysis of the developed assay. Other\ncommonly circulating viruses, for example, hepatitis E virus (HEV), porcine kobuvirus,\nporcine astrovirus, and porcine torovirus, were not used to evaluate the speciﬁcity of the\ndeveloped assay. The other issue is that genetic diversity of these viruses exists in the\nﬁeld, and these viruses should be consistently monitored to obtain information on their\ngenetic variation promptly in order to adjust the primers and probes timely according",
+      "locator": {
+        "page": 9,
+        "page_label": "9",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": 6,
+        "bbox": [
+          166.0,
+          650.0,
+          561.0,
+          760.4
+        ],
+        "line_ids": [
+          "p9-b0004-l1",
+          "p9-b0004-l2",
+          "p9-b0004-l3",
+          "p9-b0004-l4",
+          "p9-b0004-l5",
+          "p9-b0004-l6",
+          "p9-b0004-l7",
+          "p9-b0004-l8",
+          "p9-b0004-l9"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n10 of 12",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": 7,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p10-b0001-l1",
+          "p10-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0002",
+      "type": "text",
+      "text": "to the genetic variation in the circulating viruses, which will ensure that the established\nmethod can accurately detect the clinical epidemic strains.",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "paragraph": 8,
+        "bbox": [
+          166.4,
+          97.6,
+          559.3,
+          120.2
+        ],
+        "line_ids": [
+          "p10-b0002-l1",
+          "p10-b0002-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0003",
+      "type": "heading_candidate",
+      "text": "5. Conclusions",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "5. Conclusions",
+        "top_section": "5. Conclusions",
+        "paragraph": null,
+        "bbox": [
+          166.4,
+          132.5,
+          233.4,
+          142.5
+        ],
+        "line_ids": [
+          "p10-b0003-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0004",
+      "type": "text",
+      "text": "PEDV, TGEV, PDCoV, and SADS-CoV are the important porcine enteric coronaviruses\nthat seriously threaten the pig industry all over the world. In this study, a quadruplex qRT-\nPCR was developed to differentially detect these four viruses, with extreme speciﬁcity, high\nsensitivity, and excellent repeatability. The assay could be used to test the four pathogens\nin one reaction at the same time and was an efﬁcient method to simultaneously detect and\ndifferentiate PEDV, TGEV, PDCoV, and SADS-CoV.",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "5. Conclusions",
+        "top_section": "5. Conclusions",
+        "paragraph": 1,
+        "bbox": [
+          166.4,
+          148.2,
+          560.9,
+          220.9
+        ],
+        "line_ids": [
+          "p10-b0004-l1",
+          "p10-b0004-l2",
+          "p10-b0004-l3",
+          "p10-b0004-l4",
+          "p10-b0004-l5",
+          "p10-b0004-l6"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0005",
+      "type": "text",
+      "text": "Author Contributions: H.Z. and F.L. contributed to the experiments and manuscript drafting. K.S.\ncontributed to the study design and manuscript revision. K.Z., S.F., Y.Y., C.X., S.Q. and W.L. con-\ntributed to sample collection and data analysis. Z.L. contributed to manuscript editing. All authors\nhave read and agreed to the published version of the manuscript.",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "5. Conclusions",
+        "top_section": "5. Conclusions",
+        "paragraph": 2,
+        "bbox": [
+          166.0,
+          235.3,
+          560.8,
+          279.5
+        ],
+        "line_ids": [
+          "p10-b0005-l1",
+          "p10-b0005-l2",
+          "p10-b0005-l3",
+          "p10-b0005-l4"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0006",
+      "type": "text",
+      "text": "Funding: This study was supported by the Key Research and Development Program (No. AB21238003)\nof Guangxi Science and Technology Bureau, China, and the Agricultural Science and Technology\nProgram (No. Z2022193, No. Z2022202) of Guangxi Agricultural and Rural Bureau, China.",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "5. Conclusions",
+        "top_section": "5. Conclusions",
+        "paragraph": 3,
+        "bbox": [
+          166.4,
+          288.1,
+          563.2,
+          320.6
+        ],
+        "line_ids": [
+          "p10-b0006-l1",
+          "p10-b0006-l2",
+          "p10-b0006-l3"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0007",
+      "type": "text",
+      "text": "Institutional Review Board Statement: This study was approved by Guangxi Center for Animal\nDisease Control and Prevention (CADC) (No. 2020-A-02).",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "5. Conclusions",
+        "top_section": "5. Conclusions",
+        "paragraph": 4,
+        "bbox": [
+          166.4,
+          329.2,
+          559.3,
+          350.0
+        ],
+        "line_ids": [
+          "p10-b0007-l1",
+          "p10-b0007-l2"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0008",
+      "type": "text",
+      "text": "Informed Consent Statement: Not applicable.",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "5. Conclusions",
+        "top_section": "5. Conclusions",
+        "paragraph": 5,
+        "bbox": [
+          166.4,
+          358.6,
+          350.5,
+          367.7
+        ],
+        "line_ids": [
+          "p10-b0008-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0009",
+      "type": "text",
+      "text": "Data Availability Statement: Not applicable.",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "5. Conclusions",
+        "top_section": "5. Conclusions",
+        "paragraph": 6,
+        "bbox": [
+          166.4,
+          376.3,
+          345.9,
+          385.4
+        ],
+        "line_ids": [
+          "p10-b0009-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0010",
+      "type": "text",
+      "text": "Acknowledgments: Guangxi CADC provided the vaccine strains and clinical samples used in this study.",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "Acknowledgments",
+        "top_section": "Acknowledgments",
+        "paragraph": 1,
+        "bbox": [
+          166.0,
+          394.0,
+          560.8,
+          403.0
+        ],
+        "line_ids": [
+          "p10-b0010-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0011",
+      "type": "text",
+      "text": "Conﬂicts of Interest: The authors declare no conﬂict of interest.",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "Acknowledgments",
+        "top_section": "Acknowledgments",
+        "paragraph": 2,
+        "bbox": [
+          166.4,
+          411.7,
+          418.1,
+          420.8
+        ],
+        "line_ids": [
+          "p10-b0011-l1"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0012",
+      "type": "heading_candidate",
+      "text": "References",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "References",
+        "top_section": "References",
+        "paragraph": null,
+        "bbox": [
+          35.7,
+          433.4,
+          85.5,
+          443.4
+        ],
+        "line_ids": [
+          "p10-b0012-l1"
+        ]
+      },
+      "flags": [
+        "sidebar_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p10-b0013",
+      "type": "text",
+      "text": "1.\nChen, Y.; Liu, Q.; Guo, D. Emerging coronaviruses: Genome structure, replication, and pathogenesis. J. Med. Virol. 2020, 92,\n418–423. [CrossRef] [PubMed]\n2.\nCui, J.; Li, F.; Shi, Z.L. Origin and evolution of pathogenic coronaviruses. Nat. Rev. Microbiol. 2019, 17, 181–192. [CrossRef]\n[PubMed]\n3.\nWang, Q.; Vlasova, A.N.; Kenney, S.P.; Saif, L.J. Emerging and re-emerging coronaviruses in pigs. Curr. Opin. Virol. 2019, 34,\n39–49. [CrossRef] [PubMed]\n4.\nLiu, Q.; Wang, H.Y. Porcine enteric coronaviruses: An updated overview of the pathogenesis, prevalence, and diagnosis. Vet. Res.\nCommun. 2021, 45, 75–86. [CrossRef] [PubMed]\n5.\nLuo, X.; Zhou, G.Z.; Zhang, Y.; Peng, L.H.; Zou, L.P.; Yang, Y.S. Coronaviruses and gastrointestinal diseases. Mil. Med. Res. 2020,\n7, 49. [CrossRef]\n6.\nLee, C. Porcine epidemic diarrhea virus: An emerging and re-emerging epizootic swine virus. Virol. J. 2015, 12, 193. [CrossRef]\n7.\nSun, R.Q.; Cai, R.J.; Chen, Y.Q.; Liang, P.S.; Chen, D.K.; Song, C.X. Outbreak of porcine epidemic diarrhea in suckling piglets,\nChina. Emerg. Infect. Dis. 2012, 18, 161–163. [CrossRef]\n8.\nStevenson, G.W.; Hoang, H.; Schwartz, K.J.; Burrough, E.R.; Sun, D.; Madson, D.; Cooper, V.L.; Pillatzki, A.; Gauger, P.; Schmitt,\nB.J.; et al. Emergence of porcine epidemic diarrhea virus in the United States: Clinical signs, lesions, and viral genomic sequences.\nJ. Vet. Diagn. Investig. 2013, 25, 649–654. [CrossRef]\n9.\nVlasova, A.N.; Marthaler, D.; Wang, Q.; Culhane, M.R.; Rossow, K.D.; Rovira, A.; Collins, J.; Saif, L.J. Distinct characteristics and\ncomplex evolution of PEDV strains, North America, May 2013-February 2014. Emerg. Infect. Dis. 2014, 20, 1620–1628. [CrossRef]\n10.\nLin, C.M.; Saif, L.J.; Marthaler, D.; Wang, Q. Evolution, antigenicity and pathogenicity of global porcine epidemic diarrhea virus\nstrains. Virus Res. 2016, 226, 20–39. [CrossRef]\n11.\nTurlewicz-Podbielska, H.; Pomorska-Mól, M. Porcine coronaviruses: Overview of the state of the art. Virol. Sin. 2021, 36, 833–851.\n[CrossRef] [PubMed]\n12.\nYuan, D.; Yan, Z.; Li, M.; Wang, Y.; Su, M.; Sun, D. Isolation and characterization of a porcine transmissible gastroenteritis\ncoronavirus in northeast China. Front. Vet. Sci. 2021, 8, 611721. [CrossRef] [PubMed]\n13.\nLi, C.; Lu, H.; Geng, C.; Yang, K.; Liu, W.; Liu, Z.; Yuan, F.; Gao, T.; Wang, S.; Wen, P.; et al. Epidemic and evolutionary\ncharacteristics of swine enteric viruses in South-Central China from 2018 to 2021. Viruses 2022, 14, 1420. [CrossRef] [PubMed]\n14.\nZhou, P.; Fan, H.; Lan, T.; Yang, X.L.; Shi, W.F.; Zhang, W.; Zhu, Y.; Zhang, Y.W.; Xie, Q.M.; Mani, S.; et al. Fatal swine acute\ndiarrhoea syndrome caused by an HKU2-related coronavirus of bat origin. Nature 2018, 556, 255–258. [CrossRef] [PubMed]",
+      "locator": {
+        "page": 10,
+        "page_label": "10",
+        "section": "References",
+        "top_section": "References",
+        "paragraph": 1,
+        "bbox": [
+          35.7,
+          448.5,
+          560.8,
+          768.4
+        ],
+        "line_ids": [
+          "p10-b0013-l1",
+          "p10-b0013-l2",
+          "p10-b0013-l3",
+          "p10-b0013-l4",
+          "p10-b0013-l5",
+          "p10-b0013-l6",
+          "p10-b0013-l7",
+          "p10-b0013-l8",
+          "p10-b0013-l9",
+          "p10-b0013-l10",
+          "p10-b0013-l11",
+          "p10-b0013-l12",
+          "p10-b0013-l13",
+          "p10-b0013-l14",
+          "p10-b0013-l15",
+          "p10-b0013-l16",
+          "p10-b0013-l17",
+          "p10-b0013-l18",
+          "p10-b0013-l19",
+          "p10-b0013-l20",
+          "p10-b0013-l21",
+          "p10-b0013-l22",
+          "p10-b0013-l23",
+          "p10-b0013-l24",
+          "p10-b0013-l25",
+          "p10-b0013-l26",
+          "p10-b0013-l27",
+          "p10-b0013-l28",
+          "p10-b0013-l29",
+          "p10-b0013-l30",
+          "p10-b0013-l31",
+          "p10-b0013-l32",
+          "p10-b0013-l33",
+          "p10-b0013-l34",
+          "p10-b0013-l35",
+          "p10-b0013-l36",
+          "p10-b0013-l37",
+          "p10-b0013-l38",
+          "p10-b0013-l39",
+          "p10-b0013-l40",
+          "p10-b0013-l41",
+          "p10-b0013-l42"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p11-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n11 of 12",
+      "locator": {
+        "page": 11,
+        "page_label": "11",
+        "section": "References",
+        "top_section": "References",
+        "paragraph": 2,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p11-b0001-l1",
+          "p11-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p11-b0002",
+      "type": "text",
+      "text": "15.\nGong, L.; Li, J.; Zhou, Q.; Xu, Z.; Chen, L.; Zhang, Y.; Xue, C.; Wen, Z.; Cao, Y. A New Bat-HKU2-like coronavirus in swine, China,\n2017. Emerg. Infect. Dis. 2017, 23, 1607–1609. [CrossRef]\n16.\nYang, Y.L.; Yu, J.Q.; Huang, Y.W. Swine enteric alphacoronavirus (swine acute diarrhea syndrome coronavirus): An update three\nyears after its discovery. Virus Res. 2020, 285, 198024. [CrossRef]\n17.\nXing, J.; Xu, Z.Y.; Gao, H.; Xu, S.J.; Liu, J.; Zhu, D.H.; Guo, Y.F.; Yang, B.S.; Chen, X.N.; Zheng, Z.Z.; et al. Re-emergence of severe\nacute diarrhea syndrome coronavirus (SADS-CoV) in Guangxi, China, 2021. J. Infect. 2022, 85, e130–e133.\n18.\nWoo, P.C.; Lau, S.K.; Lam, C.S.; Lau, C.C.; Tsang, A.K.; Lau, J.H.; Bai, R.; Teng, J.L.; Tsang, C.C.; Wang, M.; et al. Discovery of\nseven novel mammalian and avian coronaviruses in the genus deltacoronavirus supports bat coronaviruses as the gene source of\nalphacoronavirus and betacoronavirus and avian coronaviruses as the gene source of gammacoronavirus and deltacoronavirus. J.\nVirol. 2012, 86, 3995–4008.\n19.\nWang, L.; Byrum, B.; Zhang, Y. Porcine coronavirus HKU15 detected in 9 US states, 2014. Emerg. Infect. Dis. 2014, 20, 1594–1595.\n[CrossRef]\n20.\nDuan, C. An updated review of porcine deltacoronavirus in terms of prevalence, pathogenicity, pathogenesis and antiviral\nstrategy. Front. Vet. Sci. 2021, 8, 811187. [CrossRef]\n21.\nVlasova, A.N.; Kenney, S.P.; Jung, K.; Wang, Q.; Saif, L.J. Deltacoronavirus evolution and transmission: Current scenario and\nevolutionary perspectives. Front. Vet. Sci. 2020, 7, 626785. [CrossRef] [PubMed]\n22.\nMore-Bayona, J.A.; Ramirez-Velasquez, M.; Hause, B.; Nelson, E.; Rivera-Geronimo, H. First isolation and whole genome\ncharacterization of porcine deltacoronavirus from pigs in Peru. Transbound. Emerg. Dis. 2022, 69, e1561–e1573. [CrossRef]\n[PubMed]\n23.\nYan, Q.; Liu, X.; Sun, Y.; Zeng, W.; Li, Y.; Zhao, F.; Wu, K.; Fan, S.; Zhao, M.; Chen, J.; et al. Swine enteric coronavirus: Diverse\npathogen-host interactions. Int. J. Mol. Sci. 2022, 23, 3953. [CrossRef] [PubMed]\n24.\nZhang, F.; Luo, S.; Gu, J.; Li, Z.; Li, K.; Yuan, W.; Ye, Y.; Li, H.; Ding, Z.; Song, D.; et al. Prevalence and phylogenetic analysis of\nporcine diarrhea associated viruses in southern China from 2012 to 2018. BMC Vet. Res. 2019, 15, 470. [CrossRef] [PubMed]\n25.\nShi, Y.; Li, B.; Tao, J.; Cheng, J.; Liu, H. The complex co-infections of multiple porcine diarrhea viruses in local area based on the\nLuminex xTAG multiplex detection method. Front. Vet. Sci. 2021, 8, 602866. [CrossRef] [PubMed]\n26.\nKim, O.; Choi, C.; Kim, B.; Chae, C. Detection and differentiation of porcine epidemic diarrhoea virus and transmissible\ngastroenteritis virus in clinical samples by multiplex RT-PCR. Vet. Rec. 2000, 146, 637–640. [CrossRef]\n27.\nZhao, J.; Shi, B.J.; Huang, X.G.; Peng, M.Y.; Zhang, X.M.; He, D.N.; Pang, R.; Zhou, B.; Chen, P.Y. A multiplex RT-PCR assay for\nrapid and differential diagnosis of four porcine diarrhea associated viruses in ﬁeld samples from pig farms in East China from\n2010 to 2012. J. Virol. Methods 2013, 194, 107–112. [CrossRef]\n28.\nZhao, Y.; Liu, F.; Li, Q.; Wu, M.; Lei, L.; Pan, Z. A multiplex RT-PCR assay for rapid and simultaneous detection of four RNA\nviruses in swine. J. Virol. Methods 2019, 269, 38–42. [CrossRef]\n29.\nHu, H.; Jung, K.; Wang, Q.; Saif, L.J.; Vlasova, A.N. Development of a one-step RT-PCR assay for detection of pancoronaviruses\n(α-, β-, γ-, and δ-coronaviruses) using newly designed degenerate primers for porcine and avian fecal samples. J. Virol. Methods\n2018, 256, 116–122. [CrossRef]\n30.\nLiu, G.; Jiang, Y.; Opriessnig, T.; Gu, K.; Zhang, H.; Yang, Z. Detection and differentiation of ﬁve diarrhea related pig viruses\nutilizing a multiplex PCR assay. J. Virol. Methods 2019, 263, 32–37. [CrossRef]\n31.\nNan, P.; Wen, D.; Opriessnig, T.; Zhang, Q.; Yu, X.; Jiang, Y. Novel universal primer-pentaplex PCR assay based on chimeric\nprimers for simultaneous detection of ﬁve common pig viruses associated with diarrhea. Mol. Cell Probes 2021, 58, 101747.\n[CrossRef] [PubMed]\n32.\nSi, G.; Niu, J.; Zhou, X.; Xie, Y.; Chen, Z.; Li, G.; Chen, R.; He, D. Use of dual priming oligonucleotide system-based multiplex\nRT-PCR assay to detect ﬁve diarrhea viruses in pig herds in South China. AMB Express 2021, 11, 99. [CrossRef] [PubMed]\n33.\nDing, G.; Fu, Y.; Li, B.; Chen, J.; Wang, J.; Yin, B.; Sha, W.; Liu, G. Development of a multiplex RT-PCR for the detection of major\ndiarrhoeal viruses in pig herds in China. Transbound. Emerg. Dis. 2020, 67, 678–685. [CrossRef]\n34.\nKim, S.H.; Kim, I.J.; Pyo, H.M.; Tark, D.S.; Song, J.Y.; Hyun, B.H. Multiplex real-time RT-PCR for the simultaneous detection and\nquantiﬁcation of transmissible gastroenteritis virus and porcine epidemic diarrhea virus. J. Virol. Methods 2007, 146, 172–177.\n[CrossRef]\n35.\nMasuda, T.; Tsuchiaka, S.; Ashiba, T.; Yamasato, H.; Fukunari, K.; Omatsu, T.; Furuya, T.; Shirai, J.; Mizutani, T.; Nagai, M.\nDevelopment of one-step real-time reverse transcriptase-PCR-based assays for the rapid and simultaneous detection of four\nviruses causing porcine diarrhea. Jpn. J. Vet. Res. 2016, 64, 5–14.\n36.\nJia, S.; Feng, B.; Wang, Z.; Ma, Y.; Gao, X.; Jiang, Y.; Cui, W.; Qiao, X.; Tang, L.; Li, Y.; et al. Dual priming oligonucleotide\n(DPO)-based real-time RT-PCR assay for accurate differentiation of four major viruses causing porcine viral diarrhea. Mol. Cell\nProbes 2019, 47, 101435. [CrossRef]\n37.\nHuang, X.; Chen, J.; Yao, G.; Guo, Q.; Wang, J.; Liu, G. A TaqMan-probe-based multiplex real-time RT-qPCR for simultaneous\ndetection of porcine enteric coronaviruses. Appl. Microbiol. Biotechnol. 2019, 103, 4943–4952. [CrossRef]\n38.\nPan, Z.; Lu, J.; Wang, N.; He, W.T.; Zhang, L.; Zhao, W.; Su, S. Development of a TaqMan-probe-based multiplex real-time PCR for\nthe simultaneous detection of emerging and reemerging swine coronaviruses. Virulence 2020, 11, 707–718. [CrossRef]\n39.\nZhu, J.H.; Rawal, G.; Aljets, E.; Yim-Im, W.; Yang, Y.L.; Huang, Y.W.; Krueger, K.; Gauger, P.; Main, R.; Zhang, J. Development and\nclinical applications of a 5-Plex real-time RT-PCR for swine enteric coronaviruses. Viruses 2022, 14, 1536. [CrossRef] [PubMed]",
+      "locator": {
+        "page": 11,
+        "page_label": "11",
+        "section": "References",
+        "top_section": "References",
+        "paragraph": 3,
+        "bbox": [
+          35.7,
+          98.4,
+          560.8,
+          774.8
+        ],
+        "line_ids": [
+          "p11-b0002-l1",
+          "p11-b0002-l2",
+          "p11-b0002-l3",
+          "p11-b0002-l4",
+          "p11-b0002-l5",
+          "p11-b0002-l6",
+          "p11-b0002-l7",
+          "p11-b0002-l8",
+          "p11-b0002-l9",
+          "p11-b0002-l10",
+          "p11-b0002-l11",
+          "p11-b0002-l12",
+          "p11-b0002-l13",
+          "p11-b0002-l14",
+          "p11-b0002-l15",
+          "p11-b0002-l16",
+          "p11-b0002-l17",
+          "p11-b0002-l18",
+          "p11-b0002-l19",
+          "p11-b0002-l20",
+          "p11-b0002-l21",
+          "p11-b0002-l22",
+          "p11-b0002-l23",
+          "p11-b0002-l24",
+          "p11-b0002-l25",
+          "p11-b0002-l26",
+          "p11-b0002-l27",
+          "p11-b0002-l28",
+          "p11-b0002-l29",
+          "p11-b0002-l30",
+          "p11-b0002-l31",
+          "p11-b0002-l32",
+          "p11-b0002-l33",
+          "p11-b0002-l34",
+          "p11-b0002-l35",
+          "p11-b0002-l36",
+          "p11-b0002-l37",
+          "p11-b0002-l38",
+          "p11-b0002-l39",
+          "p11-b0002-l40",
+          "p11-b0002-l41",
+          "p11-b0002-l42",
+          "p11-b0002-l43",
+          "p11-b0002-l44",
+          "p11-b0002-l45",
+          "p11-b0002-l46",
+          "p11-b0002-l47",
+          "p11-b0002-l48",
+          "p11-b0002-l49",
+          "p11-b0002-l50",
+          "p11-b0002-l51",
+          "p11-b0002-l52",
+          "p11-b0002-l53",
+          "p11-b0002-l54",
+          "p11-b0002-l55",
+          "p11-b0002-l56",
+          "p11-b0002-l57",
+          "p11-b0002-l58",
+          "p11-b0002-l59",
+          "p11-b0002-l60",
+          "p11-b0002-l61",
+          "p11-b0002-l62",
+          "p11-b0002-l63",
+          "p11-b0002-l64",
+          "p11-b0002-l65",
+          "p11-b0002-l66",
+          "p11-b0002-l67",
+          "p11-b0002-l68",
+          "p11-b0002-l69",
+          "p11-b0002-l70",
+          "p11-b0002-l71",
+          "p11-b0002-l72",
+          "p11-b0002-l73",
+          "p11-b0002-l74",
+          "p11-b0002-l75",
+          "p11-b0002-l76",
+          "p11-b0002-l77",
+          "p11-b0002-l78",
+          "p11-b0002-l79",
+          "p11-b0002-l80",
+          "p11-b0002-l81",
+          "p11-b0002-l82",
+          "p11-b0002-l83",
+          "p11-b0002-l84"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p12-b0001",
+      "type": "text",
+      "text": "Vet. Sci. 2022, 9, 634\n12 of 12",
+      "locator": {
+        "page": 12,
+        "page_label": "12",
+        "section": "References",
+        "top_section": "References",
+        "paragraph": 4,
+        "bbox": [
+          35.1,
+          57.1,
+          559.3,
+          65.2
+        ],
+        "line_ids": [
+          "p12-b0001-l1",
+          "p12-b0001-l2"
+        ]
+      },
+      "flags": [
+        "repeated_margin_candidate"
+      ],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    },
+    {
+      "id": "p12-b0002",
+      "type": "text",
+      "text": "40.\nLiu, H.; Shi, K.; Zhao, J.; Yin, Y.; Chen, Y.; Si, H.; Qu, S.; Long, F.; Lu, W. Development of a one-step multiplex qRT-PCR assay for\nthe detection of African swine fever virus, classical swine fever virus and atypical porcine pestivirus. BMC Vet. Res. 2022, 18, 43.\n[CrossRef]\n41.\nSu, M.; Li, C.; Qi, S.; Yang, D.; Jiang, N.; Yin, B.; Guo, D.; Kong, F.; Yuan, D.; Feng, L.; et al. A molecular epidemiological\ninvestigation of PEDV in China: Characterization of co-infection and genetic diversity of S1-based genes. Transbound. Emerg. Dis.\n2020, 67, 1129–1140. [CrossRef]\n42.\nGuo, R.; Fan, B.; Chang, X.; Zhou, J.; Zhao, Y.; Shi, D.; Yu, Z.; He, K.; Li, B. Characterization and evaluation of the pathogenicity of\na natural recombinant transmissible gastroenteritis virus in China. Virology 2020, 545, 24–32. [CrossRef] [PubMed]\n43.\nSaeng-Chuto, K.; Madapong, A.; Kaeoket, K.; Piñeyro, P.E.; Tantituvanont, A.; Nilubol, D. Coinfection of porcine deltacoronavirus\nand porcine epidemic diarrhea virus increases disease severity, cell trophism and earlier upregulation of IFN-α and IL12. Sci. Rep.\n2021, 11, 3040. [CrossRef]\n44.\nZhang, H.; Han, F.; Shu, X.; Li, Q.; Ding, Q.; Hao, C.; Yan, X.; Xu, M.; Hu, H. Co-infection of porcine epidemic diarrhoea virus and\nporcine deltacoronavirus enhances the disease severity in piglets. Transbound. Emerg. Dis. 2022, 69, 1715–1726. [CrossRef]\n45.\nZhou, L.; Sun, Y.; Lan, T.; Wu, R.; Chen, J.; Wu, Z.; Xie, Q.; Zhang, X.; Ma, J. Retrospective detection and phylogenetic analysis of\nswine acute diarrhoea syndrome coronavirus in pigs in southern China. Transbound. Emerg. Dis. 2019, 66, 687–695. [CrossRef]\n[PubMed]\n46.\nZhou, L.; Li, Q.N.; Su, J.N.; Chen, G.H.; Wu, Z.X.; Luo, Y.; Wu, R.T.; Sun, Y.; Lan, T.; Ma, J.Y. The re-emerging of SADS-CoV\ninfection in pig herds in Southern China. Transbound. Emerg. Dis. 2019, 66, 2180–2183. [CrossRef] [PubMed]",
+      "locator": {
+        "page": 12,
+        "page_label": "12",
+        "section": "References",
+        "top_section": "References",
+        "paragraph": 5,
+        "bbox": [
+          35.7,
+          98.4,
+          560.8,
+          303.0
+        ],
+        "line_ids": [
+          "p12-b0002-l1",
+          "p12-b0002-l2",
+          "p12-b0002-l3",
+          "p12-b0002-l4",
+          "p12-b0002-l5",
+          "p12-b0002-l6",
+          "p12-b0002-l7",
+          "p12-b0002-l8",
+          "p12-b0002-l9",
+          "p12-b0002-l10",
+          "p12-b0002-l11",
+          "p12-b0002-l12",
+          "p12-b0002-l13",
+          "p12-b0002-l14",
+          "p12-b0002-l15",
+          "p12-b0002-l16",
+          "p12-b0002-l17",
+          "p12-b0002-l18",
+          "p12-b0002-l19",
+          "p12-b0002-l20",
+          "p12-b0002-l21",
+          "p12-b0002-l22",
+          "p12-b0002-l23",
+          "p12-b0002-l24",
+          "p12-b0002-l25"
+        ]
+      },
+      "flags": [],
+      "small_glyph_candidates": [],
+      "verification": "unverified"
+    }
+  ],
+  "coverage": {
+    "pages_needing_review": [],
+    "unprocessed_pages": []
+  },
+  "warnings": [
+    "Text, heading and reading order are candidates; inspect the actual pages.",
+    "Image-only pages, tables, math and superscripts may require visual inspection or OCR."
+  ],
+  "summary": {
+    "pages_with_text": 12,
+    "pages_without_text": 0,
+    "pages_without_text_list": [],
+    "failed_pages": [],
+    "needs_ocr": false
+  }
+}

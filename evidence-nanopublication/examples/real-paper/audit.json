@@ -1,0 +1,724 @@
+{
+  "status": "review_findings",
+  "claim_count": 35,
+  "eligible_draft_count": 35,
+  "eligible": {
+    "C01": true,
+    "C02": true,
+    "C03": true,
+    "C04": true,
+    "C05": true,
+    "C06": true,
+    "C07": true,
+    "C08": true,
+    "C09": true,
+    "C10": true,
+    "C11": true,
+    "C12": true,
+    "C13": true,
+    "C14": true,
+    "C15": true,
+    "C16": true,
+    "C17": true,
+    "C18": true,
+    "C19": true,
+    "C20": true,
+    "C21": true,
+    "C22": true,
+    "C23": true,
+    "C24": true,
+    "C25": true,
+    "C26": true,
+    "C27": true,
+    "C28": true,
+    "C29": true,
+    "C30": true,
+    "C31": true,
+    "C32": true,
+    "C33": true,
+    "C34": true,
+    "C35": true
+  },
+  "issues": [
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C01",
+      "field": "object",
+      "terms": [
+        "coronaviruse",
+        "four",
+        "pig",
+        "target"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C02",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C02",
+      "field": "subject",
+      "terms": [
+        "diarrheic"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C03",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C03",
+      "field": "subject",
+      "terms": [
+        "source"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C04",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C04",
+      "field": "subject",
+      "terms": [
+        "collection",
+        "period"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C09",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C10",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C10",
+      "evidence_index": 1
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C10",
+      "field": "subject",
+      "terms": [
+        "equal",
+        "mixture"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C10",
+      "field": "object",
+      "terms": [
+        "assessment"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C11",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C11",
+      "field": "subject",
+      "terms": [
+        "optimized"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C12",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C12",
+      "field": "subject",
+      "terms": [
+        "initial",
+        "optimized",
+        "pcr",
+        "program",
+        "qrt",
+        "quadruplex"
+      ]
+    },
+    {
+      "code": "claim_terms_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C12",
+      "overlap": 0.1
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C13",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C13",
+      "field": "subject",
+      "terms": [
+        "optimized",
+        "step"
+      ]
+    },
+    {
+      "code": "claim_terms_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C13",
+      "overlap": 0.25
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C14",
+      "field": "subject",
+      "terms": [
+        "control",
+        "non",
+        "specificity",
+        "target",
+        "test",
+        "viruse"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C14",
+      "field": "object",
+      "terms": [
+        "absence"
+      ]
+    },
+    {
+      "code": "claim_terms_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C14",
+      "overlap": 0.25
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C15",
+      "field": "subject",
+      "terms": [
+        "target"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C17",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C17",
+      "field": "subject",
+      "terms": [
+        "standard"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C18",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C18",
+      "field": "subject",
+      "terms": [
+        "standard"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C19",
+      "evidence_index": 1
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C19",
+      "field": "subject",
+      "terms": [
+        "positivity",
+        "set"
+      ]
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C19",
+      "verdict": "padded",
+      "missing": [],
+      "notes": [
+        "quote is 332 characters for a 81-character claim"
+      ]
+    },
+    {
+      "code": "evidence_longer_than_needed",
+      "severity": "info",
+      "claim_id": "C19"
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C20",
+      "evidence_index": 1
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C20",
+      "field": "subject",
+      "terms": [
+        "positivity",
+        "set"
+      ]
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C20",
+      "verdict": "padded",
+      "missing": [],
+      "notes": [
+        "quote is 332 characters for a 82-character claim"
+      ]
+    },
+    {
+      "code": "evidence_longer_than_needed",
+      "severity": "info",
+      "claim_id": "C20"
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C21",
+      "field": "subject",
+      "terms": [
+        "agreement",
+        "detect",
+        "inter"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C22",
+      "field": "subject",
+      "terms": [
+        "evaluation"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C22",
+      "field": "object",
+      "terms": [
+        "tested"
+      ]
+    },
+    {
+      "code": "claim_terms_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C22",
+      "overlap": 0.38
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C23",
+      "field": "subject",
+      "terms": [
+        "author"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C23",
+      "field": "object",
+      "terms": [
+        "continued",
+        "monitoring",
+        "virus"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C24",
+      "field": "subject",
+      "terms": [
+        "pcr",
+        "qrt",
+        "quadruplex"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C24",
+      "field": "object",
+      "terms": [
+        "discrimination",
+        "target",
+        "viruse"
+      ]
+    },
+    {
+      "code": "claim_terms_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C24",
+      "overlap": 0.31
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C25",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C25",
+      "field": "subject",
+      "terms": [
+        "optimized",
+        "step"
+      ]
+    },
+    {
+      "code": "claim_terms_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C25",
+      "overlap": 0.25
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C26",
+      "field": "object",
+      "terms": [
+        "clinical",
+        "fecal"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C27",
+      "field": "object",
+      "terms": [
+        "clinical",
+        "fecal"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C28",
+      "field": "object",
+      "terms": [
+        "clinical",
+        "fecal"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C29",
+      "field": "object",
+      "terms": [
+        "clinical",
+        "fecal"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C30",
+      "evidence_index": 0
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C30",
+      "field": "subject",
+      "terms": [
+        "detect",
+        "limit"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C30",
+      "field": "object",
+      "terms": [
+        "microlitre",
+        "per"
+      ]
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C30",
+      "verdict": "thin",
+      "missing": [
+        "numbers"
+      ],
+      "notes": [
+        "numbers absent from the quote: 1, 10, 2"
+      ]
+    },
+    {
+      "code": "numbers_not_in_evidence",
+      "severity": "warning",
+      "claim_id": "C30",
+      "numbers": [
+        "10",
+        "2"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C31",
+      "field": "subject",
+      "terms": [
+        "curve",
+        "standard"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C31",
+      "field": "object",
+      "terms": [
+        "amplification",
+        "efficiency",
+        "slope"
+      ]
+    },
+    {
+      "code": "claim_granularity_review",
+      "severity": "info",
+      "claim_id": "C31",
+      "reasons": [
+        "G14_serial_measurements"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C32",
+      "field": "object",
+      "terms": [
+        "clinical",
+        "fecal"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C33",
+      "field": "object",
+      "terms": [
+        "clinical",
+        "fecal"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C34",
+      "field": "subject",
+      "terms": [
+        "panel"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C35",
+      "field": "subject",
+      "terms": [
+        "cov",
+        "geographic",
+        "range",
+        "sads"
+      ]
+    }
+  ],
+  "advisory_findings": [
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C02",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C03",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C04",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C09",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C10",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C10",
+      "evidence_index": 1
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C11",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C12",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C13",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C17",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C18",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C19",
+      "evidence_index": 1
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C19",
+      "verdict": "padded",
+      "missing": [],
+      "notes": [
+        "quote is 332 characters for a 81-character claim"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C20",
+      "evidence_index": 1
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C20",
+      "verdict": "padded",
+      "missing": [],
+      "notes": [
+        "quote is 332 characters for a 82-character claim"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C25",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C30",
+      "evidence_index": 0
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C30",
+      "verdict": "thin",
+      "missing": [
+        "numbers"
+      ],
+      "notes": [
+        "numbers absent from the quote: 1, 10, 2"
+      ]
+    }
+  ],
+  "error_count": 0,
+  "limitations": [
+    "Exact quotation and schema checks do not establish semantic support or truth.",
+    "Unseen figures, tables, OCR omissions, qualifiers and source metadata need human/agent review.",
+    "Generated local RDF drafts are not signed, published or Trusty URI nanopublications."
+  ]
+}

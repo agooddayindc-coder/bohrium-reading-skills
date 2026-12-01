@@ -1,58 +1,124 @@
-# Claim work file and review guide
+# Field guide
 
-## Fields
+This is the review vocabulary the audit and `result.json` share. It is deliberately small:
+a claim is one subject–relation–object statement plus enough qualifiers to keep it true.
 
-`init` makes a work file containing source identities, source-map hashes, `claims`, `scope`, `unresolved`, `created_at` and optional `extraction_agent`. Fill only metadata inspected in the supplied version. A source has `id`, source and map SHA-256, `title`, `authors` (array), `year`, `version`, `doi`, `url`, and a metadata note. DOI syntax is checked, not resolved; a DOI is not proof of identity. A missing identifier may be represented by the source file's SHA-256 URN in the local export.
+## Claim
 
-Each `claims` entry has:
+| field | meaning | common mistake |
+|---|---|---|
+| `id` / `claim_id` | stable `C01`, `C02`, ... assigned by `assemble` | renumbering by hand breaks draft ids |
+| `text` | one-sentence, self-contained claim | two outcomes joined by "and"; pronouns with no referent |
+| `subject` | the entity the claim is about | using "it" or "the group" without the paper's label |
+| `relation` | what is asserted; normalized to the controlled set below | "affects" when the source says "associated with" |
+| `object` | the measured thing or outcome | putting a number in `object` that contradicts the quote |
+| `polarity` | `positive`, `negative`, `uncertain`, `none`, `mixed` | reversing direction in a paraphrase |
+| `qualifiers` | context that changes meaning: assay, timepoint, dose, n, medium, comparator | dropping "in vitro", "in piglets", "at day 7" |
+| `status` | `supported`, `unsupported`, `contradicted` | marking `supported` without a direct quote |
+| `confidence` | `level` + `basis` | implying certainty from a single small experiment |
+| `evidence[]` | source id, block id, page, section, quote, offsets | one quote stretched across two blocks |
+| `identifiers` | local claim URN, optional draft URN | publishing a URN as if it were signed |
+| `resolved_warnings` | code → concrete explanation (≥20 chars) | "checked" with no object or page |
+| `granularity` | verdict (`atomic`/`review`/`compound`) + reason codes + `split_candidates` | treating `atomic` as proof rather than "no structural objection found" |
+| `evidence_sufficiency` | verdict (`sufficient`/`thin`/`padded`) + `missing` list + anchor overlaps | reading `sufficient` as "this quote proves the claim" |
+| `source_ref` | title, year, DOI, version for each cited source | making a reader join tables to find which paper a claim came from |
 
-| Field | Meaning |
-| --- | --- |
-| `id` | Unique local ID, e.g. `C01`. |
-| `text` | One specific scientific statement; retain qualifications and units. |
-| `subject`, `relation`, `object` | Subject and object labels plus a controlled relation; do not reverse direction. |
-| `relation_detail` | Required with `other`; do not claim a locally generated predicate is an established ontology term. |
-| `polarity` | `positive`, `negative`, or `uncertain`. |
-| `qualifiers` | Object with relevant population, conditions, comparator, method, time, denominator or values. Leave unknowns explicitly unknown rather than inventing them. |
-| `status` | `supported`, `inferred`, `uncertain`, `unsupported`, or `contradicted`. |
-| `evidence` | Array of `{source_id, block_id, quote, page, role}`; page may be omitted for text; `role` is `direct`, `indirect`, or `contradicts`. |
-| `confidence` | `{level, basis}`, where level is `high`, `medium`, `low`, or `unassessed`; explain evidence and gaps, never invent a probability. |
-| `semantic_review` | `{status, basis}`; set status to `reviewed` only after comparing the claim to the actual source, including units and conditions. |
-| `resolved_warnings` | Optional map from an audited warning code to a specific explanation of the source review or correction. Do not assert a review that did not happen. |
+### Relation set
 
-The script verifies quote membership in an extracted block and page consistency, not scientific entailment or the integrity of the source PDF itself. An N-Quads draft is generated only for records marked `supported`, with a matching direct quote, documented semantic review and no structural errors. Numbers, possible compound claims, glyphs, conflicting evidence and secondary-text warnings block a draft until corrected or explicitly resolved with a reason; this remains a statement by the reviewer, not independent verification. Unsupported, inferred and contradictory records remain in JSON/JSONL; no evidence is discarded.
+Use these unless the paper forces a finer distinction. Consistency makes the claims easier
+to compare across cases.
 
-`claims.json` keeps the source list, all claims, draft IDs and resolved block locators. Each line of `claims.jsonl` independently includes a claim, its referenced source metadata, actual mapped locators and draft ID when one was created. These files are local working results; the agent must adapt them to the current case's required output fields.
+`increases`, `decreases`, `no_detectable_change`, `measured_as`, `associated_with`,
+`correlates_with`, `compared_with`, `predicts`, `detects`, `detected_in`, `enables`,
+`inhibits`, `requires`, `limited_by`, `differs_from`, `suggests`, `supports`, `reports`,
+`validated_by`, `used_for`, `causes`, `prevents`, `treats`, `binds`, `activates`,
+`expressed_in`, `localized_to`, `has_limitation`.
+Unknown free-text relations are kept as `other` with `relation_detail`; they are not dropped.
 
-## Relation vocabulary
+`reports`/`suggests` are for attributed statements and proposals; do not use them to
+launder an unsupported causal claim.
 
-The labels below are local categories, not published ontology identifiers. Choose by the source's actual semantics and retain scope:
+## Evidence
 
-| Relation | Intended direction |
-| --- | --- |
-| `associated_with` | Subject has a reported association with object; no causation implied. |
-| `increases`, `decreases` | Subject/intervention changes the object/outcome in the stated comparison and setting. |
-| `no_detectable_change` | Under the stated test and conditions, no detectable change was reported; not proof of equivalence. |
-| `detected_in` | Subject was detected in the specified sample or population. |
-| `measured_as` | Subject/measurement has the stated value and units. |
-| `compared_with` | Subject was compared with the stated comparator; does not assert superiority. |
-| `used_for` | Subject/tool/method was used for the stated purpose. |
-| `predicts` | Source explicitly reports predictive performance/relationship within the stated setting. |
-| `has_limitation` | Subject/study has a stated limitation. |
-| `other` | Another precise relation, documented in `relation_detail`. |
+- **Verbatim** means the exact substring in the mapped block, including punctuation. The
+  audit accepts dehyphenated variants (soft hyphen, PDF line-break hyphenation) and records
+  them as info; it does not accept paraphrase.
+- **One block per evidence item.** If a claim needs two blocks, it needs two evidence items
+  or it is not one claim. A caption plus a table body is still two items with two quotes.
+- **Every evidence item carries `page`, `page_label`, `section`, `top_section`, `paragraph`
+  and `bbox`** when the map has them. `paragraph` is the ordinal within the current section,
+  so `page 8, section 3.7, paragraph 2` locates the sentence without a search.
+- **Page and section come from the map.** Do not type a page number from memory; the build
+  overwrites missing values from the block locator.
+- **Offsets** are present for text/OCR maps and can be checked by slicing the source.
+- **Table/figure evidence** is legitimate only when the cell/caption text is in the map;
+  otherwise mark the claim `unsupported` and record the visual-review limitation.
 
-An observed estimate can be described using `measured_as` even when it has several inseparable numbers (numerator, denominator, percentage, uncertainty); keep them together. Split genuinely separate outcomes, different subjects, directions or independent claims, carrying their individual conditions into each record. Keep conflicting source statements separate and mark their evidence; do not automatically merge them.
+## Status vocabulary
 
-## Small synthetic input example
+| value | when |
+|---|---|
+| `success` | all required fields present; every claim supported and reviewed; no blocking finding. Findings *about the source* (a label inconsistency, two different reported concentrations) stay in `unresolved` and do not downgrade it. |
+| `partial` | the deliverable is incomplete: blocking record error, pending review, unsupported claim, contract failure, or `incomplete` set in the work file with a reason |
+| `failed` | no reliable claim possible (no text layer and no OCR, encrypted or corrupt input, empty file) |
 
-Source UTF-8 text: `examples/synthetic-paper.txt` contains `The assay tested 20 samples.` Map it with `build_source_map.py --type text`; block `s00001` has character offsets. Initialize the work file with source ID `paper1`, then a possible manually reviewed claim is:
+Keeping those two ideas apart is deliberate. If reporting an inconsistency inside the paper
+forced `partial`, the cheapest route to a clean status would be to stop reporting
+inconsistencies.
 
-```json
-{"id":"C01","text":"The assay tested 20 samples.","subject":"the assay","relation":"measured_as","object":"20 samples","polarity":"positive","qualifiers":{"scope":"synthetic excerpt"},"status":"supported","evidence":[{"source_id":"paper1","block_id":"s00001","quote":"The assay tested 20 samples.","role":"direct"}],"confidence":{"level":"medium","basis":"Direct statement in the supplied excerpt; the complete study is unavailable."},"semantic_review":{"status":"reviewed","basis":"Subject and count were compared with the excerpt."}}
-```
+`status_reason` is one sentence a reviewer can agree with; `limitations` is a list of what
+was not checked.
 
-The example does not establish a real study and is not an official case. Run `check-export` with the same map; `claims.json` retains the record, `audit.json` lists incomplete paper metadata, and `nanopubs.nq` contains a local unsigned draft. If the source says `10 samples`, the quote or numeric inconsistency must be addressed rather than treated as evidence of 20. Never equate a low number of machine warnings with semantic correctness.
+## Atomicity
 
-## Failure handling
+The full criterion, its reason codes and its known blind spots are in
+[`method.md`](method.md). The short version:
 
-For missing text/OCR/figures or ambiguous claims, record `uncertain` or `unsupported` and explain the actual gap. For an inaccessible source map or changed hash, keep records in JSON but do not export them as supported RDF drafts. If the official output format does not permit a field, preserve as much evidence/status/uncertainty as its contract allows and mention constraints in the required output. For long papers, checkpoint the work file and indicate remaining sections. Maintain competing results rather than turning them into a single unsupported fact.
+- Source: "Treatment A increased X and decreased Y compared with control."
+- Bad: one claim asserting both changes.
+- Good: two claims, each repeating the shared comparator.
+
+The audit returns a three-valued verdict stored on the claim as `granularity`:
+
+| verdict | audit finding | consequence |
+|---|---|---|
+| `compound` | `possible_compound_claim` with `reasons` and `split_candidates` | blocks a clean pass until split or resolved |
+| `review` | `claim_granularity_review` (info) | recorded, not blocking — a hedge or relative clause needs a reader, not a rewrite |
+| `atomic` | none | no structural objection found |
+
+`atomic` is not a certificate. The criterion reasons about spans and predicates; it cannot
+tell a faithful generalisation from an over-generalisation, and it does not try.
+
+## Numbers
+
+Check each of these against the quote:
+
+- value and unit (`12%` vs `12 percentage points`; `mg/kg` vs `mg`);
+- denominator and population (`9 of 42 samples` vs `9 pigs`);
+- group/value pairing (treated 12 days, control 8 days);
+- timepoint and assay condition;
+- rounding and ranges (`1.21 × 10^9–10^2`, not a single value);
+- translated formatting (`10月` vs `October` is a format difference, not a new value).
+
+`numbers_not_in_evidence` fires when the claim's number is absent from the quote. Fix the
+number; resolve only when the explanation is checkable.
+
+## Confidence
+
+`level` is about support in this paper, not about scientific truth:
+
+- `high`: direct result sentence with the relevant number and condition;
+- `medium`: direct statement, but smaller sample, single assay, or missing effect size;
+- `low`: indirect, figure-derived, or scope-transferring statement.
+
+`basis` names what was compared (sentence, table cell, figure panel). "Reviewed" alone is
+not a basis.
+
+## Identifiers and RDF
+
+- Claim ids are `urn:local-claim:<hash>`; drafts are `urn:local-nanopub:<hash>`.
+- Drafts contain four named graphs: head, assertion, provenance, publication-info.
+- They are **unsigned and unpublished**. Do not present them as registered
+  nanopublications, and do not add a fake signature or trusty URI.
+- `check-export` writes drafts only for claims whose audit is clean and eligible; the rest
+  stay visible as claims with their findings.

@@ -1,0 +1,75 @@
+{
+  "case_id": "example-minimal-001",
+  "title": "Synthetic minimal case for the evidence-nanopublication skill",
+  "material": "paper.txt",
+  "output_contract": {
+    "type": "json_schema",
+    "required": [
+      "case_id",
+      "status",
+      "summary",
+      "claims"
+    ],
+    "properties": {
+      "case_id": {
+        "type": "string"
+      },
+      "status": {
+        "type": "string",
+        "enum": [
+          "success",
+          "partial",
+          "failed"
+        ]
+      },
+      "summary": {
+        "type": "string"
+      },
+      "claims": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "required": [
+            "text",
+            "subject",
+            "relation",
+            "object",
+            "evidence"
+          ],
+          "properties": {
+            "text": {
+              "type": "string"
+            },
+            "subject": {
+              "type": "string"
+            },
+            "relation": {
+              "type": "string"
+            },
+            "object": {
+              "type": "string"
+            },
+            "evidence": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "quote",
+                  "page"
+                ],
+                "properties": {
+                  "quote": {
+                    "type": "string"
+                  },
+                  "page": {
+                    "type": "integer"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "status": "review_findings",
+  "claim_count": 4,
+  "eligible_draft_count": 4,
+  "eligible": {
+    "C01": true,
+    "C02": true,
+    "C03": true,
+    "C04": true
+  },
+  "issues": [
+    {
+      "code": "source_metadata_incomplete",
+      "severity": "warning",
+      "source_id": "paper1"
+    },
+    {
+      "code": "source_version_unrecorded",
+      "severity": "info",
+      "source_id": "paper1"
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C03",
+      "field": "subject",
+      "terms": [
+        "dosing",
+        "regimen"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C03",
+      "field": "object",
+      "terms": [
+        "dosing",
+        "regimen",
+        "treatment"
+      ]
+    },
+    {
+      "code": "entity_term_absent_from_quote",
+      "severity": "info",
+      "claim_id": "C04",
+      "field": "object",
+      "terms": [
+        "direct"
+      ]
+    }
+  ],
+  "advisory_findings": [],
+  "error_count": 0,
+  "limitations": [
+    "Exact quotation and schema checks do not establish semantic support or truth.",
+    "Unseen figures, tables, OCR omissions, qualifiers and source metadata need human/agent review.",
+    "Generated local RDF drafts are not signed, published or Trusty URI nanopublications."
+  ]
+}

@@ -156,7 +156,23 @@ def extract(pdf_path, out, selected_pages=None):
         'coverage': {'pages_needing_review': [], 'unprocessed_pages': []},
         'warnings': ['Text, heading and reading order are candidates; inspect the actual pages.',
                      'Image-only pages, tables, math and superscripts may require visual inspection or OCR.'],
+        'summary': {},
     }
+    current_section = None
+    top_section = None
+    paragraph_no = 0
+    inline_heading = re.compile(r'^(Abstract|Summary|Keywords|References|Acknowledgments)\b[:\uff1a]?',
+                                re.IGNORECASE)
+
+    def section_label(raw):
+        """Short, quotable section label; long heading candidates are not sections."""
+        text = re.sub(r'\s+', ' ', (raw or '')).strip().strip(':.,;')
+        if not text or len(text) > 90:
+            return None
+        if len(text) > 60:
+            parts = text.split(' ')
+            text = ' '.join(parts[:8]).rstrip(',;:-')
+        return text or None
     with fitz.open(pdf_path) as doc:
         if doc.needs_pass:
             raise ValueError('PDF is encrypted or requires a password.')
@@ -167,6 +183,10 @@ def extract(pdf_path, out, selected_pages=None):
         for page_no in targets:
             try:
                 page = doc[page_no - 1]
+                try:
+                    page_label = (page.get_label() or '').strip() or str(page_no)
+                except Exception:
+                    page_label = str(page_no)
                 flags = getattr(fitz, 'TEXTFLAGS_DICT', 71) & ~getattr(fitz, 'TEXT_PRESERVE_IMAGES', 4)
                 page_data = page.get_text('dict', flags=flags, sort=True)
                 source_blocks = [b for b in page_data.get('blocks', []) if b.get('type') == 0]
@@ -201,16 +221,32 @@ def extract(pdf_path, out, selected_pages=None):
                         if wide_exists and bbox[2] < page.rect.width * .28 and bbox[2] - bbox[0] < page.rect.width * .25:
                             block_flags.append('sidebar_candidate')
                         text = '\n'.join(line['text'] for line in group)
+                        block_type = 'heading_candidate' if heading_candidate else kind(text)
+                        label = section_label(text) if block_type == 'heading_candidate' else None
+                        if label:
+                            current_section, paragraph_no = label, 0
+                            if not re.match(r'^\d+\.\d', label):
+                                top_section = label
+                        else:
+                            inline = inline_heading.match(text)
+                            if inline:
+                                current_section = inline.group(1).capitalize()
+                                top_section, paragraph_no = current_section, 0
+                            if block_type == 'text':
+                                paragraph_no += 1
                         page_ids.append(block_id)
                         text_count += len(text)
-                        result['blocks'].append({'id': block_id, 'type': 'heading_candidate' if heading_candidate else kind(text), 'text': text,
-                                                 'locator': {'page': page_no, 'bbox': bbox,
+                        result['blocks'].append({'id': block_id, 'type': block_type, 'text': text,
+                                                 'locator': {'page': page_no, 'page_label': page_label,
+                                                             'section': current_section,
+                                                             'top_section': top_section,
+                                                             'paragraph': paragraph_no or None, 'bbox': bbox,
                                                              'line_ids': [f'{block_id}-l{i}' for i in range(1, len(group) + 1)]},
                                                  'flags': block_flags, 'small_glyph_candidates': super_spans,
                                                  'verification': 'unverified'})
                 sparse = text_count < 80
                 result['pages'].append({'page': page_no, 'width': page.rect.width, 'height': page.rect.height,
-                                        'block_ids': page_ids, 'sparse_text': sparse,
+                                        'block_ids': page_ids, 'sparse_text': sparse, 'characters': text_count,
                                         'layout': 'two_column_candidate' if two_columns else 'unclassified',
                                         'needs_visual_review': sparse or two_columns, 'error': None})
             except Exception as exc:
@@ -223,7 +259,20 @@ def extract(pdf_path, out, selected_pages=None):
             if len(result['pages']) % 5 == 0:
                 mark_repeated_margins(result)
                 write_atomic(out, result)
-        result['extraction_status'] = 'partial' if any(p.get('error') for p in result['pages']) else 'first_pass_complete'
+        text_pages = [p for p in result['pages'] if p.get('characters', 0) >= 80]
+        empty_pages = [p['page'] for p in result['pages'] if p.get('characters', 0) < 40]
+        failed_pages = [p['page'] for p in result['pages'] if p.get('error')]
+        result['summary'] = {'pages_with_text': len(text_pages), 'pages_without_text': len(empty_pages),
+                             'pages_without_text_list': empty_pages, 'failed_pages': failed_pages,
+                             'needs_ocr': bool(result['page_count'] and not text_pages)}
+        if not text_pages:
+            result['extraction_status'] = 'no_text_layer'
+            result['warnings'].append('No usable text layer was found; render/OCR the pages or deliver an honest partial result.')
+        elif empty_pages or failed_pages:
+            result['extraction_status'] = 'partial_text_layer'
+            result['warnings'].append('Some pages have no usable text layer; they need visual inspection or OCR.')
+        else:
+            result['extraction_status'] = 'first_pass_complete'
         mark_repeated_margins(result)
         write_atomic(out, result)
     return result

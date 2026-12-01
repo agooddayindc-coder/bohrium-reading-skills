@@ -1,0 +1,12 @@
+SYNTHETIC EXAMPLE PAPER - NOT A REAL PUBLICATION
+
+Abstract: Compound X was tested in a murine tumour model to evaluate whether it slows growth.
+
+2. Methods
+Mice were allocated to vehicle or compound X at 20 mg/kg body weight, ten animals per group, and dosed daily for 21 days. Tumour volume was measured every third day with calipers.
+
+3. Results
+Compound X reduced mean tumour volume by 38% relative to vehicle at day 21 (p = 0.004, n = 10 per group). Body weight did not differ between groups at day 21 (p = 0.62).
+
+4. Discussion
+The reduction is consistent with an effect on proliferation, but the study did not measure proliferation directly, so the mechanism remains unknown.

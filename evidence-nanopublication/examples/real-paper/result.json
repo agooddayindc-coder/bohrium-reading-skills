@@ -1,0 +1,3062 @@
+{
+  "schema_version": "evidence-nanopub-result/v2",
+  "case_id": "worked-example-vetsci-2022",
+  "status": "success",
+  "status_reason": "Every required record passed automated checks and every claim carries an explicit review basis; unresolved source findings are listed in `unresolved` and do not make the deliverable incomplete.",
+  "skill": {
+    "name": "evidence-nanopublication",
+    "version": "2.2.0"
+  },
+  "generated_at": "2026-12-01T13:47:11+00:00",
+  "source": {
+    "id": "paper1",
+    "source_name": "vetsci-09-00634.pdf",
+    "source_sha256": "1325187990c43711b73494a5b8716dc0f057d26a032fb978c13f95931fed1fcf",
+    "map_sha256": "26ccb81fb49fac2cbc3a8ca9a34b153de8a5f00ce64b7de49241f1cf083eb923",
+    "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+    "authors": [
+      "Hongjin Zhou",
+      "Kaichuang Shi",
+      "Feng Long",
+      "Kang Zhao",
+      "Shuping Feng",
+      "Yanwen Yin",
+      "Chenyong Xiong",
+      "Sujie Qu",
+      "Wenjun Lu",
+      "Zongqiang Li"
+    ],
+    "year": 2022,
+    "version": "Published journal version, 2022",
+    "doi": "10.3390/vetsci9110634",
+    "url": null,
+    "metadata_note": "Article title, author list, year and DOI checked against the supplied PDF first page."
+  },
+  "sources": [
+    {
+      "id": "paper1",
+      "source_name": "vetsci-09-00634.pdf",
+      "source_sha256": "1325187990c43711b73494a5b8716dc0f057d26a032fb978c13f95931fed1fcf",
+      "map_sha256": "26ccb81fb49fac2cbc3a8ca9a34b153de8a5f00ce64b7de49241f1cf083eb923",
+      "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+      "authors": [
+        "Hongjin Zhou",
+        "Kaichuang Shi",
+        "Feng Long",
+        "Kang Zhao",
+        "Shuping Feng",
+        "Yanwen Yin",
+        "Chenyong Xiong",
+        "Sujie Qu",
+        "Wenjun Lu",
+        "Zongqiang Li"
+      ],
+      "year": 2022,
+      "version": "Published journal version, 2022",
+      "doi": "10.3390/vetsci9110634",
+      "url": null,
+      "metadata_note": "Article title, author list, year and DOI checked against the supplied PDF first page."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "The quadruplex qRT-PCR assay was used to differentially detect four target coronaviruses in pig fecal samples.",
+      "subject": "the quadruplex qRT-PCR assay",
+      "relation": "used_for",
+      "object": "differential detection of four target coronaviruses in pig fecal samples",
+      "polarity": "positive",
+      "qualifiers": {
+        "targets": "PEDV, TGEV, PDCoV, SADS-CoV"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
+          "page": 1,
+          "role": "direct",
+          "bbox": [
+            165.9,
+            413.9,
+            560.8,
+            578.5
+          ],
+          "section": "Abstract",
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 1."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C01",
+      "section": "Abstract",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:5c6e76ff7b821559",
+        "draft_id": "urn:local-nanopub:b59cba726cab89073d340d64196013a0315d71463d1372c23f52c23a49423a38"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 0.43
+        },
+        "quote_chars": 170,
+        "claim_chars": 110
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "text": "The study collected 3236 clinical fecal samples from diarrheic piglets in Guangxi.",
+      "subject": "clinical fecal samples from diarrheic piglets in Guangxi",
+      "relation": "measured_as",
+      "object": "3236 samples",
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "diarrheic piglets in Guangxi"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets",
+          "page": 2,
+          "role": "direct",
+          "bbox": [
+            166.4,
+            726.5,
+            560.5,
+            761.6
+          ],
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 2."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C02",
+      "section": "2.1. Vaccine Strains and Clinical Samples",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:93a8d223bdc020c1",
+        "draft_id": "urn:local-nanopub:003ba73e8464b629eaa573a6dad530d0b3445a1a890712b0e043b5337e1e9a45"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.8,
+          "object": 1.0
+        },
+        "quote_chars": 135,
+        "claim_chars": 82
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "text": "The clinical fecal samples came from 218 pig farms in Guangxi.",
+      "subject": "source farms of the clinical fecal samples",
+      "relation": "measured_as",
+      "object": "218 farms",
+      "polarity": "positive",
+      "qualifiers": {
+        "location": "Guangxi",
+        "population": "diarrheic piglets"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets",
+          "page": 2,
+          "role": "direct",
+          "bbox": [
+            166.4,
+            726.5,
+            560.5,
+            761.6
+          ],
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 2."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C03",
+      "section": "2.1. Vaccine Strains and Clinical Samples",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:a45a7a1815fa2032",
+        "draft_id": "urn:local-nanopub:2b088d12702157242026909a4db3f102dce5747f82c575f203ef1e8305026068"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.75,
+          "object": 1.0
+        },
+        "quote_chars": 135,
+        "claim_chars": 62
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "text": "The clinical fecal samples were collected between October 2020 and October 2022.",
+      "subject": "collection period of the Guangxi clinical fecal samples",
+      "relation": "measured_as",
+      "object": "October 2020 to October 2022",
+      "polarity": "positive",
+      "qualifiers": {
+        "location": "Guangxi",
+        "population": "diarrheic piglets"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
+          "page": 2,
+          "role": "direct",
+          "bbox": [
+            166.4,
+            726.5,
+            560.5,
+            761.6
+          ],
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 2."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C04",
+      "section": "2.1. Vaccine Strains and Clinical Samples",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:a7440c73fa2c8466",
+        "draft_id": "urn:local-nanopub:f7644ba627fe15a8546e3e1558e5d8b1dd91f50ee3486faf4c181b582df68e26"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.6,
+          "object": 1.0
+        },
+        "quote_chars": 174,
+        "claim_chars": 80
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "text": "The PEDV primers and TaqMan probes targeted the conserved region of the PEDV N gene.",
+      "subject": "PEDV primers and TaqMan probes",
+      "relation": "used_for",
+      "object": "conserved region of the PEDV N gene",
+      "polarity": "positive",
+      "qualifiers": {},
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0003",
+          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+          "page": 3,
+          "role": "direct",
+          "bbox": [
+            166.1,
+            113.2,
+            559.7,
+            173.4
+          ],
+          "section": "2.2. Design of Primers and Probes",
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 3."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C05",
+      "section": "2.2. Design of Primers and Probes",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:5e6bcee678ddd9af",
+        "draft_id": "urn:local-nanopub:d23deee1a70e023408858107f27038b76ee76d81f775d07f78ed1465f7c9b809"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 1.0
+        },
+        "quote_chars": 190,
+        "claim_chars": 84
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "text": "The TGEV primers and TaqMan probes targeted the conserved region of the TGEV M gene.",
+      "subject": "TGEV primers and TaqMan probes",
+      "relation": "used_for",
+      "object": "conserved region of the TGEV M gene",
+      "polarity": "positive",
+      "qualifiers": {},
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0003",
+          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+          "page": 3,
+          "role": "direct",
+          "bbox": [
+            166.1,
+            113.2,
+            559.7,
+            173.4
+          ],
+          "section": "2.2. Design of Primers and Probes",
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 3."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C06",
+      "section": "2.2. Design of Primers and Probes",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:fbfa4ecf32593489",
+        "draft_id": "urn:local-nanopub:c46988c57fc4fdec662f048db01c9a0fae0cb2ce6aad2307dbcaee5fc999565d"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 1.0
+        },
+        "quote_chars": 190,
+        "claim_chars": 84
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "text": "The PDCoV primers and TaqMan probes targeted the conserved region of the PDCoV M gene.",
+      "subject": "PDCoV primers and TaqMan probes",
+      "relation": "used_for",
+      "object": "conserved region of the PDCoV M gene",
+      "polarity": "positive",
+      "qualifiers": {},
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0003",
+          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+          "page": 3,
+          "role": "direct",
+          "bbox": [
+            166.1,
+            113.2,
+            559.7,
+            173.4
+          ],
+          "section": "2.2. Design of Primers and Probes",
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 3."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C07",
+      "section": "2.2. Design of Primers and Probes",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:836a2a5773d3b5c5",
+        "draft_id": "urn:local-nanopub:d718554195fd012b499863013e71ee66edad4a5949638828d307a1d35329146a"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 1.0
+        },
+        "quote_chars": 190,
+        "claim_chars": 86
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "text": "The SADS-CoV primers and TaqMan probes targeted the conserved region of the SADS-CoV N gene.",
+      "subject": "SADS-CoV primers and TaqMan probes",
+      "relation": "used_for",
+      "object": "conserved region of the SADS-CoV N gene",
+      "polarity": "positive",
+      "qualifiers": {},
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0003",
+          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+          "page": 3,
+          "role": "direct",
+          "bbox": [
+            166.1,
+            113.2,
+            559.7,
+            173.4
+          ],
+          "section": "2.2. Design of Primers and Probes",
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 3."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C08",
+      "section": "2.2. Design of Primers and Probes",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:97d7af0b017046f3",
+        "draft_id": "urn:local-nanopub:ee3482edb5af8d187b7695b7bd70f9059867913c6013246048d37fff0e473ea3"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 1.0
+        },
+        "quote_chars": 190,
+        "claim_chars": 92
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "text": "The supernatant of clinical fecal samples was used to extract total DNA and RNA.",
+      "subject": "supernatant of clinical fecal samples",
+      "relation": "used_for",
+      "object": "extraction of total DNA and RNA",
+      "polarity": "positive",
+      "qualifiers": {},
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0012",
+          "quote": "The clinical fecal samples were resuspended with phosphate-buffered saline (PBS,\npH 7.2) (in a ratio of 1:4, W/V), vortexed (5 min), and centrifuged at 4 ◦C (12,000 rpm,\n10 min) to obtain the supernatants for extraction of total DNA and RNA,",
+          "page": 3,
+          "role": "direct",
+          "bbox": [
+            164.9,
+            400.0,
+            560.5,
+            447.6
+          ],
+          "section": "2.3. Nucleic Acid Extraction",
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 3."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C09",
+      "section": "2.3. Nucleic Acid Extraction",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:238e2a15b41f3d2d",
+        "draft_id": "urn:local-nanopub:19e583f23d719868fc4adbd7bc56783f3a9efa97271ad5d4fc3006bf5298ec41"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 1.0
+        },
+        "quote_chars": 241,
+        "claim_chars": 80
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "text": "Four standard plasmids were mixed at equal ratios and serially diluted ten-fold to assess the detection limit of the quadruplex qRT-PCR.",
+      "subject": "equal-ratio mixture of four standard plasmids",
+      "relation": "used_for",
+      "object": "assessment of the quadruplex qRT-PCR detection limit",
+      "polarity": "positive",
+      "qualifiers": {
+        "dilution": "ten-fold serial dilution"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0006",
+          "quote": "The four standard plasmids were mixed together with a ratio of 1:1:1:1, then ten-fold\nserially diluted.",
+          "page": 4,
+          "role": "direct",
+          "bbox": [
+            166.4,
+            223.8,
+            559.5,
+            284.0
+          ],
+          "section": "2.8. Sensitivity Analysis",
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "2. Materials and Methods"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0006",
+          "quote": "templates for ampliﬁcation to determine the limit of detection (LOD) of each plasmid for\nthe quadruplex qRT-PCR.",
+          "page": 4,
+          "role": "direct",
+          "bbox": [
+            166.4,
+            223.8,
+            559.5,
+            284.0
+          ],
+          "section": "2.8. Sensitivity Analysis",
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 4."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C10",
+      "section": "2.8. Sensitivity Analysis",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:6453456423133e82",
+        "draft_id": "urn:local-nanopub:896a669566b3267d75caac00eac84ca41ab5d2a5e23ff175af82893a247b9b54"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.67,
+          "object": 0.83
+        },
+        "quote_chars": 216,
+        "claim_chars": 136
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "text": "The optimized quadruplex qRT-PCR reaction volume was 20 µL.",
+      "subject": "total volume of the optimized quadruplex qRT-PCR reaction",
+      "relation": "measured_as",
+      "object": "20 µL",
+      "polarity": "positive",
+      "qualifiers": {},
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0015",
+          "quote": "the total 20 µL volume of the optimal reaction system for the quadruplex qRT-PCR\nwas determined (Table 2).",
+          "page": 4,
+          "role": "direct",
+          "bbox": [
+            166.0,
+            602.5,
+            559.3,
+            675.2
+          ],
+          "section": "3.2. Determination of the Optimal Reaction Conditions",
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 4."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C11",
+      "section": "3.2. Determination of the Optimal Reaction Conditions",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:8c94390231f97597",
+        "draft_id": "urn:local-nanopub:3f385c8fa5c4132b27b16d2c89d659292b46e23c49f1b1e8182b535107853ae9"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.86
+        },
+        "quote_chars": 106,
+        "claim_chars": 59
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "text": "The optimized amplification program included an initial step at 42 °C for 5 min.",
+      "subject": "initial step of the optimized quadruplex qRT-PCR program",
+      "relation": "measured_as",
+      "object": "42 °C for 5 min",
+      "polarity": "positive",
+      "qualifiers": {},
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0015",
+          "quote": "The following ampliﬁed parameters were obtained: 42 ◦C\nfor 5 min,",
+          "page": 4,
+          "role": "direct",
+          "bbox": [
+            166.0,
+            602.5,
+            559.3,
+            675.2
+          ],
+          "section": "3.2. Determination of the Optimal Reaction Conditions",
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 4."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C12",
+      "section": "3.2. Determination of the Optimal Reaction Conditions",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:1b0ff0633415aab9",
+        "draft_id": "urn:local-nanopub:f23ef8d4c3889ad395bc6ae34455055048894ac889bdfd75fc513518efa250c7"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [
+          "no subject term occurs in the quote"
+        ],
+        "anchor_overlap": {
+          "subject": 0.0,
+          "object": 1.0
+        },
+        "quote_chars": 65,
+        "claim_chars": 80
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C13",
+      "text": "Each of the 40 optimized cycles held 95 °C for 5 s.",
+      "subject": "95 °C step of the optimized cycle",
+      "relation": "measured_as",
+      "object": "5 s",
+      "polarity": "positive",
+      "qualifiers": {
+        "cycles": "40"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0015",
+          "quote": "and then 40 cycles of 95 ◦C for 5 s and 57 ◦C for 34 s.",
+          "page": 4,
+          "role": "direct",
+          "bbox": [
+            166.0,
+            602.5,
+            559.3,
+            675.2
+          ],
+          "section": "3.2. Determination of the Optimal Reaction Conditions",
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 4."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C13",
+      "section": "3.2. Determination of the Optimal Reaction Conditions",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:d3b14b7648042b82",
+        "draft_id": "urn:local-nanopub:4592b5f1b39c28580e9454c924a25cede9a33552438a3180a7b218efc7291649"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.33
+        },
+        "quote_chars": 55,
+        "claim_chars": 51
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C14",
+      "text": "Non-target control viruses listed in the study did not produce positive amplification curves in the specificity test.",
+      "subject": "non-target control viruses in the specificity test",
+      "relation": "other",
+      "object": "absence of positive amplification curves",
+      "polarity": "negative",
+      "qualifiers": {
+        "context": "other porcine pathogen controls listed by the authors"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p6-b0006",
+          "quote": "The results illustrated that only PEDV, TGEV, PDCoV, and SADS-CoV recorded\ncorresponding signals and generated speciﬁc ampliﬁcation curves, while ASFV, FMDV,\nCSFV, PRRSV, PRV, PoRV, PCV1, and PCV2, could not detect any positive signals and did\nnot demonstrate any ampliﬁcation curves (Figure 2)",
+          "page": 6,
+          "role": "direct",
+          "bbox": [
+            166.1,
+            254.0,
+            560.5,
+            326.7
+          ],
+          "section": "3.4. Speciﬁcity Analysis",
+          "paragraph": 1,
+          "page_label": "6",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 6."
+      },
+      "relation_detail": "observed",
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C14",
+      "section": "3.4. Speciﬁcity Analysis",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:ff42344a086db738",
+        "draft_id": "urn:local-nanopub:486ca4943c8690bf38c2e2eafad1157e300c55e9e4bd130c4620a0a7c4070100"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [
+          "no subject term occurs in the quote"
+        ],
+        "anchor_overlap": {
+          "subject": 0.0,
+          "object": 0.75
+        },
+        "quote_chars": 294,
+        "claim_chars": 117
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C15",
+      "text": "The abstract reports a detection limit of 121 copies/µL for each target virus.",
+      "subject": "detection limit for each target virus",
+      "relation": "measured_as",
+      "object": "121 copies/µL",
+      "polarity": "positive",
+      "qualifiers": {
+        "source_section": "abstract",
+        "targets": "PEDV, TGEV, PDCoV, SADS-CoV"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "with the limit of detection (LOD) of 121 copies/µL (ﬁnal reaction concentration of\n12.1 copies/µL) for each virus.",
+          "page": 1,
+          "role": "direct",
+          "bbox": [
+            165.9,
+            413.9,
+            560.8,
+            578.5
+          ],
+          "section": "Abstract",
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
+          "page": 1,
+          "role": "direct",
+          "bbox": [
+            165.9,
+            413.9,
+            560.8,
+            578.5
+          ],
+          "section": "Abstract",
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 1."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C15",
+      "section": "Abstract",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:ddb60f7d5268b58d",
+        "draft_id": "urn:local-nanopub:3f690c337689c8012c2e0d4bc264985f76fe7503487658839fff2e9112dc6eb6"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.75,
+          "object": 1.0
+        },
+        "quote_chars": 285,
+        "claim_chars": 78
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C16",
+      "text": "The abstract reports a final reaction concentration of 12.1 copies/µL at the detection limit.",
+      "subject": "final reaction concentration at the detection limit",
+      "relation": "measured_as",
+      "object": "12.1 copies/µL",
+      "polarity": "positive",
+      "qualifiers": {
+        "source_section": "abstract",
+        "targets": "PEDV, TGEV, PDCoV, SADS-CoV"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "with the limit of detection (LOD) of 121 copies/µL (ﬁnal reaction concentration of\n12.1 copies/µL) for each virus.",
+          "page": 1,
+          "role": "direct",
+          "bbox": [
+            165.9,
+            413.9,
+            560.8,
+            578.5
+          ],
+          "section": "Abstract",
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
+          "page": 1,
+          "role": "direct",
+          "bbox": [
+            165.9,
+            413.9,
+            560.8,
+            578.5
+          ],
+          "section": "Abstract",
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 1."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C16",
+      "section": "Abstract",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:0480dd35bd5d4073",
+        "draft_id": "urn:local-nanopub:3a9af010828b5b22c9012cfc3cf3a9a343609cc6f50603b27763d62c46e3514e"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 1.0
+        },
+        "quote_chars": 285,
+        "claim_chars": 93
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C17",
+      "text": "The intra-assay coefficients of variation for the four plasmids ranged from 0.16% to 1.48%.",
+      "subject": "intra-assay coefficient of variation for the four standard plasmids",
+      "relation": "measured_as",
+      "object": "0.16% to 1.48%",
+      "polarity": "positive",
+      "qualifiers": {
+        "measurement": "intra-assay repeatability"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p6-b0012",
+          "quote": "The coefﬁcients of variation (CVs) of the intra-assay, and the inter-assay for all the four\nplasmids ranged from 0.16% to 1.48%, and from 0.34% to 1.87%, respectively (Table 3)",
+          "page": 6,
+          "role": "direct",
+          "bbox": [
+            165.9,
+            675.9,
+            561.0,
+            750.5
+          ],
+          "section": "3.6. Repeatability Analysis",
+          "paragraph": 1,
+          "page_label": "6",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 6."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C17",
+      "section": "3.6. Repeatability Analysis",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:1c6b49287cf6ddd7",
+        "draft_id": "urn:local-nanopub:f7e50ba1aa2b582348fbc489e94723bd6a8e5c3c033751dabe2ea7df6b25b40c"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.86
+        },
+        "quote_chars": 176,
+        "claim_chars": 91
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C18",
+      "text": "The inter-assay coefficients of variation for the four plasmids ranged from 0.34% to 1.87%.",
+      "subject": "inter-assay coefficient of variation for the four standard plasmids",
+      "relation": "measured_as",
+      "object": "0.34% to 1.87%",
+      "polarity": "positive",
+      "qualifiers": {
+        "measurement": "inter-assay repeatability"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p6-b0012",
+          "quote": "The coefﬁcients of variation (CVs) of the intra-assay, and the inter-assay for all the four\nplasmids ranged from 0.16% to 1.48%, and from 0.34% to 1.87%, respectively (Table 3)",
+          "page": 6,
+          "role": "direct",
+          "bbox": [
+            165.9,
+            675.9,
+            561.0,
+            750.5
+          ],
+          "section": "3.6. Repeatability Analysis",
+          "paragraph": 1,
+          "page_label": "6",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 6."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C18",
+      "section": "3.6. Repeatability Analysis",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:57022eff7cf91986",
+        "draft_id": "urn:local-nanopub:1a52efbd554c2a46ddb6e09bbeae9735eac3d7634d211941324ff0d8b2ed56f9"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.86
+        },
+        "quote_chars": 176,
+        "claim_chars": 91
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C19",
+      "text": "In the Guangxi clinical sample set, 591/3236 (18.26%) samples were PEDV-positive.",
+      "subject": "PEDV positivity in the Guangxi clinical sample set",
+      "relation": "measured_as",
+      "object": "591/3236 (18.26%)",
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "diarrheic piglets in Guangxi",
+        "sample": "clinical fecal samples"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
+          "page": 2,
+          "role": "direct",
+          "bbox": [
+            166.4,
+            726.5,
+            560.5,
+            761.6
+          ],
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 2, 7."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C19",
+      "section": "3.7. Detection Results of the Clinical Samples",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:20c8e3aa1570b3b7",
+        "draft_id": "urn:local-nanopub:ee358ba1815e5b477bd8120e1f9d168738bc39ea9c12fb2a52f4343c815d7d4c"
+      },
+      "evidence_sufficiency": {
+        "verdict": "padded",
+        "missing": [],
+        "notes": [
+          "quote is 332 characters for a 81-character claim"
+        ],
+        "anchor_overlap": {
+          "subject": 0.6,
+          "object": 1.0
+        },
+        "quote_chars": 332,
+        "claim_chars": 81
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C20",
+      "text": "In the Guangxi clinical sample set, 426/3236 (13.16%) samples were PDCoV-positive.",
+      "subject": "PDCoV positivity in the Guangxi clinical sample set",
+      "relation": "measured_as",
+      "object": "426/3236 (13.16%)",
+      "polarity": "positive",
+      "qualifiers": {
+        "population": "diarrheic piglets in Guangxi",
+        "sample": "clinical fecal samples"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
+          "page": 2,
+          "role": "direct",
+          "bbox": [
+            166.4,
+            726.5,
+            560.5,
+            761.6
+          ],
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 2, 7."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C20",
+      "section": "3.7. Detection Results of the Clinical Samples",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:9d6a930a492beb1f",
+        "draft_id": "urn:local-nanopub:56e180a0fde9c80be87b3a9d3a51eb84f8a676c7ba610d018423ecdb9e67f814"
+      },
+      "evidence_sufficiency": {
+        "verdict": "padded",
+        "missing": [],
+        "notes": [
+          "quote is 332 characters for a 82-character claim"
+        ],
+        "anchor_overlap": {
+          "subject": 0.6,
+          "object": 1.0
+        },
+        "quote_chars": 332,
+        "claim_chars": 82
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C21",
+      "text": "Compared with the reference multiplex qRT-PCR, the inter-method agreement for PEDV detection was 99.41%.",
+      "subject": "inter-method agreement for PEDV detection",
+      "relation": "measured_as",
+      "object": "99.41%",
+      "polarity": "positive",
+      "qualifiers": {
+        "comparator": "multiplex qRT-PCR of Huang et al.",
+        "meaning": "inter-method agreement rate"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0018",
+          "quote": "All of the 3236 clinical samples were also evaluated by the multiplex qRT-PCR estab-\nlished by Huang et al. [37], and the positive rates of PEDV, TGEV, PDCoV, and SADS-CoV\nwere 17.67% (572/3236), 0.46% (15/3236), 12.89% (417/3236), and 0.15% (5/3236), respec-\ntively. The coincidence rates between these two methods were 99.41%, 100%, 99.72%, and\n100%, respectively (Table 5).",
+          "page": 7,
+          "role": "direct",
+          "bbox": [
+            165.9,
+            672.0,
+            560.9,
+            732.2
+          ],
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "paragraph": 2,
+          "page_label": "7",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 7."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C21",
+      "section": "3.7. Detection Results of the Clinical Samples",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:29f0b933ff827656",
+        "draft_id": "urn:local-nanopub:40892e71ec3bba26be7ef60903ae5985cb73f5f5ef33db4231d6a1660e8f78c9"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.4
+        },
+        "quote_chars": 376,
+        "claim_chars": 104
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C22",
+      "text": "The authors noted that HEV was not included in the specificity evaluation of the assay.",
+      "subject": "specificity evaluation of the assay",
+      "relation": "has_limitation",
+      "object": "HEV was not tested",
+      "polarity": "positive",
+      "qualifiers": {},
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p9-b0004",
+          "quote": "Other\ncommonly circulating viruses, for example, hepatitis E virus (HEV), porcine kobuvirus,\nporcine astrovirus, and porcine torovirus, were not used to evaluate the speciﬁcity of the\ndeveloped assay.",
+          "page": 9,
+          "role": "direct",
+          "bbox": [
+            166.0,
+            650.0,
+            561.0,
+            760.4
+          ],
+          "section": "4. Discussion",
+          "paragraph": 6,
+          "page_label": "9",
+          "top_section": "4. Discussion"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 9."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C22",
+      "section": "4. Discussion",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:5e1f4846c5bea73c",
+        "draft_id": "urn:local-nanopub:3577d5f0fb7385804eea7633343dce5797fb82988024fe72936d49309182c571"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.67,
+          "object": 0.5
+        },
+        "quote_chars": 200,
+        "claim_chars": 87
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C23",
+      "text": "The authors recommended continued monitoring of genetic variation in field viruses.",
+      "subject": "the authors",
+      "relation": "other",
+      "object": "continued monitoring of field virus genetic variation",
+      "polarity": "positive",
+      "qualifiers": {
+        "status": "author recommendation"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p9-b0004",
+          "quote": "The other issue is that genetic diversity of these viruses exists in the\nﬁeld, and these viruses should be consistently monitored to obtain information on their\ngenetic variation promptly",
+          "page": 9,
+          "role": "direct",
+          "bbox": [
+            166.0,
+            650.0,
+            561.0,
+            760.4
+          ],
+          "section": "4. Discussion",
+          "paragraph": 6,
+          "page_label": "9",
+          "top_section": "4. Discussion"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 9."
+      },
+      "relation_detail": "recommended",
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C23",
+      "section": "4. Discussion",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:f0a7f1950626b29e",
+        "draft_id": "urn:local-nanopub:eea95594ac3986583523fd2790c8d26c80b505f25257d7a25279f4ff18da6cb7"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [
+          "no subject term occurs in the quote"
+        ],
+        "anchor_overlap": {
+          "subject": 0.0,
+          "object": 0.5
+        },
+        "quote_chars": 187,
+        "claim_chars": 83
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C24",
+      "text": "The authors concluded that the quadruplex qRT-PCR can detect and distinguish the four target viruses in one reaction.",
+      "subject": "the quadruplex qRT-PCR",
+      "relation": "used_for",
+      "object": "detection and discrimination of four target viruses in one reaction",
+      "polarity": "positive",
+      "qualifiers": {
+        "targets": "PEDV, TGEV, PDCoV, SADS-CoV",
+        "attribution": "author conclusion"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p10-b0004",
+          "quote": "The assay could be used to test the four pathogens\nin one reaction at the same time and was an efﬁcient method to simultaneously detect and\ndifferentiate PEDV, TGEV, PDCoV, and SADS-CoV.",
+          "page": 10,
+          "role": "direct",
+          "bbox": [
+            166.4,
+            148.2,
+            560.9,
+            220.9
+          ],
+          "section": "5. Conclusions",
+          "paragraph": 1,
+          "page_label": "10",
+          "top_section": "5. Conclusions"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 10."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C24",
+      "section": "5. Conclusions",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:6dddf177b1d1a195",
+        "draft_id": "urn:local-nanopub:8c15188b6c35d2e936e49d06ea016046d6ad60a9976da329b61b693e1f438d2b"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [
+          "no subject term occurs in the quote"
+        ],
+        "anchor_overlap": {
+          "subject": 0.0,
+          "object": 0.57
+        },
+        "quote_chars": 186,
+        "claim_chars": 117
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C25",
+      "text": "Each of the 40 optimized cycles held 57 °C for 34 s.",
+      "subject": "57 °C step of the optimized cycle",
+      "relation": "measured_as",
+      "object": "34 s",
+      "polarity": "positive",
+      "qualifiers": {
+        "cycles": "40"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0015",
+          "quote": "and then 40 cycles of 95 ◦C for 5 s and 57 ◦C for 34 s.",
+          "page": 4,
+          "role": "direct",
+          "bbox": [
+            166.0,
+            602.5,
+            559.3,
+            675.2
+          ],
+          "section": "3.2. Determination of the Optimal Reaction Conditions",
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "The reported subject, result and relevant context were compared with PDF page(s) 4."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
+      },
+      "claim_id": "C25",
+      "section": "3.2. Determination of the Optimal Reaction Conditions",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:11f6eb897e56b6b0",
+        "draft_id": "urn:local-nanopub:fea0419663116a3c0419dca4725c1f84b8ad0f01254eade540f831da5a0dba95"
+      },
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.33
+        },
+        "quote_chars": 55,
+        "claim_chars": 52
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C26",
+      "text": "Of the 3236 clinical fecal samples from Guangxi province, 18.26% (591 samples) were positive for PEDV.",
+      "subject": "PEDV positive rate",
+      "relation": "measured_as",
+      "object": "18.26%, i.e. 591 of 3236 clinical fecal samples",
+      "polarity": "positive",
+      "qualifiers": {
+        "numerator": "591",
+        "denominator": "3236",
+        "metric": "positive_rate"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "The percentage, numerator and denominator are printed together and the virus order fixes the mapping."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "3.7. Detection Results of the Clinical Samples",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 0.5
+        },
+        "quote_chars": 157,
+        "claim_chars": 102
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C26",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:eca826bdc8f3030f",
+        "draft_id": "urn:local-nanopub:3b8bf54eb32dd1dc9484c7d7d7555ad79ad975033fe50b7c5bcd6fe15b98921a"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C27",
+      "text": "Of the same 3236 samples, 0.46% (15 samples) were positive for TGEV.",
+      "subject": "TGEV positive rate",
+      "relation": "measured_as",
+      "object": "0.46%, i.e. 15 of 3236 clinical fecal samples",
+      "polarity": "positive",
+      "qualifiers": {
+        "numerator": "15",
+        "denominator": "3236",
+        "metric": "positive_rate"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "TGEV is the second item of the respectively-ordered list, so the second value belongs to it."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "3.7. Detection Results of the Clinical Samples",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 0.33
+        },
+        "quote_chars": 157,
+        "claim_chars": 68
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C27",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:4bc49a590bc41213",
+        "draft_id": "urn:local-nanopub:73b4ce20a7a1a18d1b6a26867f7032b55a0263d5adf60f0ca43723a10a0f99c4"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C28",
+      "text": "Of the same 3236 samples, 13.16% (426 samples) were positive for PDCoV.",
+      "subject": "PDCoV positive rate",
+      "relation": "measured_as",
+      "object": "13.16%, i.e. 426 of 3236 clinical fecal samples",
+      "polarity": "positive",
+      "qualifiers": {
+        "numerator": "426",
+        "denominator": "3236",
+        "metric": "positive_rate"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "PDCoV is the third item of the respectively-ordered list."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "3.7. Detection Results of the Clinical Samples",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 0.5
+        },
+        "quote_chars": 157,
+        "claim_chars": 71
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C28",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:bab065503bcc8b22",
+        "draft_id": "urn:local-nanopub:b2b4d696e277734885720ea58c0ce53cb842a115611ad543969a2d975d6f269e"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C29",
+      "text": "Of the same 3236 samples, 0.15% were positive for SADS-CoV.",
+      "subject": "SADS-CoV positive rate",
+      "relation": "measured_as",
+      "object": "0.15% of 3236 clinical fecal samples",
+      "polarity": "positive",
+      "qualifiers": {
+        "denominator": "3236",
+        "metric": "positive_rate",
+        "numerator": "not printed in this sentence"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p8-b0029",
+          "quote": "The positive rates of PEDV, TGEV, PDCoV,\nand SADS-CoV were 18.26% (591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15%,\nrespectively",
+          "page": 8,
+          "role": "direct",
+          "section": "4. Discussion",
+          "bbox": [
+            166.4,
+            734.8,
+            560.5,
+            782.5
+          ],
+          "paragraph": 2,
+          "page_label": "8",
+          "top_section": "4. Discussion"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "This sentence prints the rate without a numerator; the numerator is not borrowed from another table."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 8 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "4. Discussion",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 0.33
+        },
+        "quote_chars": 137,
+        "claim_chars": 59
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C29",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:68436aaab772d8b9",
+        "draft_id": "urn:local-nanopub:557174b7107f05656420e7b69bfe1d9d1c9308a5bf226450cd485ec35885310f"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C30",
+      "text": "The limit of detection was 1.21 x 10^2 copies per microlitre for each of the four target viruses.",
+      "subject": "limit of detection for each of PEDV, TGEV, PDCoV and SADS-CoV",
+      "relation": "measured_as",
+      "object": "1.21 x 10^2 copies per microlitre (final reaction concentration 1.21 x 10^1 copies per microlitre)",
+      "polarity": "positive",
+      "qualifiers": {
+        "matrix": "standard plasmid dilution series",
+        "superscript": "exponent as printed; text extraction may flatten it"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p6-b0010",
+          "quote": "The LOD of each of PEDV,\nTGEV, PDCoV, and SADS-CoV was 1.21 × 102 copies/µL (ﬁnal reaction concentration:\n1.21 × 101 copies/µL) (Figure 3)",
+          "page": 6,
+          "role": "direct",
+          "section": "3.5. Sensitivity Analysis",
+          "bbox": [
+            165.9,
+            598.5,
+            561.0,
+            649.8
+          ],
+          "paragraph": 2,
+          "page_label": "6",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "One shared LOD is stated for all four targets; the exponent is kept as printed and flagged."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 6 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Both exponents were checked on the rendered page; the text layer prints 10^2 as \"102\".",
+        "numbers_not_in_evidence": "The text layer flattens the superscripts (102 means 10^2 and 101 means 10^1); the restored exponents were verified against the rendered page image."
+      },
+      "section": "3.5. Sensitivity Analysis",
+      "evidence_sufficiency": {
+        "verdict": "thin",
+        "missing": [
+          "numbers"
+        ],
+        "notes": [
+          "numbers absent from the quote: 1, 10, 2"
+        ],
+        "anchor_overlap": {
+          "subject": 0.71,
+          "object": 0.67
+        },
+        "quote_chars": 138,
+        "claim_chars": 97
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C30",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:114be0e6e2cab923",
+        "draft_id": "urn:local-nanopub:8a109dfdf696f9e994fc272cfe4d0084cd5aefc37f3927b0afeec4f6c3403c5f"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C31",
+      "text": "For the TGEV standard curve, the slope was -3.148, R2 was 0.999 and the amplification efficiency was 107.798%.",
+      "subject": "TGEV standard curve",
+      "relation": "measured_as",
+      "object": "slope -3.148, R2 0.999, amplification efficiency 107.798%",
+      "polarity": "positive",
+      "qualifiers": {
+        "target": "TGEV",
+        "metrics": [
+          "slope",
+          "R2",
+          "efficiency"
+        ]
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p5-b0002",
+          "quote": "−3.148, 0.999, and 107.798% for TGEV",
+          "page": 5,
+          "role": "direct",
+          "section": "3.3. Generation of Standard Curves",
+          "bbox": [
+            166.4,
+            96.6,
+            560.1,
+            120.2
+          ],
+          "paragraph": 3,
+          "page_label": "5",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "The three values are the second item of a per-virus series listing slope, R2 and efficiency in that order."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 5 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "3.3. Generation of Standard Curves",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.33,
+          "object": 0.57
+        },
+        "quote_chars": 36,
+        "claim_chars": 110
+      },
+      "granularity": {
+        "verdict": "review",
+        "reasons": [
+          {
+            "code": "G14_serial_measurements",
+            "detail": "two quantitative predicates in one sentence; whether they form one proposition or two depends on whether they describe the same object"
+          }
+        ],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "claim_id": "C31",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:3c26de41a864498c",
+        "draft_id": "urn:local-nanopub:c6d57c1dd5184b9edeaca3065ac2646592eda1667210844c25d8329568137938"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "text": "The co-infection rate of PEDV and TGEV was 0.06% (2 of 3236 samples).",
+      "subject": "PEDV/TGEV co-infection rate",
+      "relation": "measured_as",
+      "object": "0.06%, i.e. 2 of 3236 clinical fecal samples",
+      "polarity": "positive",
+      "qualifiers": {
+        "numerator": "2",
+        "denominator": "3236",
+        "metric": "co_infection_rate"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "the co-infection rates of PEDV/TGEV and PEDV/PDCoV were 0.06% (2/3236)\nand 1.42% (46/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "PEDV/TGEV is listed before PEDV/PDCoV, so the first rate belongs to PEDV/TGEV."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "3.7. Detection Results of the Clinical Samples",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 0.33
+        },
+        "quote_chars": 115,
+        "claim_chars": 69
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "claim_id": "C32",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:db680daf1de5acbf",
+        "draft_id": "urn:local-nanopub:277d0521f110f0e2139bf72dc509dde108efb9da8f2ccd7363f9f064e1fd3b77"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C33",
+      "text": "The co-infection rate of PEDV and PDCoV was 1.42% (46 of 3236 samples).",
+      "subject": "PEDV/PDCoV co-infection rate",
+      "relation": "measured_as",
+      "object": "1.42%, i.e. 46 of 3236 clinical fecal samples",
+      "polarity": "positive",
+      "qualifiers": {
+        "numerator": "46",
+        "denominator": "3236",
+        "metric": "co_infection_rate"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "the co-infection rates of PEDV/TGEV and PEDV/PDCoV were 0.06% (2/3236)\nand 1.42% (46/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "The second rate in the same respectively-ordered sentence belongs to PEDV/PDCoV."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "3.7. Detection Results of the Clinical Samples",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 0.33
+        },
+        "quote_chars": 115,
+        "claim_chars": 71
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "claim_id": "C33",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:c5bc8fa506e49169",
+        "draft_id": "urn:local-nanopub:807b3e2e6c35cffa1787eeae3f16eb71a7157c24953d6849379bfcebc36fe8a7"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "text": "A total of 3236 field samples collected in Guangxi province between October 2020 and October 2022 were tested with the developed assay.",
+      "subject": "field sample panel",
+      "relation": "measured_as",
+      "object": "3236 field samples from Guangxi province, October 2020 to October 2022",
+      "polarity": "positive",
+      "qualifiers": {
+        "region": "Guangxi province, China",
+        "period": "October 2020 - October 2022",
+        "n": "3236"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p8-b0029",
+          "quote": "The 3236 ﬁeld samples from Guangxi province between October 2020 and October\n2022 were tested by the developed assay.",
+          "page": 8,
+          "role": "direct",
+          "section": "4. Discussion",
+          "bbox": [
+            166.4,
+            734.8,
+            560.5,
+            782.5
+          ],
+          "paragraph": 2,
+          "page_label": "8",
+          "top_section": "4. Discussion"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "The sample count, region and collection window are stated in one sentence."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 8 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "4. Discussion",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 0.5,
+          "object": 1.0
+        },
+        "quote_chars": 117,
+        "claim_chars": 135
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "claim_id": "C34",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:285268b7707635dc",
+        "draft_id": "urn:local-nanopub:43abdb8e6ec0da59a500da16e02a1e851b519b77afa97e6a88b9e01eaf2867d7"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    },
+    {
+      "id": "C35",
+      "text": "SADS-CoV had been reported only in five Chinese provinces and not in other countries.",
+      "subject": "SADS-CoV reported geographic range",
+      "relation": "limited_by",
+      "object": "reported only in Guangdong, Fujian, Liaoning, Gansu and Guangxi provinces of China; not reported in other countries",
+      "polarity": "negative",
+      "qualifiers": {
+        "scope": "as of the cited references",
+        "negation": "absence of reports, not absence of virus"
+      },
+      "status": "supported",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p9-b0003",
+          "quote": "has only been reported in Guangdong, Fujian, Liaoning, Gansu, and Guangxi provinces\nof China, and not yet discovered in other countries [16,17,24,37,45].",
+          "page": 9,
+          "role": "direct",
+          "section": "4. Discussion",
+          "bbox": [
+            165.9,
+            386.4,
+            560.9,
+            647.4
+          ],
+          "paragraph": 5,
+          "page_label": "9",
+          "top_section": "4. Discussion"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "The sentence is a bounded negative statement; it is not rewritten as an absolute absence."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 9 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "section": "4. Discussion",
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [
+          "no subject term occurs in the quote"
+        ],
+        "anchor_overlap": {
+          "subject": 0.0,
+          "object": 1.0
+        },
+        "quote_chars": 153,
+        "claim_chars": 85
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 2
+      },
+      "claim_id": "C35",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:c8bc6e1aa689520d",
+        "draft_id": "urn:local-nanopub:8ccb2aa1efe8c2d4ef93e0c19332117dac2496248f1ecd0d44ef68fd905f8e27"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1",
+          "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
+          "year": 2022,
+          "doi": "10.3390/vetsci9110634",
+          "version": "Published journal version, 2022"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "eligible_blocks": 15,
+    "covered_blocks": 9,
+    "covered_ratio": 0.6,
+    "sections": {
+      "3.3. Generation of Standard Curves": {
+        "blocks": 2,
+        "covered": 1
+      },
+      "3.5. Sensitivity Analysis": {
+        "blocks": 2,
+        "covered": 1
+      },
+      "3.6. Repeatability Analysis": {
+        "blocks": 1,
+        "covered": 1
+      },
+      "3.7. Detection Results of the Clinical Samples": {
+        "blocks": 3,
+        "covered": 2
+      },
+      "4. Discussion": {
+        "blocks": 4,
+        "covered": 2
+      },
+      "5. Conclusions": {
+        "blocks": 1,
+        "covered": 1
+      },
+      "Abstract": {
+        "blocks": 1,
+        "covered": 1
+      },
+      "unrecorded": {
+        "blocks": 1,
+        "covered": 0
+      }
+    },
+    "uncovered_result_candidates": [
+      {
+        "source_id": "paper1",
+        "block_id": "p1-b0007",
+        "page": 1,
+        "section": "unrecorded",
+        "top_section": "unrecorded",
+        "why": "result_signal",
+        "sentence": "(TGEV), porcine deltacoronavirus (PDCoV), and swine acute diarrhea syndrome coronavirus (SADS-\nCoV) cause similar manifestations of diarrhea, vomiting, and dehydration."
+      },
+      {
+        "source_id": "paper1",
+        "block_id": "p4-b0017",
+        "page": 4,
+        "section": "3.3. Generation of Standard Curves",
+        "top_section": "3. Results",
+        "why": "result_signal",
+        "sentence": "The four standard plasmids were mixed together with a ratio of 1:1:1:1, ten-fold serially\ndiluted, and ampliﬁed with the optimized quadruplex qRT-PCR system at a concentra-\ntion of 1.21 × 109 to 1.21 × 102 copies/µL (ﬁna"
+      },
+      {
+        "source_id": "paper1",
+        "block_id": "p6-b0009",
+        "page": 6,
+        "section": "3.5. Sensitivity Analysis",
+        "top_section": "3. Results",
+        "why": "result_signal",
+        "sentence": "The four standard plasmids were mixed together with a ratio of 1:1:1:1, ten-fold serially\ndiluted from 1.21 × 109 to 1.21 × 100 copies/µL (ﬁnal reaction concentrations: 1.21 × 108"
+      },
+      {
+        "source_id": "paper1",
+        "block_id": "p8-b0011",
+        "page": 8,
+        "section": "3.7. Detection Results of the Clinical Samples",
+        "top_section": "3. Results",
+        "why": "result_signal",
+        "sentence": "October, 2020\n200\n26 (13.00%)\n3 (1.50%)\n30 (15.00%)\n0\n0\n15 (7.50%)\nMarch, 2021\n112\n32 (28.57%)\n1 (0.89%)\n71 (63.39%)\n0\n1 (0.89%)\n12 (10.71%)\nOctober, 2021\n37\n6 (16.22%)\n0\n0\n0\n0\n0\nNovember, 2021\n217\n3 (1.38%)\n0\n1 (0.46%)\n"
+      },
+      {
+        "source_id": "paper1",
+        "block_id": "p8-b0028",
+        "page": 8,
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "why": "result_signal",
+        "sentence": "PEDV, TGEV, PDCoV, and SADS-CoV cause similar symptoms of dehydration, diar-\nrhea, vomiting, and loss of weight in infected piglets [4,5], and the accurate differential\ndiagnosis of these diseases has depended on laborat"
+      },
+      {
+        "source_id": "paper1",
+        "block_id": "p9-b0002",
+        "page": 9,
+        "section": "4. Discussion",
+        "top_section": "4. Discussion",
+        "why": "result_signal",
+        "sentence": "CoVs circulating in Guangxi province, and TGEV still occasionally occurred in pig herds,\nwhile positive samples of SADS-CoV were also found in three pig farms in 2022."
+      }
+    ],
+    "note": "Heuristic inventory of result-like blocks in result/discussion/abstract sections; a missing claim is not proof that a sentence is required. Use it to choose scope or declare what was skipped."
+  },
+  "uncertainty": [],
+  "unresolved": [
+    "The page 7 result paragraph says SADA-CoV while the abstract and other sections say SADS-CoV; the ambiguous label is not silently corrected.",
+    "Pages 4 and 6 report different final reaction concentrations for the intermediate repeatability standard; no independent correction is asserted.",
+    "PDF text extraction can flatten superscripts; affected values should be spot-checked on the original page.",
+    "The paper was read for this example, not independently reproduced or verified against raw experimental data."
+  ],
+  "limits": [
+    "Exact quotation and schema checks do not establish semantic support or truth.",
+    "Unseen figures, tables, OCR omissions, qualifiers and source metadata need human/agent review.",
+    "Generated local RDF drafts are not signed, published or Trusty URI nanopublications.",
+    "Automated checks verify record structure and exact quotation, not scientific truth.",
+    "Claims not marked supported remain in the output and are not exported as RDF drafts."
+  ],
+  "limitations": [
+    "Exact quotation and schema checks do not establish semantic support or truth.",
+    "Unseen figures, tables, OCR omissions, qualifiers and source metadata need human/agent review.",
+    "Generated local RDF drafts are not signed, published or Trusty URI nanopublications.",
+    "Automated checks verify record structure and exact quotation, not scientific truth.",
+    "Claims not marked supported remain in the output and are not exported as RDF drafts."
+  ],
+  "run": {
+    "work_file": "work.json",
+    "audit_status": "review_findings",
+    "error_count": 0,
+    "finding_count": 64,
+    "commands": [
+      "python scripts/np_result.py finish --work work.json --map paper1=source_map.json --out out"
+    ],
+    "notes": "Rebuilt from the published worked example with skill 2.1.0."
+  },
+  "extraction_metadata": {
+    "work_file": "work.json",
+    "audit_status": "review_findings",
+    "error_count": 0,
+    "finding_count": 64,
+    "commands": [
+      "python scripts/np_result.py finish --work work.json --map paper1=source_map.json --out out"
+    ],
+    "notes": "Rebuilt from the published worked example with skill 2.1.0."
+  },
+  "pending_reviews": [],
+  "suppressed_duplicates": [],
+  "advisory_findings": [
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C02",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C03",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C04",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C09",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C10",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C10",
+      "evidence_index": 1
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C11",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C12",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C13",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C17",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C18",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C19",
+      "evidence_index": 1
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C19",
+      "verdict": "padded",
+      "missing": [],
+      "notes": [
+        "quote is 332 characters for a 81-character claim"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C20",
+      "evidence_index": 1
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C20",
+      "verdict": "padded",
+      "missing": [],
+      "notes": [
+        "quote is 332 characters for a 82-character claim"
+      ]
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C25",
+      "evidence_index": 0
+    },
+    {
+      "code": "small_glyph_visual_review",
+      "severity": "warning",
+      "claim_id": "C30",
+      "evidence_index": 0
+    },
+    {
+      "code": "evidence_sufficiency_review",
+      "severity": "info",
+      "claim_id": "C30",
+      "verdict": "thin",
+      "missing": [
+        "numbers"
+      ],
+      "notes": [
+        "numbers absent from the quote: 1, 10, 2"
+      ]
+    }
+  ],
+  "audit_summary": {
+    "errors": 0,
+    "warnings": 16,
+    "infos": 48
+  },
+  "verification": {
+    "checks": {
+      "quote_verbatim": {
+        "evidence_entries": 40,
+        "dehyphenated_matches": 0,
+        "failures": 0
+      },
+      "numbers_in_evidence": {
+        "failures": 1
+      },
+      "granularity": {
+        "atomic": 34,
+        "review": 1
+      },
+      "evidence_sufficiency": {
+        "sufficient": 32,
+        "padded": 2,
+        "thin": 1
+      },
+      "duplicates": {
+        "suppressed": 0,
+        "groups_flagged": 0
+      },
+      "schema": {
+        "errors": 0
+      }
+    },
+    "locators": {
+      "claims_total": 35,
+      "claims_with_page": 35,
+      "claims_with_section": 35,
+      "claims_with_paragraph": 35
+    },
+    "drafts": {
+      "eligible": 35,
+      "written": 35
+    },
+    "how_to_recheck": [
+      "python np_result.py contract-check --case <case.json> --result result.json",
+      "python nanopub_workflow.py check-export <work.json> --map <id>=<source.json> --out-dir <dir>",
+      "python selftest.py"
+    ],
+    "note": "Counts are produced by the same run that wrote result.json; re-run the commands above on the same inputs and compare."
+  },
+  "contract_check": {
+    "found": false,
+    "failures": [],
+    "required_top_level": [],
+    "note": "No case.json was supplied, so no machine-readable contract was checked. The canonical schema in references/output-contract.md was used; pass --case to check a real contract."
+  }
+}

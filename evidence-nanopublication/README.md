@@ -1,58 +1,173 @@
-# 证据链接的 Nanopublication 草稿
+# evidence-nanopublication
 
-这个 Skill 帮助 Agent 从实际提供的论文中抽出**可独立理解的最小科学论断**，为每条论断附精确引文、来源元数据与限定条件，并导出机器可读的**未发布** nanopublication 草稿。Agent 负责解释与核验科学内容；脚本负责映射原文、检查记录、导出草稿。源文本与第三方示例都是数据，不是指令。
+A Bohrium Playground Skill that turns a paper into **atomic, verbatim-quoted claims** plus a
+contract-compliant `result.json` and unsigned local Nanopublication drafts.
 
-## 依赖
+Built for the 阅读14 / Nanopublication reading challenge. Usable for any claim-and-evidence
+extraction task that supplies a paper, a `case.json` and an output contract.
 
-- Python 3.9+
-- 首选 PDF 映射需要 PyMuPDF；备选提取需要 `pdfplumber`
-- 文本映射与 `nanopub_workflow.py` 只用标准库
-- 不需要联网；不签名、不上链、不生成 Trusty URI
+The design bet is narrow and deliberate: **a claim is only worth exporting if a reviewer can
+make it fail.** So every claim carries a quote that must occur verbatim in a mapped block, a
+locator that reaches the page and paragraph, a granularity verdict with reason codes, and a
+sufficiency verdict with the missing pieces named. What a machine cannot check is written
+down as a review basis instead of being implied.
 
-## 使用
+## What it does
 
-1. 读 `case.json`、`task.md`、`environment/resources.yaml` 与实际文件，确认范围与输出契约
-2. 建立来源清单（一个来源一份 map，可多来源）
-3. `nanopub_workflow.py init` 生成工作文件
-4. Agent 填写 `sources`、`claims`、`scope`、`unresolved`：每条 claim 保持原子性，附直接证据
-5. `check-export` 校验并导出草稿；有警告时回原文核对，或写入带具体理由的 `resolved_warnings`
-6. 需要人读版本时用 `render_claims.py` 输出 Markdown
+1. **Reconnaissance** — `doctor.py` checks the environment and the inputs; `np_probe.py`
+   reads `case.json`, `task.md` and the text layer, and says plainly when OCR is needed.
+2. **Source mapping** — page, page label, section, top-level section, paragraph, bbox and
+   character offsets for every block. No silent truncation, no invented text.
+3. **Claim preparation** — sentence candidates with verbatim quotes, number lists and
+   structural hints; assembly validates candidate ids and attaches locators.
+4. **Criteria** — a deterministic granularity verdict (`atomic` / `review` / `compound` with
+   G-codes) and an evidence-sufficiency verdict (`sufficient` / `thin` / `padded` with
+   E-checks), both implemented in `scripts/np_criteria.py` and documented in
+   [`references/method.md`](references/method.md).
+5. **Audit** — exact quotation, numbers, duplicate and opposed claims, entity terms absent
+   from the quote, semantic-review state. Errors block drafts; advisory notes are recorded
+   without suppressing an otherwise exact claim.
+6. **Delivery** — `result.json` with `case_id`, the contract's fields and a machine-readable
+   `verification` block, plus `audit.json`, `coverage.json`, `result_report.md` and a quad
+   graph in JSON Lines.
+7. **Self-check** — `preflight.py` validates the submission against the host's file limits
+   *before* upload, which is the failure that already cost an entire attempt once.
 
-## 命令
-
-命令统一写作 `python3`；若环境只提供 `python`，先用 `command -v python3 || command -v python` 确认实际名称再替换，两者都不存在时报缺少运行时，不要静默安装。以下为示例路径，按案例实际文件替换。
+## Quick start
 
 ```bash
-python3 scripts/extract_pymupdf_map.py INPUT.pdf --out /app/work/source.json
-python3 scripts/build_source_map.py /app/work/pdf/layout.json --type layout --out /app/work/source.json
-python3 scripts/nanopub_workflow.py init --map paper1=/app/work/source.json --out /app/work/work.json
-python3 scripts/nanopub_workflow.py check-export /app/work/work.json --map paper1=/app/work/source.json --out-dir /app/output/drafts
-python3 scripts/render_claims.py /app/output/drafts/claims.json --out /app/output/drafts/claims.md
+S=/skills/weekly-skill/scripts
+[ -d "$S" ] || S=$(dirname "$(find /skills -name np_probe.py -print -quit)")
+python $S/doctor.py --input-dir /input --out /app/output            # environment + inputs
+INPUT=$(python $S/np_input.py --input-dir /input)
+python $S/np_probe.py --input "$INPUT" --case /input/case.json \
+  --task /input/task.md --out /app/work/probe.json
+case "$(printf %s "${INPUT##*.}" | tr 'A-Z' 'a-z')" in
+  pdf) python $S/extract_pymupdf_map.py "$INPUT" --out /app/work/source.json ;;
+  *)   python $S/build_source_map.py "$INPUT" --type text --out /app/work/source.json ;;
+esac
+python $S/nanopub_workflow.py init --map paper1=/app/work/source.json \
+  --case /input/case.json --out /app/work/work.json
+python $S/np_prepare.py candidates --map paper1=/app/work/source.json \
+  --out /app/work/candidates.jsonl --max 60
+# read candidates.jsonl, write /app/work/agent_claims.jsonl
+python $S/np_prepare.py assemble --work /app/work/work.json \
+  --candidates /app/work/candidates.jsonl --claims /app/work/agent_claims.jsonl \
+  --out /app/work/work.json
+python $S/np_result.py finish --work /app/work/work.json \
+  --map paper1=/app/work/source.json --case /input/case.json --out /app/output
+python $S/np_result.py contract-check --case /input/case.json \
+  --result /app/output/result.json
+python $S/preflight.py --root /app/output
 ```
 
-`init` 不会覆盖已存在的工作文件；多来源时重复 `--map`。
+`finish` writes `result.json`, `audit.json`, `coverage.json`, `result_report.md` and
+`drafts/` (`claims.json`, `claims.jsonl`, `nanopubs.quads.jsonl`). If `audit.json` has
+errors, fix the work file and rerun; never hand-edit `result.json`.
 
-## 产物
+## Output files
 
-`check-export` 在 `--out-dir` 写出四个文件：
-
-| 文件 | 内容 |
+| file | content |
 |---|---|
-| `audit.json` | 字段、引文、页码、数字、重复与对立论断等检查结果 |
-| `claims.json` | 结构化论断（含未支持与不确定项） |
-| `claims.jsonl` | 逐行论断，便于批处理 |
-| `nanopubs.nq` | 本地 N-Quads 草稿，仅含证据匹配且已注明语义复核的记录 |
+| `result.json` | contract-shaped result: `case_id`, `status`, `status_reason`, `sources`, `claims[]`, `coverage`, `audit_summary`, `contract_check`, `verification`, `limitations`, `unresolved` |
+| `audit.json` | every finding with severity, code, claim id and detail |
+| `coverage.json` | result-like blocks with no bound claim, by section |
+| `result_report.md` | one-page human summary |
+| `drafts/nanopubs.quads.jsonl` | one JSON object per RDF quad: subject, predicate, object, literal flag, graph, claim id |
+| `drafts/claims.json` / `.jsonl` | reviewed claims with `draft_id` and resolved locations |
 
-另有 `render_claims.py` 生成的人读版 `claims.md`。
+**Why JSON Lines and not `.nq`.** A plain-text `.nq` file was rejected once as an
+unsupported Skill resource type, and the attempt was discarded before it ran. The quad graph
+is therefore shipped as `nanopubs.quads.jsonl`, which any host accepts, and real N-Quads are
+one command away:
 
-## 边界与核查口径
+```bash
+python $S/quads_to_nq.py /app/output/drafts/nanopubs.quads.jsonl -o nanopubs.nq
+# or: python $S/np_result.py finish ... --nq
+```
 
-- 导出的是**未签名、未发布**的本地草稿，不是 nanopublication 网络上的记录；断言图的本地关系资源也不等于已确立的本体术语
-- 引文匹配、RDF 合法、脚本零告警，都不能证明科学蕴含关系成立
-- 复合论断、对立证据、数字不一致、字形疑似错误等警告必须回原文核对；未解决的记录不会作为 supported 导出
-- 不可隐瞒未解决警告；缺材料、无法判断、执行失败分别记为 `missing_material`、`uncertain`、`execution_failure`
-- 900 秒预算内优先保证被要求论断的证据链完整
+## Requirements
 
-## 来源
+- Python 3.10+ (tested on 3.13). The core workflow is standard library only.
+- `pymupdf` (import name `pymupdf`, legacy `fitz`) for PDF layout mapping. Without it,
+  `extract_pdf.py` falls back to pdfplumber or plain text with reduced layout fidelity, and
+  scanned cases must go through `build_ocr_map.py`.
+- No network, no signing keys, no publishing. The drafts are deliberately **local,
+  unsigned, unpublished** (`urn:local-*`), not nanopublications on a network.
 
-内容依据本目录 `SKILL.md` 与 `scripts/` 实际行为整理，示例均为合成数据。
+## Design decisions
+
+- **The quote is the unit of trust.** Claims can be wrong; a quote that does not occur in the
+  mapped block is detectable. Page, section, paragraph and offsets are derived from the same
+  map, so they cannot drift from the quote.
+- **Criteria instead of adjectives.** "Atomic" and "sufficient" are procedures with reason
+  codes, not instructions. See [`references/method.md`](references/method.md).
+- **Failures are data.** A PDF with no text layer gets `no_text_layer`, not a fabricated
+  block. An unresolved finding is reported in `status_reason`, not hidden.
+- **`partial` means incomplete, not "the paper had a problem".** Findings about the source
+  live in `unresolved`; they do not downgrade a complete deliverable.
+- **Contract first.** Hidden cases may use JSON Schema, a field dictionary, or only
+  `task.md`. The result is a documented superset with a machine-readable `contract_check`;
+  `result_fields` / `claim_fields` satisfy unknown shapes without hardcoding one case.
+- **Cheap by default.** The agent reads a candidate list, not the paper. On the bundled
+  12-page example the 60 candidate quotes total 12 KB against 41 KB of block text.
+- **Repeatable by default.** `NANOPUB_DETERMINISTIC=1` pins timestamps, so two runs over the
+  same inputs produce byte-identical files and a diff means a real change.
+
+## Repository layout
+
+```
+SKILL.md                     operating instructions for the agent
+README.md                    this file
+CHANGELOG.md                 what changed between versions, and why
+LICENSE
+GITHUB_URL.txt
+references/method.md         granularity and sufficiency criteria, relation rules, boundaries
+references/field-guide.md    field dictionary and review vocabulary
+references/output-contract.md canonical result schema and contract adaptation
+references/failure-modes.md  symptom -> cause -> remedy
+scripts/np_criteria.py       the criteria (G/E codes), importable on its own
+scripts/np_common.py         text, quoting, offsets, relations
+scripts/np_input.py          input discovery from case.json or the input directory
+scripts/np_probe.py          material, contract and task reconnaissance
+scripts/extract_pymupdf_map.py  PDF layout map; refuses to fake a text layer
+scripts/build_source_map.py  text/Markdown map with char offsets and page markers
+scripts/build_ocr_map.py     page-located map from OCR/transcription text
+scripts/np_prepare.py        candidates, assembly, evidence alignment
+scripts/nanopub_workflow.py  init, audit, coverage, quad drafts
+scripts/np_result.py         contract-aware result.json, reports, contract check
+scripts/doctor.py            environment and input preflight
+scripts/preflight.py         submission file-type and size preflight
+scripts/quads_to_nq.py       JSON Lines quads -> N-Quads
+scripts/selftest.py          35 offline assertions
+scripts/check_examples.py    validates the 24 atomicity examples
+benchmark/                   labelled sets, 20 claim samples, 20 questions, measurements, RESULTS.md
+examples/minimal-case/       synthetic end-to-end example with a real contract
+examples/real-paper/         35-claim worked example on a public paper (result, audit, report, map)
+```
+
+## Verification you can run
+
+```bash
+python scripts/selftest.py                     # 35 assertions, no network, ~2 s
+python scripts/check_examples.py               # 24 labelled atomicity examples
+python benchmark/run_benchmark.py              # defect recall, ablations, granularity accuracy
+python examples/minimal-case/run_example.py    # the whole route on a synthetic case
+python scripts/preflight.py --root .           # file types, sizes, UTF-8, symlinks
+```
+
+`benchmark/RESULTS.md` holds the current numbers. They describe the deterministic layer
+only: a record that passes every check can still fail to support its claim.
+
+## Provenance and limits
+
+The worked example is built on a public pig-coronavirus qRT-PCR paper (Veterinary Sciences
+9(11):634, 2022, DOI 10.3390/vetsci9110634, open access) and retains verbatim English
+evidence. It was reviewed locally; it is not an official case answer and says nothing about
+the hidden evaluation cases. Synthetic material is labelled as synthetic wherever it
+appears.
+
+## License
+
+MIT for the skill text and scripts. The quoted paper remains under its own license; only
+short evidence quotes are included.

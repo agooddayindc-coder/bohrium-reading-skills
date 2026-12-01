@@ -1,25 +1,233 @@
 {
-  "notice": "Synthetic teaching examples only; not an evaluation case or a complete work-file schema. Claims remain attributable to the provided sentences, not independently verified scientific facts.",
+  "notice": "Synthetic teaching examples only. They are not evaluation-case data, and they do not assert scientific facts. Each item pairs one source sentence with an atomic claim, a deliberately problematic claim, and (where the structural check applies) the hints the audit should raise.",
+  "audit_note": "Hints are structural prompts from np_common.atomicity_hints; an empty list means the checker is silent, not that the claim is correct. Semantic errors (negation, population, causation) are caught by review, which is the point of the later examples.",
   "examples": [
-    {"id":"S01","source":"The assay tested 20 samples from pigs.","claim":"The assay tested 20 samples from pigs.","lesson":"Keep sample count and population."},
-    {"id":"S02","source":"Of 20 samples from pigs, 4 tested positive.","claim":"Four of the 20 pig samples tested positive.","lesson":"Keep the denominator; a positive proportion is not a population prevalence."},
-    {"id":"S03","source":"In cultured cells, treatment A increased signal X compared with control.","claim":"In cultured cells, treatment A increased signal X compared with control.","lesson":"Carry setting and comparator."},
-    {"id":"S04","source":"In cultured cells, treatment A increased X and decreased Y compared with control.","claim":"In cultured cells, treatment A increased X compared with control.","lesson":"Split distinct outcomes and retain their shared comparator."},
-    {"id":"S05","source":"In cultured cells, treatment A increased X and decreased Y compared with control.","claim":"In cultured cells, treatment A decreased Y compared with control.","lesson":"Do not reverse the direction of the second outcome."},
-    {"id":"S06","source":"Marker X was associated with outcome Y in this observational cohort.","claim":"Marker X was associated with outcome Y in this observational cohort.","lesson":"Association is not causation."},
-    {"id":"S07","source":"No association between X and Y was detected in the cohort.","claim":"No association between X and Y was detected in the cohort.","lesson":"Preserve negation and the study context."},
-    {"id":"S08","source":"There was no statistically significant difference between groups at day 7.","claim":"At day 7, the reported group difference was not statistically significant.","lesson":"Do not rewrite a nonsignificant test as proof of equivalence."},
-    {"id":"S09","source":"Among treated mice, median survival was 12 days; controls had a median of 8 days.","claim":"In the treated mice, median survival was 12 days.","lesson":"Keep the measure, population and treatment group."},
-    {"id":"S10","source":"Among treated mice, median survival was 12 days; controls had a median of 8 days.","claim":"In the control mice, median survival was 8 days.","lesson":"Do not assign a value to the wrong group."},
-    {"id":"S11","source":"The risk fell from 10% to 8% over one year in the observed group.","claim":"The observed group's risk fell from 10% to 8% over one year.","lesson":"Keep both time and baseline; distinguish percentage points from relative change."},
-    {"id":"S12","source":"The test detected RNA A in 3 of 12 specimens.","claim":"RNA A was detected in 3 of 12 specimens.","lesson":"The count pertains to specimens, not animals or patients unless stated."},
-    {"id":"S13","source":"The detection limit was 100 copies per reaction under the reported conditions.","claim":"Under the reported conditions, the detection limit was 100 copies per reaction.","lesson":"A detection limit is not clinical sensitivity or accuracy."},
-    {"id":"S14","source":"Method A and method B agreed in 95 of 100 samples.","claim":"Methods A and B agreed in 95 of 100 samples.","lesson":"Agreement does not establish accuracy against a gold standard."},
-    {"id":"S15","source":"At 4 °C, the mixture was stored for 24 hours.","claim":"The mixture was stored at 4 °C for 24 hours.","lesson":"Do not omit time or temperature from a protocol condition."},
-    {"id":"S16","source":"In experiment 1 the mean was 2.1 mg; in experiment 2 it was 3.4 mg.","claim":"The reported mean in experiment 1 was 2.1 mg.","lesson":"Keep the experiment-to-value mapping."},
-    {"id":"S17","source":"In experiment 1 the mean was 2.1 mg; in experiment 2 it was 3.4 mg.","claim":"The reported mean in experiment 2 was 3.4 mg.","lesson":"Separate independently verifiable measurements."},
-    {"id":"S18","source":"The authors did not test the method against virus Z.","claim":"The authors did not test the method against virus Z.","lesson":"Record a stated limitation without inferring the test's result for Z."},
-    {"id":"S19","source":"The authors propose that X may influence Y, but the mechanism remains unknown.","claim":"The authors propose that X may influence Y; the mechanism remains unknown.","lesson":"Preserve proposal and uncertainty; do not upgrade to an observed causal mechanism."},
-    {"id":"S20","source":"A result appears in a figure whose image is unreadable; the caption only names the experimental groups.","claim":"The numerical result cannot be verified from the available caption alone.","lesson":"Mark figure-only results unavailable until the visual data are inspected."}
+    {
+      "id": "A01",
+      "category": "compound outcome",
+      "source": "Treatment A increased signal X and decreased signal Y compared with control.",
+      "atomic_claim": "Treatment A increased signal X compared with control.",
+      "problematic_claim": "Treatment A increased signal X and decreased signal Y compared with control.",
+      "expected_hints": [
+        "paired_outcomes"
+      ],
+      "lesson": "Split distinct outcomes; repeat the shared comparator in each claim."
+    },
+    {
+      "id": "A02",
+      "category": "compound group contrast",
+      "source": "Group A improved while group B declined over the same period.",
+      "atomic_claim": "Group B declined over the study period.",
+      "problematic_claim": "Group A improved while group B declined over the same period.",
+      "expected_hints": [
+        "paired_outcomes"
+      ],
+      "lesson": "A while/whereas contrast usually joins two claims about different subjects."
+    },
+    {
+      "id": "A03",
+      "category": "semicolon",
+      "source": "Median survival was 12 days in treated mice; 8 days in controls.",
+      "atomic_claim": "Median survival was 8 days in control mice.",
+      "problematic_claim": "Median survival was 12 days in treated mice; 8 days in controls.",
+      "expected_hints": [
+        "semicolon"
+      ],
+      "lesson": "A semicolon between measurements is two claims, one per group."
+    },
+    {
+      "id": "A04",
+      "category": "respectively",
+      "source": "The mean values for X and Y were 1.2 mg and 3.4 mg, respectively.",
+      "atomic_claim": "The mean value for Y was 3.4 mg.",
+      "problematic_claim": "The mean values for X and Y were 1.2 mg and 3.4 mg, respectively.",
+      "expected_hints": [
+        "respectively",
+        "paired_measurements"
+      ],
+      "lesson": "With respectively, each value binds to one entity; do not keep the pair in one claim."
+    },
+    {
+      "id": "A05",
+      "category": "many coordinated values",
+      "source": "Samples were incubated at 4 °C and 25 mg and 10 min and then assayed.",
+      "atomic_claim": "Samples were incubated at 4 °C before the assay.",
+      "problematic_claim": "Samples were incubated at 4 °C and 25 mg and 10 min and then assayed.",
+      "expected_hints": [
+        "many_coordinated_values"
+      ],
+      "lesson": "Several coordinated protocol values should become one claim per condition."
+    },
+    {
+      "id": "A06",
+      "category": "negation",
+      "source": "The assay did not detect virus Z in any tested sample.",
+      "atomic_claim": "The assay did not detect virus Z in the tested samples.",
+      "problematic_claim": "The assay detected virus Z in the tested samples.",
+      "expected_hints": [],
+      "lesson": "Negation is semantic: the structural checker is silent, so read the sentence."
+    },
+    {
+      "id": "A07",
+      "category": "denominator",
+      "source": "Of 42 pig samples, 9 tested positive for the virus.",
+      "atomic_claim": "Nine of 42 pig samples tested positive for the virus.",
+      "problematic_claim": "Twenty-one percent of pigs were positive for the virus.",
+      "expected_hints": [],
+      "lesson": "Keep the denominator and the unit of analysis; a sample proportion is not pig prevalence."
+    },
+    {
+      "id": "A08",
+      "category": "group-value binding",
+      "source": "Treated mice had a median survival of 12 days and controls 8 days.",
+      "atomic_claim": "Control mice had a median survival of 8 days.",
+      "problematic_claim": "Treated mice had a median survival of 8 days.",
+      "expected_hints": [],
+      "lesson": "Bind each value to its group; swapping arms is a silent, serious error."
+    },
+    {
+      "id": "A09",
+      "category": "percentage points",
+      "source": "Risk fell from 10% to 8% over one year.",
+      "atomic_claim": "Risk fell by 2 percentage points over one year.",
+      "problematic_claim": "Risk fell by 20% over one year.",
+      "expected_hints": [],
+      "lesson": "Distinguish absolute percentage points from relative reduction."
+    },
+    {
+      "id": "A10",
+      "category": "association vs causation",
+      "source": "Marker X was associated with outcome Y in this observational cohort.",
+      "atomic_claim": "Marker X was associated with outcome Y in the cohort.",
+      "problematic_claim": "Marker X causes outcome Y.",
+      "expected_hints": [],
+      "lesson": "Do not upgrade association to causation, especially in observational data."
+    },
+    {
+      "id": "A11",
+      "category": "in vitro vs in vivo",
+      "source": "In cultured cells, compound C reduced viral replication.",
+      "atomic_claim": "Compound C reduced viral replication in cultured cells.",
+      "problematic_claim": "Compound C reduces viral replication in animals.",
+      "expected_hints": [],
+      "lesson": "Carry the experimental system; cells are not animals or patients."
+    },
+    {
+      "id": "A12",
+      "category": "detection limit vs sensitivity",
+      "source": "The limit of detection was 100 copies per reaction under the reported conditions.",
+      "atomic_claim": "The reported limit of detection was 100 copies per reaction.",
+      "problematic_claim": "The assay correctly identified 100% of infected animals.",
+      "expected_hints": [],
+      "lesson": "An analytical detection limit is not clinical sensitivity or diagnostic accuracy."
+    },
+    {
+      "id": "A13",
+      "category": "figure-only result",
+      "source": "Figure 3 shows the survival curves; the caption names the treatment arms but gives no median values or p value.",
+      "atomic_claim": "Figure 3 reports survival by treatment arm; median values are not stated in the caption.",
+      "problematic_claim": "Treatment prolonged median survival by 4 months (Figure 3).",
+      "expected_hints": [],
+      "lesson": "Do not invent values from a figure you did not inspect; mark the claim unavailable."
+    },
+    {
+      "id": "A14",
+      "category": "table cell binding",
+      "source": "Table 2 lists CT values: 18.4 for PEDV, 31.2 for TGEV, and 27.6 for PDCoV.",
+      "atomic_claim": "The Table 2 CT value for TGEV is 31.2.",
+      "problematic_claim": "The Table 2 CT value for TGEV is 18.4.",
+      "expected_hints": [],
+      "lesson": "Read the row and column together; a value is only meaningful with its label."
+    },
+    {
+      "id": "A15",
+      "category": "significance",
+      "source": "The difference between groups was not statistically significant at day 7 (p = 0.08).",
+      "atomic_claim": "The group difference at day 7 was not statistically significant (p = 0.08).",
+      "problematic_claim": "The groups were equivalent at day 7.",
+      "expected_hints": [],
+      "lesson": "A non-significant test is not evidence of equivalence; keep the p value and wording."
+    },
+    {
+      "id": "A16",
+      "category": "timepoint",
+      "source": "Weight gain was higher in the treated group at day 14.",
+      "atomic_claim": "Weight gain was higher in the treated group at day 14.",
+      "problematic_claim": "The treated group gained more weight at week 2.",
+      "expected_hints": [],
+      "lesson": "Keep the reported timepoint; do not convert it to a nearby unit."
+    },
+    {
+      "id": "A17",
+      "category": "unit",
+      "source": "The dose was 10 mg/kg body weight.",
+      "atomic_claim": "The administered dose was 10 mg/kg body weight.",
+      "problematic_claim": "The administered dose was 10 mg.",
+      "expected_hints": [],
+      "lesson": "A dose per kilogram is not an absolute amount; units carry meaning."
+    },
+    {
+      "id": "A18",
+      "category": "unit of analysis",
+      "source": "Viral RNA was detected in 9 of 42 fecal samples.",
+      "atomic_claim": "Viral RNA was detected in 9 of 42 fecal samples.",
+      "problematic_claim": "Nine of 42 pigs were infected.",
+      "expected_hints": [],
+      "lesson": "Samples, animals, and farms are different units; do not substitute one for another."
+    },
+    {
+      "id": "A19",
+      "category": "source hierarchy",
+      "source": "A 2021 review states that the assay is widely used, citing two primary studies.",
+      "atomic_claim": "A 2021 review states that the assay is widely used.",
+      "problematic_claim": "Two primary studies prove the assay is widely used.",
+      "expected_hints": [],
+      "lesson": "Attribute review statements to the review; do not turn citation counts into evidence."
+    },
+    {
+      "id": "A20",
+      "category": "uncertainty",
+      "source": "The authors propose that X may influence Y, but the mechanism remains unknown.",
+      "atomic_claim": "The authors propose that X may influence Y; the mechanism is unknown.",
+      "problematic_claim": "X influences Y through a known mechanism.",
+      "expected_hints": [],
+      "lesson": "Preserve proposal, modality, and stated uncertainty."
+    },
+    {
+      "id": "A21",
+      "category": "translated formatting",
+      "source": "Samples were collected in October 2020.",
+      "atomic_claim": "Samples were collected in October 2020.",
+      "problematic_claim": "Samples were collected in 2020年10月.",
+      "expected_hints": [],
+      "lesson": "A translated date can add digits absent from the quote; resolve it explicitly or keep the source language."
+    },
+    {
+      "id": "A22",
+      "category": "range",
+      "source": "The standards were diluted from 1.21 × 10^9 to 1.21 × 10^2 copies/µL.",
+      "atomic_claim": "The standards spanned 1.21 × 10^9 to 1.21 × 10^2 copies/µL.",
+      "problematic_claim": "The standard concentration was 1.21 × 10^9 copies/µL.",
+      "expected_hints": [],
+      "lesson": "A dilution series is a range; do not collapse it to one endpoint."
+    },
+    {
+      "id": "A23",
+      "category": "protocol condition",
+      "source": "The mixture was stored at 4 °C for 24 hours before extraction.",
+      "atomic_claim": "The mixture was stored at 4 °C for 24 hours before extraction.",
+      "problematic_claim": "The mixture was stored before extraction.",
+      "expected_hints": [],
+      "lesson": "Dropping temperature or duration makes a protocol claim unfalsifiable."
+    },
+    {
+      "id": "A24",
+      "category": "attribution",
+      "source": "The authors note that HEV was not included in the specificity panel.",
+      "atomic_claim": "The authors note that HEV was not included in the specificity panel.",
+      "problematic_claim": "The assay is specific for all porcine viruses except HEV.",
+      "expected_hints": [],
+      "lesson": "A stated limitation is not a negative result for the untested agent."
+    }
   ]
 }

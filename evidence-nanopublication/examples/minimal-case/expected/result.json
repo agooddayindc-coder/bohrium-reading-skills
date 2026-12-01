@@ -1,0 +1,442 @@
+{
+  "schema_version": "evidence-nanopub-result/v2",
+  "case_id": "example-minimal-001",
+  "status": "success",
+  "status_reason": "Every required record passed automated checks, and every claim carries an explicit review basis; the evidence quotes remain the auditable source.",
+  "skill": {
+    "name": "evidence-nanopublication",
+    "version": "2.2.0"
+  },
+  "generated_at": "1970-01-01T00:00:00+00:00",
+  "source": {
+    "id": "paper1",
+    "source_name": "paper.txt",
+    "source_map_name": "source.json",
+    "source_sha256": "5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "map_sha256": "7f3209e7bf3d981cde803166ab0c064ee4bc4c2d02618bce625062288a3fecd9",
+    "language": null,
+    "title": null,
+    "authors": [],
+    "year": null,
+    "version": null,
+    "doi": null,
+    "url": null,
+    "metadata_note": "Fill only from metadata actually inspected in the supplied file."
+  },
+  "sources": [
+    {
+      "id": "paper1",
+      "source_name": "paper.txt",
+      "source_map_name": "source.json",
+      "source_sha256": "5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+      "map_sha256": "7f3209e7bf3d981cde803166ab0c064ee4bc4c2d02618bce625062288a3fecd9",
+      "language": null,
+      "title": null,
+      "authors": [],
+      "year": null,
+      "version": null,
+      "doi": null,
+      "url": null,
+      "metadata_note": "Fill only from metadata actually inspected in the supplied file."
+    }
+  ],
+  "claims": [
+    {
+      "id": "C01",
+      "text": "Compound X reduced mean tumour volume by 38% relative to vehicle at day 21.",
+      "subject": "Compound X",
+      "relation": "decreases",
+      "relation_detail": null,
+      "object": "mean tumour volume relative to vehicle at day 21",
+      "polarity": "positive",
+      "qualifiers": {
+        "value": "38%",
+        "timepoint": "day 21",
+        "comparator": "vehicle"
+      },
+      "status": "supported",
+      "section": "3. Results",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "s00006",
+          "quote": "Compound X reduced mean tumour volume by 38% relative to vehicle at day 21 (p = 0.004, n = 10 per group).",
+          "page": 1,
+          "section": "3. Results",
+          "role": "direct",
+          "char_start": 356,
+          "char_end": 525,
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "Direct result sentence; percentage, timepoint, comparator and significance are in the quote."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Compared with the quoted sentence on page 1; checked direction, numbers and scope.",
+        "checks": [
+          "subject",
+          "direction",
+          "numbers",
+          "qualifiers"
+        ]
+      },
+      "resolved_warnings": {},
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 1.0
+        },
+        "quote_chars": 105,
+        "claim_chars": 75
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C01",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:4678cd112a09e59a",
+        "draft_id": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "text": "Body weight did not differ between groups at day 21.",
+      "subject": "body weight at day 21",
+      "relation": "no_detectable_change",
+      "relation_detail": null,
+      "object": "body weight between groups at day 21",
+      "polarity": "negative",
+      "qualifiers": {
+        "p_value": "0.62",
+        "timepoint": "day 21"
+      },
+      "status": "supported",
+      "section": "3. Results",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "s00006",
+          "quote": "Body weight did not differ between groups at day 21 (p = 0.62).",
+          "page": 1,
+          "section": "3. Results",
+          "role": "direct",
+          "char_start": 356,
+          "char_end": 525,
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "3. Results"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "The sentence reports the absence of a difference; the negation is preserved."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Compared with the quoted sentence on page 1; checked direction, numbers and scope.",
+        "checks": [
+          "subject",
+          "direction",
+          "numbers",
+          "qualifiers"
+        ]
+      },
+      "resolved_warnings": {},
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "subject": 1.0,
+          "object": 1.0
+        },
+        "quote_chars": 63,
+        "claim_chars": 52
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C02",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:9d141170d0395f72",
+        "draft_id": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "text": "Compound X was dosed at 20 mg/kg body weight daily for 21 days to ten mice per group.",
+      "subject": "compound X dosing regimen",
+      "relation": "measured_as",
+      "relation_detail": null,
+      "object": "the dosing regimen used for the treatment group",
+      "polarity": "positive",
+      "qualifiers": {
+        "dose": "20 mg/kg",
+        "duration": "21 days",
+        "n_per_group": "ten"
+      },
+      "status": "supported",
+      "section": "2. Methods",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "s00004",
+          "quote": "Mice were allocated to vehicle or compound X at 20 mg/kg body weight, ten animals per group, and dosed daily for 21 days.",
+          "page": 1,
+          "section": "2. Methods",
+          "role": "direct",
+          "char_start": 161,
+          "char_end": 340,
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "2. Methods"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "One sentence stating dose, group size and duration; no outcome is claimed from it."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Compared with the quoted sentence on page 1; checked direction, numbers and scope.",
+        "checks": [
+          "subject",
+          "direction",
+          "numbers",
+          "qualifiers"
+        ]
+      },
+      "resolved_warnings": {},
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [
+          "no object term occurs in the quote"
+        ],
+        "anchor_overlap": {
+          "subject": 0.33,
+          "object": 0.0
+        },
+        "quote_chars": 121,
+        "claim_chars": 85
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C03",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:88901b468a54c785",
+        "draft_id": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "text": "The study did not measure proliferation directly.",
+      "subject": "this study",
+      "relation": "limited_by",
+      "relation_detail": null,
+      "object": "no direct measurement of proliferation",
+      "polarity": "negative",
+      "qualifiers": {
+        "scope": "the authors' own statement"
+      },
+      "status": "supported",
+      "section": "4. Discussion",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "s00008",
+          "quote": "The reduction is consistent with an effect on proliferation, but the study did not measure proliferation directly, so the mechanism remains unknown.",
+          "page": 1,
+          "section": "4. Discussion",
+          "role": "direct",
+          "char_start": 544,
+          "char_end": 692,
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "4. Discussion"
+        }
+      ],
+      "confidence": {
+        "level": "medium",
+        "basis": "The limitation is attributed to the authors; the mechanism is left open."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Compared with the quoted sentence on page 1; checked direction, numbers and scope.",
+        "checks": [
+          "subject",
+          "direction",
+          "numbers",
+          "qualifiers"
+        ]
+      },
+      "resolved_warnings": {},
+      "evidence_sufficiency": {
+        "verdict": "sufficient",
+        "missing": [],
+        "notes": [],
+        "anchor_overlap": {
+          "object": 0.67
+        },
+        "quote_chars": 148,
+        "claim_chars": 49
+      },
+      "granularity": {
+        "verdict": "atomic",
+        "reasons": [],
+        "split_candidates": [],
+        "segment_count": 1
+      },
+      "claim_id": "C04",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:dceef07eb499cc70",
+        "draft_id": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a"
+      },
+      "source_ref": [
+        {
+          "source_id": "paper1"
+        }
+      ]
+    }
+  ],
+  "coverage": {
+    "eligible_blocks": 1,
+    "covered_blocks": 1,
+    "covered_ratio": 1.0,
+    "sections": {
+      "3. Results": {
+        "blocks": 1,
+        "covered": 1
+      }
+    },
+    "uncovered_result_candidates": [],
+    "note": "Heuristic inventory of result-like blocks in result/discussion/abstract sections; a missing claim is not proof that a sentence is required. Use it to choose scope or declare what was skipped."
+  },
+  "uncertainty": [],
+  "unresolved": [],
+  "limits": [
+    "Exact quotation and schema checks do not establish semantic support or truth.",
+    "Unseen figures, tables, OCR omissions, qualifiers and source metadata need human/agent review.",
+    "Generated local RDF drafts are not signed, published or Trusty URI nanopublications.",
+    "Automated checks verify record structure and exact quotation, not scientific truth.",
+    "Claims not marked supported remain in the output and are not exported as RDF drafts."
+  ],
+  "limitations": [
+    "Exact quotation and schema checks do not establish semantic support or truth.",
+    "Unseen figures, tables, OCR omissions, qualifiers and source metadata need human/agent review.",
+    "Generated local RDF drafts are not signed, published or Trusty URI nanopublications.",
+    "Automated checks verify record structure and exact quotation, not scientific truth.",
+    "Claims not marked supported remain in the output and are not exported as RDF drafts."
+  ],
+  "run": {
+    "work_file": "work.json",
+    "audit_status": "review_findings",
+    "error_count": 0,
+    "finding_count": 5,
+    "commands": [],
+    "notes": ""
+  },
+  "extraction_metadata": {
+    "work_file": "work.json",
+    "audit_status": "review_findings",
+    "error_count": 0,
+    "finding_count": 5,
+    "commands": [],
+    "notes": ""
+  },
+  "pending_reviews": [],
+  "suppressed_duplicates": [],
+  "advisory_findings": [],
+  "audit_summary": {
+    "errors": 0,
+    "warnings": 1,
+    "infos": 4
+  },
+  "verification": {
+    "checks": {
+      "quote_verbatim": {
+        "evidence_entries": 4,
+        "dehyphenated_matches": 0,
+        "failures": 0
+      },
+      "numbers_in_evidence": {
+        "failures": 0
+      },
+      "granularity": {
+        "atomic": 4
+      },
+      "evidence_sufficiency": {
+        "sufficient": 4
+      },
+      "duplicates": {
+        "suppressed": 0,
+        "groups_flagged": 0
+      },
+      "schema": {
+        "errors": 0
+      }
+    },
+    "locators": {
+      "claims_total": 4,
+      "claims_with_page": 4,
+      "claims_with_section": 4,
+      "claims_with_paragraph": 4
+    },
+    "drafts": {
+      "eligible": 4,
+      "written": 4
+    },
+    "how_to_recheck": [
+      "python np_result.py contract-check --case <case.json> --result result.json",
+      "python nanopub_workflow.py check-export <work.json> --map <id>=<source.json> --out-dir <dir>",
+      "python selftest.py"
+    ],
+    "note": "Counts are produced by the same run that wrote result.json; re-run the commands above on the same inputs and compare."
+  },
+  "summary": "4 atomic claim(s) extracted from the supplied source; Compound X reduced mean tumour volume by 38% relative to vehicle at day 21. | Body weight did not differ between groups at day 21. | Compound X was dosed at 20 mg/kg body weight daily for 21 days to ten mice per group. | The study did not measure proliferation directly.",
+  "contract_check": {
+    "found": true,
+    "where": "output_contract",
+    "failures": [],
+    "required_top_level": [
+      "case_id",
+      "claims",
+      "status",
+      "summary"
+    ],
+    "note": "Checked a JSON-Schema subset or a field dictionary; unknown contract shapes are reported verbatim."
+  }
+}
