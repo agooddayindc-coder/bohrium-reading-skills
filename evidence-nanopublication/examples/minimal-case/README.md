@@ -39,7 +39,7 @@ Refresh the stored outputs with `--keep`. Drop `--slow` off to keep timestamps p
 ## What this example does *not* show
 
 - It does not show reading. The four claims come from a fixed table keyed by sentence
-  markers; an agent normally writes them after reading `candidates.jsonl`.
+  markers; an agent normally writes them after reading `candidates.json`.
 - It does not show a PDF, a scan, a table or a figure, so it exercises none of the layout
   work. The 35-claim worked example in `../real-paper/` does.
 - It is not a scored case and says nothing about the hidden evaluation cases.
@@ -57,10 +57,10 @@ python $S/build_source_map.py "$INPUT" --type text --out work/source.json
 python $S/nanopub_workflow.py init --map paper1=work/source.json \
   --case examples/minimal-case/input/case.json --out work/work.json
 python $S/np_prepare.py candidates --map paper1=work/source.json \
-  --out work/candidates.jsonl --max 20
-# write work/agent_claims.jsonl here
-python $S/np_prepare.py assemble --work work/work.json --candidates work/candidates.jsonl \
-  --claims work/agent_claims.jsonl --out work/work.json
+  --out work/candidates.json --max 20
+# write work/agent_claims.json here
+python $S/np_prepare.py assemble --work work/work.json --candidates work/candidates.json \
+  --claims work/agent_claims.json --out work/work.json
 python $S/np_result.py finish --work work/work.json --map paper1=work/source.json \
   --case examples/minimal-case/input/case.json --out output
 python $S/np_result.py contract-check --case examples/minimal-case/input/case.json \

@@ -222,7 +222,7 @@ The workflow exists to keep the agent's context small. Measured on the 12-page w
 |---|---|---|
 | all block text, 169 blocks | 41,402 | nothing — this is what a naive agent pages through |
 | `probe.json` | 7,873 | the agent, once, before anything else |
-| `candidates.jsonl --max 60` (whole file) | 39,862 | tool output, not pasted |
+| `candidates.json --max 60` (whole file) | 39,862 | tool output, not pasted |
 | the 60 `quote` fields only | **12,076** | the agent: 201 B average per candidate |
 | `source_map.json` | 183,818 | tooling only, never context |
 | `result.json` (35 claims, 40 evidence items) | 107,455 | written to disk |

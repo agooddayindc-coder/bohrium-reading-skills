@@ -5,10 +5,10 @@ directory is a hidden evaluation case, and nothing here was produced by another 
 
 | file | content | used by |
 |---|---|---|
-| `defect-cases.jsonl` | 20 labelled records, one known defect each (or none) | `run_benchmark.py` |
-| `granularity-cases.jsonl` | 30 sentences with an expected `atomic`/`review`/`compound` verdict | `run_benchmark.py` |
-| `claims-20.jsonl` | 20 gold claim samples with quote, block id, page and source metadata | reuse when you need a worked sample set |
-| `questions-20.jsonl` | 20 reading questions with the gold claim and evidence location where the sample set covers it | reuse as a question set / 题集 |
+| `defect-cases.json` | 20 labelled records, one known defect each (or none) | `run_benchmark.py` |
+| `granularity-cases.json` | 30 sentences with an expected `atomic`/`review`/`compound` verdict | `run_benchmark.py` |
+| `claims-20.json` | 20 gold claim samples with quote, block id, page and source metadata | reuse when you need a worked sample set |
+| `questions-20.json` | 20 reading questions with the gold claim and evidence location where the sample set covers it | reuse as a question set / 题集 |
 | `run_benchmark.py` | runs the three measurements and rewrites `RESULTS.md` | you |
 | `RESULTS.md` | the numbers from the last run (generated — do not edit) | reviewers |
 
@@ -49,7 +49,7 @@ Where the set is honest about difficulty:
 
 ## Reusing the sample sets
 
-`claims-20.jsonl` and `questions-20.jsonl` are derived from the worked example in
+`claims-20.json` and `questions-20.json` are derived from the worked example in
 `../examples/real-paper/`, which is built on a public open-access paper (Veterinary Sciences
 9(11):634, 2022, DOI 10.3390/vetsci9110634). They are reusable as a worked sample or a
 question set; they are **not** official case answers. Questions the sample set does not cover
@@ -97,8 +97,8 @@ deliberately unambiguous. `benchmark/RESULTS.md` ends with what the numbers do n
 ## Determinism
 
 With `NANOPUB_DETERMINISTIC=1`, two consecutive runs over the same inputs produce identical
-SHA-256 for `result.json`, `audit.json`, `drafts/claims.jsonl` and
-`drafts/nanopubs.quads.jsonl`. Without it, `generated_at` and `created_at` differ by design.
+SHA-256 for `result.json`, `audit.json`, `drafts/claims.rows.json` and
+`drafts/nanopubs.quads.json`. Without it, `generated_at` and `created_at` differ by design.
 
 ## Worked example: 35 claims, real paper
 

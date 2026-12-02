@@ -148,11 +148,8 @@ def main():
     global TEMP
     TEMP = Path(tempfile.mkdtemp(prefix='nanopub-bench-'))
     try:
-        defects = [json.loads(line) for line in
-                   (HERE / 'defect-cases.jsonl').read_text(encoding='utf-8').splitlines() if line.strip()]
-        granular = [json.loads(line) for line in
-                    (HERE / 'granularity-cases.jsonl').read_text(encoding='utf-8').splitlines()
-                    if line.strip()]
+        defects = json.loads((HERE / 'defect-cases.json').read_text(encoding='utf-8'))
+        granular = json.loads((HERE / 'granularity-cases.json').read_text(encoding='utf-8'))
 
         full_rows = score_defects(defects)
         full = summarise(full_rows)

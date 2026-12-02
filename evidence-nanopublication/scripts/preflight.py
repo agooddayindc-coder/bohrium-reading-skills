@@ -36,18 +36,18 @@ MAX_FILES = 50
 MAX_FILE_BYTES = 500 * 1024
 MAX_TOTAL_BYTES = 2 * 1024 * 1024
 
-# Extensions known to be accepted as Skill text resources. Add more with --allow.
-DEFAULT_ALLOWED = {
-    '.md', '.markdown', '.txt', '.json', '.jsonl', '.py', '.yaml', '.yml',
-    '.csv', '.tsv', '.toml', '.cfg', '.ini', '.sh', '.tex', '.bib', '.html', '.css',
-}
+# Extensions with positive evidence that the host accepts. Two rejections taught this list:
+#   attempt 132140 -> .nq    rejected
+#   attempt 133608 -> .jsonl rejected
+# Anything not listed here is reported, and --allow exists for cases that have been tested.
+DEFAULT_ALLOWED = {'.md', '.markdown', '.txt', '.json', '.py'}
 # Extensions that have actually caused a rejection, or that are binary formats.
-# Extensionless files that hosts do accept; anything else without an extension is flagged.
-KNOWN_NAMES = {'LICENSE', 'LICENCE', 'COPYING', 'CHANGELOG', 'NOTICE', 'Makefile', 'Dockerfile'}
 
 KNOWN_RISKY = {
-    '.nq': 'N-Quads is plain text but was rejected as an unsupported Skill resource; '
-           'ship nanopubs.quads.jsonl instead and convert with quads_to_nq.py',
+    '.jsonl': 'JSON Lines was rejected as an unsupported Skill resource (attempt 133608); '
+              'ship a .json array instead',
+    '.nq': 'N-Quads is plain text but was rejected as an unsupported Skill resource (attempt '
+           '132140); ship nanopubs.quads.json and convert with quads_to_nq.py',
     '.ttl': 'Turtle is plain text but not in most allowlists',
     '.trig': 'TriG is plain text but not in most allowlists',
     '.rdf': 'RDF/XML extension is usually not allowlisted',
@@ -82,8 +82,6 @@ def scan(root, allowed):
         if suffix in KNOWN_RISKY:
             problems.append({'code': 'risky_extension', 'path': rel,
                              'detail': KNOWN_RISKY[suffix]})
-        elif path.name in KNOWN_NAMES:
-            pass
         elif suffix not in allowed:
             warnings.append({'code': 'unlisted_extension', 'path': rel,
                              'detail': f'{suffix or "(none)"} is not in the allowlist; confirm the host accepts it'})

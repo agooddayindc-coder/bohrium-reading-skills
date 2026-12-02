@@ -35,9 +35,8 @@ def check(name, condition, detail=''):
 
 
 def _quads(directory):
-    """Read the JSON Lines quad graph written by export_drafts."""
-    path = Path(directory) / 'nanopubs.quads.jsonl'
-    return [json.loads(line) for line in path.read_text(encoding='utf-8').splitlines() if line.strip()]
+    """Read the quad graph written by export_drafts (a JSON array)."""
+    return json.loads((Path(directory) / 'nanopubs.quads.json').read_text(encoding='utf-8'))
 
 
 def skip(name, why):
@@ -272,9 +271,13 @@ def main():
               all(part in joined for part in ('hasAssertion', 'hasProvenance', 'hasPublicationInfo')))
         check('quad graph is local and unsigned',
               'local-unpublished-draft' in joined and 'Trusty' not in joined)
-        check('default draft output has no .nq file',
+        check('default draft output has no .nq or .jsonl file',
               not (temp / 'drafts' / 'nanopubs.nq').exists()
-              and (temp / 'drafts' / 'nanopubs.quads.jsonl').exists())
+              and not (temp / 'drafts' / 'nanopubs.quads.jsonl').exists()
+              and (temp / 'drafts' / 'nanopubs.quads.json').exists())
+        delivered = {p.suffix.lower() for p in (temp / 'drafts').iterdir() if p.is_file()}
+        check('every delivered artefact uses an allowed extension',
+              delivered <= {'.json', '.md', '.py', '.txt'}, str(delivered))
         W.export_drafts(good_work, {'paper1': {'map': mapping, 'sha256': map_sha, 'blocks': blocks}},
                         temp / 'drafts-nq', emit_nq=True)
         nq_text = (temp / 'drafts-nq' / 'nanopubs.nq').read_text(encoding='utf-8')
@@ -356,9 +359,11 @@ def main():
         risky = temp / 'risky'
         risky.mkdir(exist_ok=True)
         (risky / 'nanopubs.nq').write_text('<a> <b> <c> <d> .\n', encoding='utf-8')
+        (risky / 'claims.jsonl').write_text('{}\n', encoding='utf-8')
         summary, problems, _, _ = PF.scan(risky, PF.DEFAULT_ALLOWED)
-        check('preflight blocks a .nq resource',
-              any(p['code'] == 'risky_extension' for p in problems), str(problems))
+        blocked = {p['path'] for p in problems if p['code'] == 'risky_extension'}
+        check('preflight blocks .nq and .jsonl resources',
+              blocked == {'nanopubs.nq', 'claims.jsonl'}, str(blocked))
 
         # Quad JSONL -> N-Quads round trip
         import quads_to_nq as Q

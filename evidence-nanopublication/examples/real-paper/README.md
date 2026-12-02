@@ -21,7 +21,7 @@ quotes are included for verification. The paper remains under its own license.
 | `result_report.md` | the one-page human summary `finish` generates |
 | `source_map.json` | `evidence-source-map/v1` from the PDF: page, page label, section, top section, paragraph, bbox, line ids |
 
-`coverage` is inside `result.json`; the quad graph, `claims.json` / `claims.jsonl` and the
+`coverage` is inside `result.json`; the quad graph, `claims.json` / `claims.rows.json` and the
 work file are produced at runtime by `finish` and are deliberately **not shipped**, to stay
 inside the 50-file / 2 MB resource limit. Regenerate them with the commands below.
 

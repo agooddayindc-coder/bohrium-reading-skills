@@ -1,0 +1,1034 @@
+[
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "http://www.nanopub.org/nschema#Nanopublication",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:head",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "http://www.nanopub.org/nschema#hasAssertion",
+    "object": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:head",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "http://www.nanopub.org/nschema#hasProvenance",
+    "object": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:head",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "http://www.nanopub.org/nschema#hasPublicationInfo",
+    "object": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:pubinfo",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:head",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject",
+    "object": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:subject",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate",
+    "object": "urn:local-nanopub:vocab:relation:decreases",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#object",
+    "object": "mean tumour volume relative to vehicle at day 21",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "Compound X reduced mean tumour volume by 38% relative to vehicle at day 21.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:subject",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "Compound X",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:object",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "urn:local-nanopub:vocab:Entity",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:object",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "mean tumour volume relative to vehicle at day 21",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:subject",
+    "predicate": "urn:local-nanopub:vocab:relation:decreases",
+    "object": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:object",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:vocab:relation:decreases",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "decreases",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "urn:local-nanopub:vocab:polarity",
+    "object": "positive",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:comparator",
+    "object": "vehicle",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:timepoint",
+    "object": "day 21",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:value",
+    "object": "38%",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "predicate": "http://www.w3.org/ns/prov#wasDerivedFrom",
+    "object": "urn:sha256:5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:assertion",
+    "predicate": "urn:local-nanopub:vocab:hasEvidence",
+    "object": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "predicate": "http://www.w3.org/ns/prov#wasDerivedFrom",
+    "object": "urn:sha256:5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#value",
+    "object": "Compound X reduced mean tumour volume by 38% relative to vehicle at day 21 (p = 0.004, n = 10 per group).",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:sourceBlock",
+    "object": "s00006",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:evidenceRole",
+    "object": "direct",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:pdfPage",
+    "object": 1,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:section",
+    "object": "3. Results",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:charStart",
+    "object": 356,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:charEnd",
+    "object": 525,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:provenance",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "urn:local-nanopub:vocab:publicationStatus",
+    "object": "local-unpublished-draft",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:pubinfo",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "http://purl.org/dc/terms/created",
+    "object": "1970-01-01T00:00:00+00:00",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:pubinfo",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "urn:local-nanopub:vocab:confidenceLevel",
+    "object": "medium",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:pubinfo",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "urn:local-nanopub:vocab:confidenceBasis",
+    "object": "Direct result sentence; percentage, timepoint, comparator and significance are in the quote.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:pubinfo",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f",
+    "predicate": "urn:local-nanopub:vocab:semanticReviewBasis",
+    "object": "Compared with the quoted sentence on page 1; checked direction, numbers and scope.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:ad94040e1193f70c5da84eb38ea6e4a0a2919d90cb7293de5929a20f5deb631f:pubinfo",
+    "claim_id": "C01"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "http://www.nanopub.org/nschema#Nanopublication",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:head",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "http://www.nanopub.org/nschema#hasAssertion",
+    "object": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:head",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "http://www.nanopub.org/nschema#hasProvenance",
+    "object": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:head",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "http://www.nanopub.org/nschema#hasPublicationInfo",
+    "object": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:pubinfo",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:head",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject",
+    "object": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:subject",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate",
+    "object": "urn:local-nanopub:vocab:relation:no_detectable_change",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#object",
+    "object": "body weight between groups at day 21",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:statement",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "Body weight did not differ between groups at day 21.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:subject",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "body weight at day 21",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:object",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "urn:local-nanopub:vocab:Entity",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:object",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "body weight between groups at day 21",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:subject",
+    "predicate": "urn:local-nanopub:vocab:relation:no_detectable_change",
+    "object": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:object",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:vocab:relation:no_detectable_change",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "no_detectable_change",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:statement",
+    "predicate": "urn:local-nanopub:vocab:polarity",
+    "object": "negative",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:p_value",
+    "object": "0.62",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:timepoint",
+    "object": "day 21",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "predicate": "http://www.w3.org/ns/prov#wasDerivedFrom",
+    "object": "urn:sha256:5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:assertion",
+    "predicate": "urn:local-nanopub:vocab:hasEvidence",
+    "object": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "predicate": "http://www.w3.org/ns/prov#wasDerivedFrom",
+    "object": "urn:sha256:5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#value",
+    "object": "Body weight did not differ between groups at day 21 (p = 0.62).",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:sourceBlock",
+    "object": "s00006",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:evidenceRole",
+    "object": "direct",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:pdfPage",
+    "object": 1,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:section",
+    "object": "3. Results",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:charStart",
+    "object": 356,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:charEnd",
+    "object": 525,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:provenance",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "urn:local-nanopub:vocab:publicationStatus",
+    "object": "local-unpublished-draft",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:pubinfo",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "http://purl.org/dc/terms/created",
+    "object": "1970-01-01T00:00:00+00:00",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:pubinfo",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "urn:local-nanopub:vocab:confidenceLevel",
+    "object": "medium",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:pubinfo",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "urn:local-nanopub:vocab:confidenceBasis",
+    "object": "The sentence reports the absence of a difference; the negation is preserved.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:pubinfo",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59",
+    "predicate": "urn:local-nanopub:vocab:semanticReviewBasis",
+    "object": "Compared with the quoted sentence on page 1; checked direction, numbers and scope.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:9352ea9615966ad9f96f904dbc3ea6668c450252efa0ceffc73732d37e423b59:pubinfo",
+    "claim_id": "C02"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "http://www.nanopub.org/nschema#Nanopublication",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:head",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "http://www.nanopub.org/nschema#hasAssertion",
+    "object": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:head",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "http://www.nanopub.org/nschema#hasProvenance",
+    "object": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:head",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "http://www.nanopub.org/nschema#hasPublicationInfo",
+    "object": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:pubinfo",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:head",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject",
+    "object": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:subject",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate",
+    "object": "urn:local-nanopub:vocab:relation:measured_as",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#object",
+    "object": "the dosing regimen used for the treatment group",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "Compound X was dosed at 20 mg/kg body weight daily for 21 days to ten mice per group.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:subject",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "compound X dosing regimen",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:object",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "urn:local-nanopub:vocab:Entity",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:object",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "the dosing regimen used for the treatment group",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:subject",
+    "predicate": "urn:local-nanopub:vocab:relation:measured_as",
+    "object": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:object",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:vocab:relation:measured_as",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "measured_as",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "urn:local-nanopub:vocab:polarity",
+    "object": "positive",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:dose",
+    "object": "20 mg/kg",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:duration",
+    "object": "21 days",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:n_per_group",
+    "object": "ten",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "predicate": "http://www.w3.org/ns/prov#wasDerivedFrom",
+    "object": "urn:sha256:5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:assertion",
+    "predicate": "urn:local-nanopub:vocab:hasEvidence",
+    "object": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "predicate": "http://www.w3.org/ns/prov#wasDerivedFrom",
+    "object": "urn:sha256:5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#value",
+    "object": "Mice were allocated to vehicle or compound X at 20 mg/kg body weight, ten animals per group, and dosed daily for 21 days.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:sourceBlock",
+    "object": "s00004",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:evidenceRole",
+    "object": "direct",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:pdfPage",
+    "object": 1,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:section",
+    "object": "2. Methods",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:charStart",
+    "object": 161,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:charEnd",
+    "object": 340,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:provenance",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "urn:local-nanopub:vocab:publicationStatus",
+    "object": "local-unpublished-draft",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:pubinfo",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "http://purl.org/dc/terms/created",
+    "object": "1970-01-01T00:00:00+00:00",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:pubinfo",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "urn:local-nanopub:vocab:confidenceLevel",
+    "object": "medium",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:pubinfo",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "urn:local-nanopub:vocab:confidenceBasis",
+    "object": "One sentence stating dose, group size and duration; no outcome is claimed from it.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:pubinfo",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab",
+    "predicate": "urn:local-nanopub:vocab:semanticReviewBasis",
+    "object": "Compared with the quoted sentence on page 1; checked direction, numbers and scope.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:0009f366ebdaf91e59cebaf4dc4526ce6367a7dce9ca0529ef215d5a8485b4ab:pubinfo",
+    "claim_id": "C03"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "http://www.nanopub.org/nschema#Nanopublication",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:head",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "http://www.nanopub.org/nschema#hasAssertion",
+    "object": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:head",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "http://www.nanopub.org/nschema#hasProvenance",
+    "object": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:head",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "http://www.nanopub.org/nschema#hasPublicationInfo",
+    "object": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:pubinfo",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:head",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "http://www.w3.org/1999/02/22-rdf-syntax-ns#Statement",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#subject",
+    "object": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:subject",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#predicate",
+    "object": "urn:local-nanopub:vocab:relation:limited_by",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:statement",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#object",
+    "object": "no direct measurement of proliferation",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:statement",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "The study did not measure proliferation directly.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:subject",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "this study",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:object",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+    "object": "urn:local-nanopub:vocab:Entity",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:object",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "no direct measurement of proliferation",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:subject",
+    "predicate": "urn:local-nanopub:vocab:relation:limited_by",
+    "object": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:object",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:vocab:relation:limited_by",
+    "predicate": "http://www.w3.org/2000/01/rdf-schema#label",
+    "object": "limited_by",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:statement",
+    "predicate": "urn:local-nanopub:vocab:polarity",
+    "object": "negative",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:statement",
+    "predicate": "urn:local-nanopub:vocab:qualifier:scope",
+    "object": "the authors' own statement",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "predicate": "http://www.w3.org/ns/prov#wasDerivedFrom",
+    "object": "urn:sha256:5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:assertion",
+    "predicate": "urn:local-nanopub:vocab:hasEvidence",
+    "object": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "predicate": "http://www.w3.org/ns/prov#wasDerivedFrom",
+    "object": "urn:sha256:5e6ed398effca23134dfcf373cff4ab12848c32e29fade42326fa720ce18177f",
+    "object_is_literal": false,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "predicate": "http://www.w3.org/1999/02/22-rdf-syntax-ns#value",
+    "object": "The reduction is consistent with an effect on proliferation, but the study did not measure proliferation directly, so the mechanism remains unknown.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:sourceBlock",
+    "object": "s00008",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:evidenceRole",
+    "object": "direct",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:pdfPage",
+    "object": 1,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:section",
+    "object": "4. Discussion",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:charStart",
+    "object": 544,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:evidence:1",
+    "predicate": "urn:local-nanopub:vocab:charEnd",
+    "object": 692,
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:provenance",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "urn:local-nanopub:vocab:publicationStatus",
+    "object": "local-unpublished-draft",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:pubinfo",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "http://purl.org/dc/terms/created",
+    "object": "1970-01-01T00:00:00+00:00",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:pubinfo",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "urn:local-nanopub:vocab:confidenceLevel",
+    "object": "medium",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:pubinfo",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "urn:local-nanopub:vocab:confidenceBasis",
+    "object": "The limitation is attributed to the authors; the mechanism is left open.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:pubinfo",
+    "claim_id": "C04"
+  },
+  {
+    "subject": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a",
+    "predicate": "urn:local-nanopub:vocab:semanticReviewBasis",
+    "object": "Compared with the quoted sentence on page 1; checked direction, numbers and scope.",
+    "object_is_literal": true,
+    "graph": "urn:local-nanopub:8da47a3da38f6e4a67ee2c9aca57e9d9d78a350bac69e45d8265145605f1f56a:pubinfo",
+    "claim_id": "C04"
+  }
+]

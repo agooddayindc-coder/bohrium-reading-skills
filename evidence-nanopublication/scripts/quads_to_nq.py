@@ -1,20 +1,21 @@
 #!/usr/bin/env python3
-"""Convert the JSON Lines quad graph into standard N-Quads.
+"""Convert the quad array into standard N-Quads.
 
-The skill writes `drafts/nanopubs.quads.jsonl` by default, because one host rejected a
-plain-text `.nq` file as an unsupported Skill resource type and discarded the whole
-attempt. The quad content is identical; only the file extension and container differ.
+The skill writes `drafts/nanopubs.quads.json` by default, because two hosts rejected a
+plain-text file for its extension: `.nq` (attempt 132140) and `.jsonl` (attempt 133608), and
+the whole attempt was discarded each time. The quad content is identical; only the container
+differs.
 This converter produces real N-Quads when you actually need the syntax (for example to
 load the drafts into a triple store).
 
-    1. Work from the JSON Lines file (recommended, no skill dependency):
-       python quads_to_nq.py /app/output/drafts/nanopubs.quads.jsonl -o nanopubs.nq
+    1. Work from the quad graph the skill writes (no skill dependency):
+       python quads_to_nq.py /app/output/drafts/nanopubs.quads.json -o nanopubs.nq
 
     2. Or re-render straight from the work file:
        python np_result.py finish --work work.json --map paper1=source.json \\
          --case /input/case.json --out /app/output --nq
 
-Each JSON line is one quad:
+Each record is one quad (a JSON array of them):
     {"subject": "urn:...", "predicate": "urn:...", "object": "text or urn",
      "object_is_literal": true, "graph": "urn:...", "claim_id": "C01"}
 """
@@ -57,18 +58,23 @@ def render(quads):
 def load(path):
     path = Path(path)
     text = path.read_text(encoding='utf-8-sig')
-    if path.suffix == '.jsonl':
+    if text.lstrip().startswith('['):
+        data = json.loads(text)
+        if isinstance(data, list):
+            return data
+    elif path.suffix == '.jsonl':
         return [json.loads(line) for line in text.splitlines() if line.strip()]
-    data = json.loads(text)
-    if isinstance(data, dict) and isinstance(data.get('quads'), list):
-        return data['quads']
-    raise ValueError('expected JSON Lines or {"quads": [...]}')
+    else:
+        data = json.loads(text)
+        if isinstance(data, dict) and isinstance(data.get('quads'), list):
+            return data['quads']
+    raise ValueError('expected a JSON array of quads, {"quads": [...]} or JSON Lines')
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__,
                                      formatter_class=argparse.RawDescriptionHelpFormatter)
-    parser.add_argument('source', type=Path, help='nanopubs.quads.jsonl')
+    parser.add_argument('source', type=Path, help='nanopubs.quads.json')
     parser.add_argument('-o', '--out', type=Path, help='Write N-Quads here (default: stdout)')
     parser.add_argument('--stats', action='store_true', help='Print per-graph counts to stderr.')
     args = parser.parse_args()

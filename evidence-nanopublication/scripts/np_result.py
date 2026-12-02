@@ -164,7 +164,7 @@ def validate(instance, schema, path='$', root=None):
 
 def _looks_like_file(value):
     return isinstance(value, str) and bool(
-        value.strip().casefold().endswith(('.json', '.md', '.csv', '.txt', '.nq', '.jsonl')))
+        value.strip().casefold().endswith(('.json', '.md', '.csv', '.txt')))
 
 
 def contract_report(case, result):
@@ -530,7 +530,7 @@ def main():
     finish_p.add_argument('--out', type=Path, required=True, help='Usually /app/output.')
     finish_p.add_argument('--nq', action='store_true',
                           help='Also write raw N-Quads (drafts/nanopubs.nq). Off by default: the quad graph is '
-                               'written as drafts/nanopubs.quads.jsonl, which every host accepts.')
+                               'written as drafts/nanopubs.quads.json, which every host accepts.')
     args = parser.parse_args()
     try:
         if args.command == 'contract-check':

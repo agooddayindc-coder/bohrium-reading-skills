@@ -2,7 +2,7 @@
 """Speed helpers: propose candidate sentences, align claims to exact source spans,
 and assemble reviewed claims without retyping quotations.
 
-candidates  -> work/candidates.jsonl (verbatim sentence + block + page + hints)
+candidates  -> work/candidates.json (verbatim sentence + block + page + hints)
 assemble    -> merge compact reviewed claim lines into work.json using candidate
                quotations, so quotes cannot drift from the source text
 align       -> find the best exact sentence for claims that lack evidence
@@ -76,9 +76,12 @@ def re_method(text):
 
 
 def write_candidates(rows, out):
-    with Path(out).open('w', encoding='utf-8') as stream:
-        for row in rows:
-            stream.write(json.dumps(row, ensure_ascii=False) + '\n')
+    path = Path(out)
+    if path.suffix.lower() == '.jsonl':      # opt-in only; the platform rejects .jsonl resources
+        path.write_text('\n'.join(json.dumps(row, ensure_ascii=False) for row in rows) + '\n',
+                        encoding='utf-8')
+    else:
+        path.write_text(json.dumps(rows, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
     result = {'candidate_count': len(rows),
               'result_candidates': sum(1 for r in rows if r['kind'] == 'result'),
               'method_candidates': sum(1 for r in rows if r['kind'] == 'method'),
@@ -89,17 +92,23 @@ def write_candidates(rows, out):
     return result
 
 
+def read_records(path):
+    """Read a JSON array or JSON Lines file. Both are accepted on input."""
+    text = Path(path).read_text(encoding='utf-8-sig')
+    if text.lstrip().startswith('['):
+        data = json.loads(text)
+        if not isinstance(data, list):
+            raise ValueError('A JSON array of records is required.')
+        return data
+    return [json.loads(line) for line in text.splitlines() if line.strip()]
+
+
 def load_candidates(path):
     rows = {}
-    with Path(path).open(encoding='utf-8-sig') as stream:
-        for line in stream:
-            line = line.strip()
-            if not line:
-                continue
-            row = json.loads(line)
-            if not isinstance(row, dict) or not C.is_string(row.get('candidate_id')):
-                raise ValueError('Each candidate line needs a candidate_id.')
-            rows[row['candidate_id']] = row
+    for row in read_records(path):
+        if not isinstance(row, dict) or not C.is_string(row.get('candidate_id')):
+            raise ValueError('Each candidate record needs a candidate_id.')
+        rows[row['candidate_id']] = row
     return rows
 
 
@@ -259,8 +268,7 @@ def main():
                 work_path = args.base
             work = C.read_json(work_path)
             candidates = load_candidates(args.candidates)
-            lines = [json.loads(line) for line in Path(args.claims).read_text(encoding='utf-8-sig').splitlines()
-                     if line.strip()]
+            lines = read_records(args.claims)
             added = assemble(work, candidates, lines, review_basis=args.review_basis)
             C.write_json(args.out, work)
             print(f'Assembled {added} claim(s) from {len(lines)} reviewed line(s) into {args.out}')

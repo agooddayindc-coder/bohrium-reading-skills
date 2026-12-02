@@ -7,8 +7,8 @@ It exists so a reviewer can see the interface and the output shape without readi
 
 The *claim writing* step here is scripted, not read: it picks four sentences by marker and
 writes the claims from a fixed table. That is deliberate — the point of the example is the
-route and the contract, not the reading. A real run replaces `agent_claims.jsonl` with
-claims an agent wrote after reading `candidates.jsonl`.
+route and the contract, not the reading. A real run replaces `agent_claims.json` with
+claims an agent wrote after reading `candidates.json`.
 
     python examples/minimal-case/run_example.py            # run in a temp dir
     python examples/minimal-case/run_example.py --keep     # also refresh expected/
@@ -89,29 +89,29 @@ def main():
              '--out', str(work / 'work.json')])
         run([python, str(SCRIPTS / 'np_prepare.py'), 'candidates',
              '--map', f'paper1={work / "source.json"}',
-             '--out', str(work / 'candidates.jsonl'), '--max', '20'])
+             '--out', str(work / 'candidates.json'), '--max', '20'])
 
-        candidates = [json.loads(line) for line in
-                      (work / 'candidates.jsonl').read_text(encoding='utf-8').splitlines() if line.strip()]
+        candidates = json.loads((work / 'candidates.json').read_text(encoding='utf-8'))
         lines = []
         for marker, subject, relation, obj, text, qualifiers, polarity, basis in CLAIMS:
             match = next((c for c in candidates if marker in c['quote']), None)
             if match is None:
                 raise SystemExit(f'marker not found in any candidate: {marker!r}')
-            lines.append(json.dumps({
+            lines.append({
                 'candidate_ids': [match['candidate_id']],
                 'text': text, 'subject': subject, 'relation': relation, 'object': obj,
                 'qualifiers': qualifiers, 'polarity': polarity, 'status': 'supported',
                 'confidence_level': 'medium', 'confidence_basis': basis,
                 'review': f"Compared with the quoted sentence on page {match['page']}; "
                           'checked direction, numbers and scope.',
-            }, ensure_ascii=False))
-        (work / 'agent_claims.jsonl').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+            })
+        (work / 'agent_claims.json').write_text(json.dumps(lines, ensure_ascii=False, indent=1) + '\n',
+                                                encoding='utf-8')
 
         run([python, str(SCRIPTS / 'np_prepare.py'), 'assemble',
              '--work', str(work / 'work.json'),
-             '--candidates', str(work / 'candidates.jsonl'),
-             '--claims', str(work / 'agent_claims.jsonl'),
+             '--candidates', str(work / 'candidates.json'),
+             '--claims', str(work / 'agent_claims.json'),
              '--out', str(work / 'work.json')])
         print(run([python, str(SCRIPTS / 'np_result.py'), 'finish',
                    '--work', str(work / 'work.json'),
@@ -137,8 +137,8 @@ def main():
             (target / 'drafts').mkdir(parents=True)
             for name in ('result.json', 'audit.json'):
                 shutil.copy2(work / 'out' / name, target / name)
-            shutil.copy2(work / 'out' / 'drafts' / 'nanopubs.quads.jsonl',
-                         target / 'drafts' / 'nanopubs.quads.jsonl')
+            shutil.copy2(work / 'out' / 'drafts' / 'nanopubs.quads.json',
+                         target / 'drafts' / 'nanopubs.quads.json')
             print(f"\ncopied result.json, audit.json and the quad graph to {target}")
         else:
             print(f"\noutputs left in {work}")

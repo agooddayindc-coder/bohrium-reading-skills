@@ -1,7 +1,7 @@
 ---
 name: evidence-nanopublication
 description: Extract atomic, verbatim-quoted claims from a paper into a contract-compliant result.json plus local Nanopublication draft graphs. Use when a task asks for claim/evidence extraction, nanopublications, provenance graphs, or a machine-checkable reading result from /input/case.json.
-version: 2.2.0
+version: 2.2.1
 ---
 
 # Evidence nanopublication
@@ -49,10 +49,10 @@ esac
 python $S/nanopub_workflow.py init --map paper1=/app/work/source.json \
   --case /input/case.json --out /app/work/work.json
 python $S/np_prepare.py candidates --map paper1=/app/work/source.json \
-  --out /app/work/candidates.jsonl --max 60
-# read candidates.jsonl, choose and rewrite atomic claims into agent_claims.jsonl
+  --out /app/work/candidates.json --max 60
+# read candidates.json, choose and rewrite atomic claims into agent_claims.json
 python $S/np_prepare.py assemble --work /app/work/work.json \
-  --candidates /app/work/candidates.jsonl --claims /app/work/agent_claims.jsonl \
+  --candidates /app/work/candidates.json --claims /app/work/agent_claims.json \
   --out /app/work/work.json
 python $S/np_result.py finish --work /app/work/work.json \
   --map paper1=/app/work/source.json --case /input/case.json --out /app/output
@@ -124,12 +124,12 @@ guessed: either read them and say so, or mark the claim `unsupported` with the r
 - `compound` blocks a clean export until you split the claim or resolve the finding with a
   true explanation. `review` is informational.
 
-`candidates.jsonl` carries verbatim quotes, a `numbers` list and structural hints. Hints are
+`candidates.json` carries verbatim quotes, a `numbers` list and structural hints. Hints are
 prompts to look, not verdicts; a missing hint is not proof of atomicity.
 
 ### The review file
 
-`agent_claims.jsonl`, one object per line:
+`agent_claims.json`, a JSON array of objects:
 
 ```json
 {"candidate_ids":["S0007"],"text":"pAge reached a mean absolute error of 8.48 years.",
@@ -260,7 +260,7 @@ Before finishing:
 - `scripts/nanopub_workflow.py` — init, coverage, audit, quad drafts.
 - `scripts/np_result.py` — contract-aware `result.json`, reports, contract check.
 - `scripts/preflight.py` — submission file-type and size limits.
-- `scripts/quads_to_nq.py` — JSON Lines quads to N-Quads.
+- `scripts/quads_to_nq.py` — quad array to N-Quads.
 - `scripts/selftest.py` — 35 offline assertions; run it before trusting a change.
 - `references/method.md`, `field-guide.md`, `output-contract.md`, `failure-modes.md`.
 - `benchmark/` — labelled defect set, granularity set, 20 claim samples, a 20-question set,

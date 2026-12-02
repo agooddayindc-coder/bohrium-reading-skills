@@ -19,7 +19,7 @@ SCHEMA_WORK = 'evidence-nanopub-work/v2'
 SCHEMA_WORK_V1 = 'evidence-nanopub-work/v1'
 SCHEMA_RESULT = 'evidence-nanopub-result/v2'
 SKILL_NAME = 'evidence-nanopublication'
-SKILL_VERSION = '2.2.0'
+SKILL_VERSION = '2.2.1'
 
 RELATIONS = {
     'associated_with', 'compared_with', 'correlates_with', 'decreases', 'detected_in',

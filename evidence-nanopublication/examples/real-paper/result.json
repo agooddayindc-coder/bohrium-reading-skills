@@ -5,14 +5,15 @@
   "status_reason": "Every required record passed automated checks and every claim carries an explicit review basis; unresolved source findings are listed in `unresolved` and do not make the deliverable incomplete.",
   "skill": {
     "name": "evidence-nanopublication",
-    "version": "2.2.0"
+    "version": "2.2.1"
   },
-  "generated_at": "2026-12-01T13:47:11+00:00",
+  "generated_at": "1970-01-01T00:00:00+00:00",
   "source": {
     "id": "paper1",
     "source_name": "vetsci-09-00634.pdf",
     "source_sha256": "1325187990c43711b73494a5b8716dc0f057d26a032fb978c13f95931fed1fcf",
     "map_sha256": "26ccb81fb49fac2cbc3a8ca9a34b153de8a5f00ce64b7de49241f1cf083eb923",
+    "language": null,
     "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
     "authors": [
       "Hongjin Zhou",
@@ -30,7 +31,8 @@
     "version": "Published journal version, 2022",
     "doi": "10.3390/vetsci9110634",
     "url": null,
-    "metadata_note": "Article title, author list, year and DOI checked against the supplied PDF first page."
+    "metadata_note": "Article title, author list, year and DOI checked against the supplied PDF first page.",
+    "source_map_name": "source_map.json"
   },
   "sources": [
     {
@@ -38,6 +40,7 @@
       "source_name": "vetsci-09-00634.pdf",
       "source_sha256": "1325187990c43711b73494a5b8716dc0f057d26a032fb978c13f95931fed1fcf",
       "map_sha256": "26ccb81fb49fac2cbc3a8ca9a34b153de8a5f00ce64b7de49241f1cf083eb923",
+      "language": null,
       "title": "A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses",
       "authors": [
         "Hongjin Zhou",
@@ -55,7 +58,8 @@
       "version": "Published journal version, 2022",
       "doi": "10.3390/vetsci9110634",
       "url": null,
-      "metadata_note": "Article title, author list, year and DOI checked against the supplied PDF first page."
+      "metadata_note": "Article title, author list, year and DOI checked against the supplied PDF first page.",
+      "source_map_name": "source_map.json"
     }
   ],
   "claims": [
@@ -70,25 +74,6 @@
         "targets": "PEDV, TGEV, PDCoV, SADS-CoV"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p1-b0021",
-          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
-          "page": 1,
-          "role": "direct",
-          "bbox": [
-            165.9,
-            413.9,
-            560.8,
-            578.5
-          ],
-          "section": "Abstract",
-          "paragraph": 1,
-          "page_label": "1",
-          "top_section": "Abstract"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -100,12 +85,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C01",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
+          "page": 1,
+          "role": "direct",
+          "section": "Abstract",
+          "bbox": [
+            165.9,
+            413.8,
+            560.8,
+            578.5
+          ],
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        }
+      ],
       "section": "Abstract",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:5c6e76ff7b821559",
-        "draft_id": "urn:local-nanopub:b59cba726cab89073d340d64196013a0315d71463d1372c23f52c23a49423a38"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -122,6 +121,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C01",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:5c6e76ff7b821559",
+        "draft_id": "urn:local-nanopub:2942ace7b6e62455ac9523395c3860cb86d950e4a695b553ca909026e6d29cb2"
       },
       "source_ref": [
         {
@@ -144,25 +148,6 @@
         "population": "diarrheic piglets in Guangxi"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p2-b0007",
-          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets",
-          "page": 2,
-          "role": "direct",
-          "bbox": [
-            166.4,
-            726.5,
-            560.5,
-            761.6
-          ],
-          "section": "2.1. Vaccine Strains and Clinical Samples",
-          "paragraph": 2,
-          "page_label": "2",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -174,12 +159,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C02",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets",
+          "page": 2,
+          "role": "direct",
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "bbox": [
+            166.4,
+            726.4,
+            560.5,
+            761.6
+          ],
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.1. Vaccine Strains and Clinical Samples",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:93a8d223bdc020c1",
-        "draft_id": "urn:local-nanopub:003ba73e8464b629eaa573a6dad530d0b3445a1a890712b0e043b5337e1e9a45"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -196,6 +195,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C02",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:93a8d223bdc020c1",
+        "draft_id": "urn:local-nanopub:9e0ab402b81dd5c3e7ab7fd0b518a26415c6e9ad39569b0fb3e8713bee790655"
       },
       "source_ref": [
         {
@@ -219,25 +223,6 @@
         "population": "diarrheic piglets"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p2-b0007",
-          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets",
-          "page": 2,
-          "role": "direct",
-          "bbox": [
-            166.4,
-            726.5,
-            560.5,
-            761.6
-          ],
-          "section": "2.1. Vaccine Strains and Clinical Samples",
-          "paragraph": 2,
-          "page_label": "2",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -249,12 +234,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C03",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets",
+          "page": 2,
+          "role": "direct",
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "bbox": [
+            166.4,
+            726.4,
+            560.5,
+            761.6
+          ],
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.1. Vaccine Strains and Clinical Samples",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:a45a7a1815fa2032",
-        "draft_id": "urn:local-nanopub:2b088d12702157242026909a4db3f102dce5747f82c575f203ef1e8305026068"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -271,6 +270,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C03",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:a45a7a1815fa2032",
+        "draft_id": "urn:local-nanopub:5128fbb32cc0b9fc60f79a9b58f0ddae3ec10946e6b47e5fff29848000a8f18d"
       },
       "source_ref": [
         {
@@ -294,25 +298,6 @@
         "population": "diarrheic piglets"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p2-b0007",
-          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
-          "page": 2,
-          "role": "direct",
-          "bbox": [
-            166.4,
-            726.5,
-            560.5,
-            761.6
-          ],
-          "section": "2.1. Vaccine Strains and Clinical Samples",
-          "paragraph": 2,
-          "page_label": "2",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -324,12 +309,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C04",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
+          "page": 2,
+          "role": "direct",
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "bbox": [
+            166.4,
+            726.4,
+            560.5,
+            761.6
+          ],
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.1. Vaccine Strains and Clinical Samples",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:a7440c73fa2c8466",
-        "draft_id": "urn:local-nanopub:f7644ba627fe15a8546e3e1558e5d8b1dd91f50ee3486faf4c181b582df68e26"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -346,6 +345,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 2
+      },
+      "claim_id": "C04",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:a7440c73fa2c8466",
+        "draft_id": "urn:local-nanopub:d38510da18e4b06885fb8d824a2280698b8383c8d110dedeba55be1a48f23d52"
       },
       "source_ref": [
         {
@@ -366,25 +370,6 @@
       "polarity": "positive",
       "qualifiers": {},
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p3-b0003",
-          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
-          "page": 3,
-          "role": "direct",
-          "bbox": [
-            166.1,
-            113.2,
-            559.7,
-            173.4
-          ],
-          "section": "2.2. Design of Primers and Probes",
-          "paragraph": 1,
-          "page_label": "3",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -396,12 +381,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C05",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0003",
+          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+          "page": 3,
+          "role": "direct",
+          "section": "2.2. Design of Primers and Probes",
+          "bbox": [
+            166.1,
+            113.1,
+            559.7,
+            173.4
+          ],
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.2. Design of Primers and Probes",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:5e6bcee678ddd9af",
-        "draft_id": "urn:local-nanopub:d23deee1a70e023408858107f27038b76ee76d81f775d07f78ed1465f7c9b809"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -418,6 +417,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 2
+      },
+      "claim_id": "C05",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:5e6bcee678ddd9af",
+        "draft_id": "urn:local-nanopub:dc86d481f8503356ec348f679670a2502f44d263d800d0bb4f1276432fc4a970"
       },
       "source_ref": [
         {
@@ -438,25 +442,6 @@
       "polarity": "positive",
       "qualifiers": {},
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p3-b0003",
-          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
-          "page": 3,
-          "role": "direct",
-          "bbox": [
-            166.1,
-            113.2,
-            559.7,
-            173.4
-          ],
-          "section": "2.2. Design of Primers and Probes",
-          "paragraph": 1,
-          "page_label": "3",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -468,12 +453,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C06",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0003",
+          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+          "page": 3,
+          "role": "direct",
+          "section": "2.2. Design of Primers and Probes",
+          "bbox": [
+            166.1,
+            113.1,
+            559.7,
+            173.4
+          ],
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.2. Design of Primers and Probes",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:fbfa4ecf32593489",
-        "draft_id": "urn:local-nanopub:c46988c57fc4fdec662f048db01c9a0fae0cb2ce6aad2307dbcaee5fc999565d"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -490,6 +489,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 2
+      },
+      "claim_id": "C06",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:fbfa4ecf32593489",
+        "draft_id": "urn:local-nanopub:1e22375de82b8da030327c2497b75eb2c0fcab6723052bcc6acc2759e76dc272"
       },
       "source_ref": [
         {
@@ -510,25 +514,6 @@
       "polarity": "positive",
       "qualifiers": {},
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p3-b0003",
-          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
-          "page": 3,
-          "role": "direct",
-          "bbox": [
-            166.1,
-            113.2,
-            559.7,
-            173.4
-          ],
-          "section": "2.2. Design of Primers and Probes",
-          "paragraph": 1,
-          "page_label": "3",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -540,12 +525,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C07",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0003",
+          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+          "page": 3,
+          "role": "direct",
+          "section": "2.2. Design of Primers and Probes",
+          "bbox": [
+            166.1,
+            113.1,
+            559.7,
+            173.4
+          ],
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.2. Design of Primers and Probes",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:836a2a5773d3b5c5",
-        "draft_id": "urn:local-nanopub:d718554195fd012b499863013e71ee66edad4a5949638828d307a1d35329146a"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -562,6 +561,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 2
+      },
+      "claim_id": "C07",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:836a2a5773d3b5c5",
+        "draft_id": "urn:local-nanopub:defc800169fa5adc8a817d0f8118d5e9a3896927cb138fe82800a5186e92ddf8"
       },
       "source_ref": [
         {
@@ -582,25 +586,6 @@
       "polarity": "positive",
       "qualifiers": {},
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p3-b0003",
-          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
-          "page": 3,
-          "role": "direct",
-          "bbox": [
-            166.1,
-            113.2,
-            559.7,
-            173.4
-          ],
-          "section": "2.2. Design of Primers and Probes",
-          "paragraph": 1,
-          "page_label": "3",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -612,12 +597,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C08",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0003",
+          "quote": "the primers and\nTaqMan probes were designed to use the conserved regions of the N gene of PEDV and\nSADS-CoV, and the M gene of TGEV and PDCoV as the target templates, respectively\n(Table 1).",
+          "page": 3,
+          "role": "direct",
+          "section": "2.2. Design of Primers and Probes",
+          "bbox": [
+            166.1,
+            113.1,
+            559.7,
+            173.4
+          ],
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.2. Design of Primers and Probes",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:97d7af0b017046f3",
-        "draft_id": "urn:local-nanopub:ee3482edb5af8d187b7695b7bd70f9059867913c6013246048d37fff0e473ea3"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -634,6 +633,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 2
+      },
+      "claim_id": "C08",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:97d7af0b017046f3",
+        "draft_id": "urn:local-nanopub:7d41dbf04ed993985da86941ca1e60798b41827970fc1fc70289d372a618f493"
       },
       "source_ref": [
         {
@@ -654,25 +658,6 @@
       "polarity": "positive",
       "qualifiers": {},
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p3-b0012",
-          "quote": "The clinical fecal samples were resuspended with phosphate-buffered saline (PBS,\npH 7.2) (in a ratio of 1:4, W/V), vortexed (5 min), and centrifuged at 4 ◦C (12,000 rpm,\n10 min) to obtain the supernatants for extraction of total DNA and RNA,",
-          "page": 3,
-          "role": "direct",
-          "bbox": [
-            164.9,
-            400.0,
-            560.5,
-            447.6
-          ],
-          "section": "2.3. Nucleic Acid Extraction",
-          "paragraph": 1,
-          "page_label": "3",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -684,12 +669,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C09",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p3-b0012",
+          "quote": "The clinical fecal samples were resuspended with phosphate-buffered saline (PBS,\npH 7.2) (in a ratio of 1:4, W/V), vortexed (5 min), and centrifuged at 4 ◦C (12,000 rpm,\n10 min) to obtain the supernatants for extraction of total DNA and RNA,",
+          "page": 3,
+          "role": "direct",
+          "section": "2.3. Nucleic Acid Extraction",
+          "bbox": [
+            164.9,
+            400.0,
+            560.5,
+            447.6
+          ],
+          "paragraph": 1,
+          "page_label": "3",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.3. Nucleic Acid Extraction",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:238e2a15b41f3d2d",
-        "draft_id": "urn:local-nanopub:19e583f23d719868fc4adbd7bc56783f3a9efa97271ad5d4fc3006bf5298ec41"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -706,6 +705,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 2
+      },
+      "claim_id": "C09",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:238e2a15b41f3d2d",
+        "draft_id": "urn:local-nanopub:88f362959788ca9139b47a2e3bf6e6ccef7074b59e5602263c893c274ba86050"
       },
       "source_ref": [
         {
@@ -728,42 +732,6 @@
         "dilution": "ten-fold serial dilution"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p4-b0006",
-          "quote": "The four standard plasmids were mixed together with a ratio of 1:1:1:1, then ten-fold\nserially diluted.",
-          "page": 4,
-          "role": "direct",
-          "bbox": [
-            166.4,
-            223.8,
-            559.5,
-            284.0
-          ],
-          "section": "2.8. Sensitivity Analysis",
-          "paragraph": 1,
-          "page_label": "4",
-          "top_section": "2. Materials and Methods"
-        },
-        {
-          "source_id": "paper1",
-          "block_id": "p4-b0006",
-          "quote": "templates for ampliﬁcation to determine the limit of detection (LOD) of each plasmid for\nthe quadruplex qRT-PCR.",
-          "page": 4,
-          "role": "direct",
-          "bbox": [
-            166.4,
-            223.8,
-            559.5,
-            284.0
-          ],
-          "section": "2.8. Sensitivity Analysis",
-          "paragraph": 1,
-          "page_label": "4",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -775,12 +743,43 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C10",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0006",
+          "quote": "The four standard plasmids were mixed together with a ratio of 1:1:1:1, then ten-fold\nserially diluted.",
+          "page": 4,
+          "role": "direct",
+          "section": "2.8. Sensitivity Analysis",
+          "bbox": [
+            166.4,
+            223.8,
+            559.5,
+            284.0
+          ],
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "2. Materials and Methods"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0006",
+          "quote": "templates for ampliﬁcation to determine the limit of detection (LOD) of each plasmid for\nthe quadruplex qRT-PCR.",
+          "page": 4,
+          "role": "direct",
+          "section": "2.8. Sensitivity Analysis",
+          "bbox": [
+            166.4,
+            223.8,
+            559.5,
+            284.0
+          ],
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "2.8. Sensitivity Analysis",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:6453456423133e82",
-        "draft_id": "urn:local-nanopub:896a669566b3267d75caac00eac84ca41ab5d2a5e23ff175af82893a247b9b54"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -797,6 +796,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 2
+      },
+      "claim_id": "C10",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:6453456423133e82",
+        "draft_id": "urn:local-nanopub:4c09459e9a2146fb460da66fab81d966f9fe70e4c91e82e309bd9ea46c24de13"
       },
       "source_ref": [
         {
@@ -817,25 +821,6 @@
       "polarity": "positive",
       "qualifiers": {},
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p4-b0015",
-          "quote": "the total 20 µL volume of the optimal reaction system for the quadruplex qRT-PCR\nwas determined (Table 2).",
-          "page": 4,
-          "role": "direct",
-          "bbox": [
-            166.0,
-            602.5,
-            559.3,
-            675.2
-          ],
-          "section": "3.2. Determination of the Optimal Reaction Conditions",
-          "paragraph": 1,
-          "page_label": "4",
-          "top_section": "3. Results"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -847,12 +832,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C11",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0015",
+          "quote": "the total 20 µL volume of the optimal reaction system for the quadruplex qRT-PCR\nwas determined (Table 2).",
+          "page": 4,
+          "role": "direct",
+          "section": "3.2. Determination of the Optimal Reaction Conditions",
+          "bbox": [
+            166.0,
+            602.4,
+            559.3,
+            675.2
+          ],
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "3. Results"
+        }
+      ],
       "section": "3.2. Determination of the Optimal Reaction Conditions",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:8c94390231f97597",
-        "draft_id": "urn:local-nanopub:3f385c8fa5c4132b27b16d2c89d659292b46e23c49f1b1e8182b535107853ae9"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -868,6 +867,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C11",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:8c94390231f97597",
+        "draft_id": "urn:local-nanopub:1baec71cac03eb31be4dfa016b059cf73f9d037438dd378fc940140aaef1ab18"
       },
       "source_ref": [
         {
@@ -888,25 +892,6 @@
       "polarity": "positive",
       "qualifiers": {},
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p4-b0015",
-          "quote": "The following ampliﬁed parameters were obtained: 42 ◦C\nfor 5 min,",
-          "page": 4,
-          "role": "direct",
-          "bbox": [
-            166.0,
-            602.5,
-            559.3,
-            675.2
-          ],
-          "section": "3.2. Determination of the Optimal Reaction Conditions",
-          "paragraph": 1,
-          "page_label": "4",
-          "top_section": "3. Results"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -918,12 +903,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C12",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0015",
+          "quote": "The following ampliﬁed parameters were obtained: 42 ◦C\nfor 5 min,",
+          "page": 4,
+          "role": "direct",
+          "section": "3.2. Determination of the Optimal Reaction Conditions",
+          "bbox": [
+            166.0,
+            602.4,
+            559.3,
+            675.2
+          ],
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "3. Results"
+        }
+      ],
       "section": "3.2. Determination of the Optimal Reaction Conditions",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:1b0ff0633415aab9",
-        "draft_id": "urn:local-nanopub:f23ef8d4c3889ad395bc6ae34455055048894ac889bdfd75fc513518efa250c7"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -942,6 +941,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C12",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:1b0ff0633415aab9",
+        "draft_id": "urn:local-nanopub:4031b28c1fb2c0e615bf23256a1e436f07358595be4d110b73175c328bac73bc"
       },
       "source_ref": [
         {
@@ -964,25 +968,6 @@
         "cycles": "40"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p4-b0015",
-          "quote": "and then 40 cycles of 95 ◦C for 5 s and 57 ◦C for 34 s.",
-          "page": 4,
-          "role": "direct",
-          "bbox": [
-            166.0,
-            602.5,
-            559.3,
-            675.2
-          ],
-          "section": "3.2. Determination of the Optimal Reaction Conditions",
-          "paragraph": 1,
-          "page_label": "4",
-          "top_section": "3. Results"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -994,12 +979,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C13",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0015",
+          "quote": "and then 40 cycles of 95 ◦C for 5 s and 57 ◦C for 34 s.",
+          "page": 4,
+          "role": "direct",
+          "section": "3.2. Determination of the Optimal Reaction Conditions",
+          "bbox": [
+            166.0,
+            602.4,
+            559.3,
+            675.2
+          ],
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "3. Results"
+        }
+      ],
       "section": "3.2. Determination of the Optimal Reaction Conditions",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:d3b14b7648042b82",
-        "draft_id": "urn:local-nanopub:4592b5f1b39c28580e9454c924a25cede9a33552438a3180a7b218efc7291649"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1015,6 +1014,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C13",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:d3b14b7648042b82",
+        "draft_id": "urn:local-nanopub:40432872538a7131b6d8ce63cbfc90a9fa84c34f85027846d338f95174a4346a"
       },
       "source_ref": [
         {
@@ -1037,25 +1041,6 @@
         "context": "other porcine pathogen controls listed by the authors"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p6-b0006",
-          "quote": "The results illustrated that only PEDV, TGEV, PDCoV, and SADS-CoV recorded\ncorresponding signals and generated speciﬁc ampliﬁcation curves, while ASFV, FMDV,\nCSFV, PRRSV, PRV, PoRV, PCV1, and PCV2, could not detect any positive signals and did\nnot demonstrate any ampliﬁcation curves (Figure 2)",
-          "page": 6,
-          "role": "direct",
-          "bbox": [
-            166.1,
-            254.0,
-            560.5,
-            326.7
-          ],
-          "section": "3.4. Speciﬁcity Analysis",
-          "paragraph": 1,
-          "page_label": "6",
-          "top_section": "3. Results"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1064,16 +1049,30 @@
         "status": "reviewed",
         "basis": "The reported subject, result and relevant context were compared with PDF page(s) 6."
       },
-      "relation_detail": "observed",
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C14",
+      "relation_detail": "observed",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p6-b0006",
+          "quote": "The results illustrated that only PEDV, TGEV, PDCoV, and SADS-CoV recorded\ncorresponding signals and generated speciﬁc ampliﬁcation curves, while ASFV, FMDV,\nCSFV, PRRSV, PRV, PoRV, PCV1, and PCV2, could not detect any positive signals and did\nnot demonstrate any ampliﬁcation curves (Figure 2)",
+          "page": 6,
+          "role": "direct",
+          "section": "3.4. Speciﬁcity Analysis",
+          "bbox": [
+            166.1,
+            253.9,
+            560.5,
+            326.7
+          ],
+          "paragraph": 1,
+          "page_label": "6",
+          "top_section": "3. Results"
+        }
+      ],
       "section": "3.4. Speciﬁcity Analysis",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:ff42344a086db738",
-        "draft_id": "urn:local-nanopub:486ca4943c8690bf38c2e2eafad1157e300c55e9e4bd130c4620a0a7c4070100"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1092,6 +1091,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C14",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:ff42344a086db738",
+        "draft_id": "urn:local-nanopub:68dd941b8d3b4d02d028b98fbc06666721cbc1bbd07d7ffb3354bea485ed4551"
       },
       "source_ref": [
         {
@@ -1115,42 +1119,6 @@
         "targets": "PEDV, TGEV, PDCoV, SADS-CoV"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p1-b0021",
-          "quote": "with the limit of detection (LOD) of 121 copies/µL (ﬁnal reaction concentration of\n12.1 copies/µL) for each virus.",
-          "page": 1,
-          "role": "direct",
-          "bbox": [
-            165.9,
-            413.9,
-            560.8,
-            578.5
-          ],
-          "section": "Abstract",
-          "paragraph": 1,
-          "page_label": "1",
-          "top_section": "Abstract"
-        },
-        {
-          "source_id": "paper1",
-          "block_id": "p1-b0021",
-          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
-          "page": 1,
-          "role": "direct",
-          "bbox": [
-            165.9,
-            413.9,
-            560.8,
-            578.5
-          ],
-          "section": "Abstract",
-          "paragraph": 1,
-          "page_label": "1",
-          "top_section": "Abstract"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1162,12 +1130,43 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C15",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "with the limit of detection (LOD) of 121 copies/µL (ﬁnal reaction concentration of\n12.1 copies/µL) for each virus.",
+          "page": 1,
+          "role": "direct",
+          "section": "Abstract",
+          "bbox": [
+            165.9,
+            413.8,
+            560.8,
+            578.5
+          ],
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
+          "page": 1,
+          "role": "direct",
+          "section": "Abstract",
+          "bbox": [
+            165.9,
+            413.8,
+            560.8,
+            578.5
+          ],
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        }
+      ],
       "section": "Abstract",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:ddb60f7d5268b58d",
-        "draft_id": "urn:local-nanopub:3f690c337689c8012c2e0d4bc264985f76fe7503487658839fff2e9112dc6eb6"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1184,6 +1183,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C15",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:ddb60f7d5268b58d",
+        "draft_id": "urn:local-nanopub:d50c0ac2161e17a6bcd090fc6ead4cfbc075120c8282f862d4bcc2a4f631e694"
       },
       "source_ref": [
         {
@@ -1207,42 +1211,6 @@
         "targets": "PEDV, TGEV, PDCoV, SADS-CoV"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p1-b0021",
-          "quote": "with the limit of detection (LOD) of 121 copies/µL (ﬁnal reaction concentration of\n12.1 copies/µL) for each virus.",
-          "page": 1,
-          "role": "direct",
-          "bbox": [
-            165.9,
-            413.9,
-            560.8,
-            578.5
-          ],
-          "section": "Abstract",
-          "paragraph": 1,
-          "page_label": "1",
-          "top_section": "Abstract"
-        },
-        {
-          "source_id": "paper1",
-          "block_id": "p1-b0021",
-          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
-          "page": 1,
-          "role": "direct",
-          "bbox": [
-            165.9,
-            413.9,
-            560.8,
-            578.5
-          ],
-          "section": "Abstract",
-          "paragraph": 1,
-          "page_label": "1",
-          "top_section": "Abstract"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1254,12 +1222,43 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C16",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "with the limit of detection (LOD) of 121 copies/µL (ﬁnal reaction concentration of\n12.1 copies/µL) for each virus.",
+          "page": 1,
+          "role": "direct",
+          "section": "Abstract",
+          "bbox": [
+            165.9,
+            413.8,
+            560.8,
+            578.5
+          ],
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p1-b0021",
+          "quote": "Here, a quadruplex real-time quantitative PCR (qRT-\nPCR) assay was established for the differential detection of PEDV, TGEV, PDCoV, and SADS-CoV\nfrom swine fecal samples.",
+          "page": 1,
+          "role": "direct",
+          "section": "Abstract",
+          "bbox": [
+            165.9,
+            413.8,
+            560.8,
+            578.5
+          ],
+          "paragraph": 1,
+          "page_label": "1",
+          "top_section": "Abstract"
+        }
+      ],
       "section": "Abstract",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:0480dd35bd5d4073",
-        "draft_id": "urn:local-nanopub:3a9af010828b5b22c9012cfc3cf3a9a343609cc6f50603b27763d62c46e3514e"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1276,6 +1275,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C16",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:0480dd35bd5d4073",
+        "draft_id": "urn:local-nanopub:4e8908bbd261ce1f52e7cc1e799e764d683f0beb22b5327fbb15faa9f4ef4210"
       },
       "source_ref": [
         {
@@ -1298,25 +1302,6 @@
         "measurement": "intra-assay repeatability"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p6-b0012",
-          "quote": "The coefﬁcients of variation (CVs) of the intra-assay, and the inter-assay for all the four\nplasmids ranged from 0.16% to 1.48%, and from 0.34% to 1.87%, respectively (Table 3)",
-          "page": 6,
-          "role": "direct",
-          "bbox": [
-            165.9,
-            675.9,
-            561.0,
-            750.5
-          ],
-          "section": "3.6. Repeatability Analysis",
-          "paragraph": 1,
-          "page_label": "6",
-          "top_section": "3. Results"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1328,12 +1313,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C17",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p6-b0012",
+          "quote": "The coefﬁcients of variation (CVs) of the intra-assay, and the inter-assay for all the four\nplasmids ranged from 0.16% to 1.48%, and from 0.34% to 1.87%, respectively (Table 3)",
+          "page": 6,
+          "role": "direct",
+          "section": "3.6. Repeatability Analysis",
+          "bbox": [
+            165.9,
+            675.9,
+            561.0,
+            750.5
+          ],
+          "paragraph": 1,
+          "page_label": "6",
+          "top_section": "3. Results"
+        }
+      ],
       "section": "3.6. Repeatability Analysis",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:1c6b49287cf6ddd7",
-        "draft_id": "urn:local-nanopub:f7e50ba1aa2b582348fbc489e94723bd6a8e5c3c033751dabe2ea7df6b25b40c"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1349,6 +1348,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C17",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:1c6b49287cf6ddd7",
+        "draft_id": "urn:local-nanopub:46c448445eab7d50ff257c185a40e244260a2ee375fad4fd2e4753445d1dbbee"
       },
       "source_ref": [
         {
@@ -1371,25 +1375,6 @@
         "measurement": "inter-assay repeatability"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p6-b0012",
-          "quote": "The coefﬁcients of variation (CVs) of the intra-assay, and the inter-assay for all the four\nplasmids ranged from 0.16% to 1.48%, and from 0.34% to 1.87%, respectively (Table 3)",
-          "page": 6,
-          "role": "direct",
-          "bbox": [
-            165.9,
-            675.9,
-            561.0,
-            750.5
-          ],
-          "section": "3.6. Repeatability Analysis",
-          "paragraph": 1,
-          "page_label": "6",
-          "top_section": "3. Results"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1401,12 +1386,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C18",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p6-b0012",
+          "quote": "The coefﬁcients of variation (CVs) of the intra-assay, and the inter-assay for all the four\nplasmids ranged from 0.16% to 1.48%, and from 0.34% to 1.87%, respectively (Table 3)",
+          "page": 6,
+          "role": "direct",
+          "section": "3.6. Repeatability Analysis",
+          "bbox": [
+            165.9,
+            675.9,
+            561.0,
+            750.5
+          ],
+          "paragraph": 1,
+          "page_label": "6",
+          "top_section": "3. Results"
+        }
+      ],
       "section": "3.6. Repeatability Analysis",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:57022eff7cf91986",
-        "draft_id": "urn:local-nanopub:1a52efbd554c2a46ddb6e09bbeae9735eac3d7634d211941324ff0d8b2ed56f9"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1422,6 +1421,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C18",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:57022eff7cf91986",
+        "draft_id": "urn:local-nanopub:86e7abfa5ccad6e94040f60d691608dee35a20d914d9613aaf4c939f999e04b9"
       },
       "source_ref": [
         {
@@ -1445,42 +1449,6 @@
         "sample": "clinical fecal samples"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p7-b0017",
-          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
-          "page": 7,
-          "role": "direct",
-          "bbox": [
-            166.1,
-            609.3,
-            561.0,
-            669.4
-          ],
-          "section": "3.7. Detection Results of the Clinical Samples",
-          "paragraph": 1,
-          "page_label": "7",
-          "top_section": "3. Results"
-        },
-        {
-          "source_id": "paper1",
-          "block_id": "p2-b0007",
-          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
-          "page": 2,
-          "role": "direct",
-          "bbox": [
-            166.4,
-            726.5,
-            560.5,
-            761.6
-          ],
-          "section": "2.1. Vaccine Strains and Clinical Samples",
-          "paragraph": 2,
-          "page_label": "2",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1492,12 +1460,43 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C19",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
+          "page": 2,
+          "role": "direct",
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "bbox": [
+            166.4,
+            726.4,
+            560.5,
+            761.6
+          ],
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "3.7. Detection Results of the Clinical Samples",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:20c8e3aa1570b3b7",
-        "draft_id": "urn:local-nanopub:ee358ba1815e5b477bd8120e1f9d168738bc39ea9c12fb2a52f4343c815d7d4c"
-      },
       "evidence_sufficiency": {
         "verdict": "padded",
         "missing": [],
@@ -1516,6 +1515,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C19",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:20c8e3aa1570b3b7",
+        "draft_id": "urn:local-nanopub:62438214b30431597ecadfab7a0d6a6d09b2ba465c42f9be259c8259dda3e8b7"
       },
       "source_ref": [
         {
@@ -1539,42 +1543,6 @@
         "sample": "clinical fecal samples"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p7-b0017",
-          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
-          "page": 7,
-          "role": "direct",
-          "bbox": [
-            166.1,
-            609.3,
-            561.0,
-            669.4
-          ],
-          "section": "3.7. Detection Results of the Clinical Samples",
-          "paragraph": 1,
-          "page_label": "7",
-          "top_section": "3. Results"
-        },
-        {
-          "source_id": "paper1",
-          "block_id": "p2-b0007",
-          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
-          "page": 2,
-          "role": "direct",
-          "bbox": [
-            166.4,
-            726.5,
-            560.5,
-            761.6
-          ],
-          "section": "2.1. Vaccine Strains and Clinical Samples",
-          "paragraph": 2,
-          "page_label": "2",
-          "top_section": "2. Materials and Methods"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1586,12 +1554,43 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C20",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0017",
+          "quote": "The positive rates of PEDV, TGEV, PDCoV, and SADA-CoV were 18.26%\n(591/3236), 0.46% (15/3236), 13.16% (426/3236), and 0.15% (5/3236), respectively (Table 4).",
+          "page": 7,
+          "role": "direct",
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "bbox": [
+            166.1,
+            609.3,
+            561.0,
+            669.4
+          ],
+          "paragraph": 1,
+          "page_label": "7",
+          "top_section": "3. Results"
+        },
+        {
+          "source_id": "paper1",
+          "block_id": "p2-b0007",
+          "quote": "All 3236 clinical fecal samples from 218 different pig farms in Guangxi province,\nSouthern China, were collected from diarrheal piglets between October 2020 and October\n2022.",
+          "page": 2,
+          "role": "direct",
+          "section": "2.1. Vaccine Strains and Clinical Samples",
+          "bbox": [
+            166.4,
+            726.4,
+            560.5,
+            761.6
+          ],
+          "paragraph": 2,
+          "page_label": "2",
+          "top_section": "2. Materials and Methods"
+        }
+      ],
       "section": "3.7. Detection Results of the Clinical Samples",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:9d6a930a492beb1f",
-        "draft_id": "urn:local-nanopub:56e180a0fde9c80be87b3a9d3a51eb84f8a676c7ba610d018423ecdb9e67f814"
-      },
       "evidence_sufficiency": {
         "verdict": "padded",
         "missing": [],
@@ -1610,6 +1609,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C20",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:9d6a930a492beb1f",
+        "draft_id": "urn:local-nanopub:ead12e3fd58263e8e331cf93abb5c91ee162553e72ed5ba96284c83dc0338fe5"
       },
       "source_ref": [
         {
@@ -1633,25 +1637,6 @@
         "meaning": "inter-method agreement rate"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p7-b0018",
-          "quote": "All of the 3236 clinical samples were also evaluated by the multiplex qRT-PCR estab-\nlished by Huang et al. [37], and the positive rates of PEDV, TGEV, PDCoV, and SADS-CoV\nwere 17.67% (572/3236), 0.46% (15/3236), 12.89% (417/3236), and 0.15% (5/3236), respec-\ntively. The coincidence rates between these two methods were 99.41%, 100%, 99.72%, and\n100%, respectively (Table 5).",
-          "page": 7,
-          "role": "direct",
-          "bbox": [
-            165.9,
-            672.0,
-            560.9,
-            732.2
-          ],
-          "section": "3.7. Detection Results of the Clinical Samples",
-          "paragraph": 2,
-          "page_label": "7",
-          "top_section": "3. Results"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1663,12 +1648,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C21",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p7-b0018",
+          "quote": "All of the 3236 clinical samples were also evaluated by the multiplex qRT-PCR estab-\nlished by Huang et al. [37], and the positive rates of PEDV, TGEV, PDCoV, and SADS-CoV\nwere 17.67% (572/3236), 0.46% (15/3236), 12.89% (417/3236), and 0.15% (5/3236), respec-\ntively. The coincidence rates between these two methods were 99.41%, 100%, 99.72%, and\n100%, respectively (Table 5).",
+          "page": 7,
+          "role": "direct",
+          "section": "3.7. Detection Results of the Clinical Samples",
+          "bbox": [
+            165.9,
+            672.0,
+            560.9,
+            732.2
+          ],
+          "paragraph": 2,
+          "page_label": "7",
+          "top_section": "3. Results"
+        }
+      ],
       "section": "3.7. Detection Results of the Clinical Samples",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:29f0b933ff827656",
-        "draft_id": "urn:local-nanopub:40892e71ec3bba26be7ef60903ae5985cb73f5f5ef33db4231d6a1660e8f78c9"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1684,6 +1683,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C21",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:29f0b933ff827656",
+        "draft_id": "urn:local-nanopub:e6cf42da4f3dc45c0c5ee7e15e58ea1f89de7bcef978c7f3b889053d68a91e0b"
       },
       "source_ref": [
         {
@@ -1704,25 +1708,6 @@
       "polarity": "positive",
       "qualifiers": {},
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p9-b0004",
-          "quote": "Other\ncommonly circulating viruses, for example, hepatitis E virus (HEV), porcine kobuvirus,\nporcine astrovirus, and porcine torovirus, were not used to evaluate the speciﬁcity of the\ndeveloped assay.",
-          "page": 9,
-          "role": "direct",
-          "bbox": [
-            166.0,
-            650.0,
-            561.0,
-            760.4
-          ],
-          "section": "4. Discussion",
-          "paragraph": 6,
-          "page_label": "9",
-          "top_section": "4. Discussion"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1734,12 +1719,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C22",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p9-b0004",
+          "quote": "Other\ncommonly circulating viruses, for example, hepatitis E virus (HEV), porcine kobuvirus,\nporcine astrovirus, and porcine torovirus, were not used to evaluate the speciﬁcity of the\ndeveloped assay.",
+          "page": 9,
+          "role": "direct",
+          "section": "4. Discussion",
+          "bbox": [
+            166.0,
+            650.0,
+            561.0,
+            760.4
+          ],
+          "paragraph": 6,
+          "page_label": "9",
+          "top_section": "4. Discussion"
+        }
+      ],
       "section": "4. Discussion",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:5e1f4846c5bea73c",
-        "draft_id": "urn:local-nanopub:3577d5f0fb7385804eea7633343dce5797fb82988024fe72936d49309182c571"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1756,6 +1755,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C22",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:5e1f4846c5bea73c",
+        "draft_id": "urn:local-nanopub:7833fbd043ad8351eda7e6349e4f87010a31158356799faba22ebe09aa2736ad"
       },
       "source_ref": [
         {
@@ -1778,25 +1782,6 @@
         "status": "author recommendation"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p9-b0004",
-          "quote": "The other issue is that genetic diversity of these viruses exists in the\nﬁeld, and these viruses should be consistently monitored to obtain information on their\ngenetic variation promptly",
-          "page": 9,
-          "role": "direct",
-          "bbox": [
-            166.0,
-            650.0,
-            561.0,
-            760.4
-          ],
-          "section": "4. Discussion",
-          "paragraph": 6,
-          "page_label": "9",
-          "top_section": "4. Discussion"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1805,16 +1790,30 @@
         "status": "reviewed",
         "basis": "The reported subject, result and relevant context were compared with PDF page(s) 9."
       },
-      "relation_detail": "recommended",
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C23",
+      "relation_detail": "recommended",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p9-b0004",
+          "quote": "The other issue is that genetic diversity of these viruses exists in the\nﬁeld, and these viruses should be consistently monitored to obtain information on their\ngenetic variation promptly",
+          "page": 9,
+          "role": "direct",
+          "section": "4. Discussion",
+          "bbox": [
+            166.0,
+            650.0,
+            561.0,
+            760.4
+          ],
+          "paragraph": 6,
+          "page_label": "9",
+          "top_section": "4. Discussion"
+        }
+      ],
       "section": "4. Discussion",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:f0a7f1950626b29e",
-        "draft_id": "urn:local-nanopub:eea95594ac3986583523fd2790c8d26c80b505f25257d7a25279f4ff18da6cb7"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1833,6 +1832,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C23",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:f0a7f1950626b29e",
+        "draft_id": "urn:local-nanopub:94d968c2e59c27bbaf230362bd54a272d24383f0e20bf91c65fe9361a9d1f46f"
       },
       "source_ref": [
         {
@@ -1856,25 +1860,6 @@
         "attribution": "author conclusion"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p10-b0004",
-          "quote": "The assay could be used to test the four pathogens\nin one reaction at the same time and was an efﬁcient method to simultaneously detect and\ndifferentiate PEDV, TGEV, PDCoV, and SADS-CoV.",
-          "page": 10,
-          "role": "direct",
-          "bbox": [
-            166.4,
-            148.2,
-            560.9,
-            220.9
-          ],
-          "section": "5. Conclusions",
-          "paragraph": 1,
-          "page_label": "10",
-          "top_section": "5. Conclusions"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1886,12 +1871,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C24",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p10-b0004",
+          "quote": "The assay could be used to test the four pathogens\nin one reaction at the same time and was an efﬁcient method to simultaneously detect and\ndifferentiate PEDV, TGEV, PDCoV, and SADS-CoV.",
+          "page": 10,
+          "role": "direct",
+          "section": "5. Conclusions",
+          "bbox": [
+            166.4,
+            148.2,
+            560.9,
+            220.9
+          ],
+          "paragraph": 1,
+          "page_label": "10",
+          "top_section": "5. Conclusions"
+        }
+      ],
       "section": "5. Conclusions",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:6dddf177b1d1a195",
-        "draft_id": "urn:local-nanopub:8c15188b6c35d2e936e49d06ea016046d6ad60a9976da329b61b693e1f438d2b"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1910,6 +1909,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 2
+      },
+      "claim_id": "C24",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:6dddf177b1d1a195",
+        "draft_id": "urn:local-nanopub:c04c163a1392d96f8bce7df53401e2e874a6c52bd3e47ec8598a2cb74090de48"
       },
       "source_ref": [
         {
@@ -1932,25 +1936,6 @@
         "cycles": "40"
       },
       "status": "supported",
-      "evidence": [
-        {
-          "source_id": "paper1",
-          "block_id": "p4-b0015",
-          "quote": "and then 40 cycles of 95 ◦C for 5 s and 57 ◦C for 34 s.",
-          "page": 4,
-          "role": "direct",
-          "bbox": [
-            166.0,
-            602.5,
-            559.3,
-            675.2
-          ],
-          "section": "3.2. Determination of the Optimal Reaction Conditions",
-          "paragraph": 1,
-          "page_label": "4",
-          "top_section": "3. Results"
-        }
-      ],
       "confidence": {
         "level": "medium",
         "basis": "Direct text in the supplied article; experimental data were not independently reproduced."
@@ -1962,12 +1947,26 @@
       "resolved_warnings": {
         "small_glyph_visual_review": "Superscript in this source block was checked against the rendered page; it marks a citation, not a unit or value."
       },
-      "claim_id": "C25",
+      "evidence": [
+        {
+          "source_id": "paper1",
+          "block_id": "p4-b0015",
+          "quote": "and then 40 cycles of 95 ◦C for 5 s and 57 ◦C for 34 s.",
+          "page": 4,
+          "role": "direct",
+          "section": "3.2. Determination of the Optimal Reaction Conditions",
+          "bbox": [
+            166.0,
+            602.4,
+            559.3,
+            675.2
+          ],
+          "paragraph": 1,
+          "page_label": "4",
+          "top_section": "3. Results"
+        }
+      ],
       "section": "3.2. Determination of the Optimal Reaction Conditions",
-      "identifiers": {
-        "local_claim_urn": "urn:local-claim:11f6eb897e56b6b0",
-        "draft_id": "urn:local-nanopub:fea0419663116a3c0419dca4725c1f84b8ad0f01254eade540f831da5a0dba95"
-      },
       "evidence_sufficiency": {
         "verdict": "sufficient",
         "missing": [],
@@ -1983,6 +1982,11 @@
         "reasons": [],
         "split_candidates": [],
         "segment_count": 1
+      },
+      "claim_id": "C25",
+      "identifiers": {
+        "local_claim_urn": "urn:local-claim:11f6eb897e56b6b0",
+        "draft_id": "urn:local-nanopub:9484925bc1a8a3b9be20d87070dd1cc81209bf15294500ed9e81090711491be3"
       },
       "source_ref": [
         {
@@ -2007,6 +2011,15 @@
         "metric": "positive_rate"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "The percentage, numerator and denominator are printed together and the virus order fixes the mapping."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2026,14 +2039,6 @@
           "top_section": "3. Results"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "The percentage, numerator and denominator are printed together and the virus order fixes the mapping."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "3.7. Detection Results of the Clinical Samples",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2055,7 +2060,7 @@
       "claim_id": "C26",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:eca826bdc8f3030f",
-        "draft_id": "urn:local-nanopub:3b8bf54eb32dd1dc9484c7d7d7555ad79ad975033fe50b7c5bcd6fe15b98921a"
+        "draft_id": "urn:local-nanopub:bac1ae7ef5fc0f6789193c5fdd817d94c2e2f8869a24e8200f6ec51a4d3ae6f9"
       },
       "source_ref": [
         {
@@ -2080,6 +2085,15 @@
         "metric": "positive_rate"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "TGEV is the second item of the respectively-ordered list, so the second value belongs to it."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2099,14 +2113,6 @@
           "top_section": "3. Results"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "TGEV is the second item of the respectively-ordered list, so the second value belongs to it."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "3.7. Detection Results of the Clinical Samples",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2128,7 +2134,7 @@
       "claim_id": "C27",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:4bc49a590bc41213",
-        "draft_id": "urn:local-nanopub:73b4ce20a7a1a18d1b6a26867f7032b55a0263d5adf60f0ca43723a10a0f99c4"
+        "draft_id": "urn:local-nanopub:e1d0777655c0331b5cd822198b59a19c9fe7e3b2faf1df28544c4a7e41a93822"
       },
       "source_ref": [
         {
@@ -2153,6 +2159,15 @@
         "metric": "positive_rate"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "PDCoV is the third item of the respectively-ordered list."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2172,14 +2187,6 @@
           "top_section": "3. Results"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "PDCoV is the third item of the respectively-ordered list."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "3.7. Detection Results of the Clinical Samples",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2201,7 +2208,7 @@
       "claim_id": "C28",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:bab065503bcc8b22",
-        "draft_id": "urn:local-nanopub:b2b4d696e277734885720ea58c0ce53cb842a115611ad543969a2d975d6f269e"
+        "draft_id": "urn:local-nanopub:d74f3dc9fda6a29e9b9ba1a1888c438192bac0db5cf6df1b0f3c2565980c23a0"
       },
       "source_ref": [
         {
@@ -2226,6 +2233,15 @@
         "numerator": "not printed in this sentence"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "This sentence prints the rate without a numerator; the numerator is not borrowed from another table."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 8 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2245,14 +2261,6 @@
           "top_section": "4. Discussion"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "This sentence prints the rate without a numerator; the numerator is not borrowed from another table."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 8 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "4. Discussion",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2274,7 +2282,7 @@
       "claim_id": "C29",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:68436aaab772d8b9",
-        "draft_id": "urn:local-nanopub:557174b7107f05656420e7b69bfe1d9d1c9308a5bf226450cd485ec35885310f"
+        "draft_id": "urn:local-nanopub:bc29b901994040b2f4ff98e9c6fe5cc856fd84b338fb320d1f4c01da6078b3ff"
       },
       "source_ref": [
         {
@@ -2298,6 +2306,18 @@
         "superscript": "exponent as printed; text extraction may flatten it"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "One shared LOD is stated for all four targets; the exponent is kept as printed and flagged."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 6 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {
+        "small_glyph_visual_review": "Both exponents were checked on the rendered page; the text layer prints 10^2 as \"102\".",
+        "numbers_not_in_evidence": "The text layer flattens the superscripts (102 means 10^2 and 101 means 10^1); the restored exponents were verified against the rendered page image."
+      },
       "evidence": [
         {
           "source_id": "paper1",
@@ -2317,18 +2337,6 @@
           "top_section": "3. Results"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "One shared LOD is stated for all four targets; the exponent is kept as printed and flagged."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 6 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
-      "resolved_warnings": {
-        "small_glyph_visual_review": "Both exponents were checked on the rendered page; the text layer prints 10^2 as \"102\".",
-        "numbers_not_in_evidence": "The text layer flattens the superscripts (102 means 10^2 and 101 means 10^1); the restored exponents were verified against the rendered page image."
-      },
       "section": "3.5. Sensitivity Analysis",
       "evidence_sufficiency": {
         "verdict": "thin",
@@ -2354,7 +2362,7 @@
       "claim_id": "C30",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:114be0e6e2cab923",
-        "draft_id": "urn:local-nanopub:8a109dfdf696f9e994fc272cfe4d0084cd5aefc37f3927b0afeec4f6c3403c5f"
+        "draft_id": "urn:local-nanopub:37059768f50b882d3f32728438b2c5f077573fa5956c7a4654b34aa4e77af682"
       },
       "source_ref": [
         {
@@ -2382,6 +2390,15 @@
         ]
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "The three values are the second item of a per-virus series listing slope, R2 and efficiency in that order."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 5 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2401,14 +2418,6 @@
           "top_section": "3. Results"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "The three values are the second item of a per-virus series listing slope, R2 and efficiency in that order."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 5 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "3.3. Generation of Standard Curves",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2435,7 +2444,7 @@
       "claim_id": "C31",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:3c26de41a864498c",
-        "draft_id": "urn:local-nanopub:c6d57c1dd5184b9edeaca3065ac2646592eda1667210844c25d8329568137938"
+        "draft_id": "urn:local-nanopub:0513ae1b22bff0f2d492414f075c00b4d7ca55d0ba6ccbc5e9ec1cfbd3b8472c"
       },
       "source_ref": [
         {
@@ -2460,6 +2469,15 @@
         "metric": "co_infection_rate"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "PEDV/TGEV is listed before PEDV/PDCoV, so the first rate belongs to PEDV/TGEV."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2479,14 +2497,6 @@
           "top_section": "3. Results"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "PEDV/TGEV is listed before PEDV/PDCoV, so the first rate belongs to PEDV/TGEV."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "3.7. Detection Results of the Clinical Samples",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2508,7 +2518,7 @@
       "claim_id": "C32",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:db680daf1de5acbf",
-        "draft_id": "urn:local-nanopub:277d0521f110f0e2139bf72dc509dde108efb9da8f2ccd7363f9f064e1fd3b77"
+        "draft_id": "urn:local-nanopub:f84438988a20a3602b9fe1de0d2eda5f543dfb39346ed896ff22abb86aaac0eb"
       },
       "source_ref": [
         {
@@ -2533,6 +2543,15 @@
         "metric": "co_infection_rate"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "The second rate in the same respectively-ordered sentence belongs to PEDV/PDCoV."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2552,14 +2571,6 @@
           "top_section": "3. Results"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "The second rate in the same respectively-ordered sentence belongs to PEDV/PDCoV."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 7 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "3.7. Detection Results of the Clinical Samples",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2581,7 +2592,7 @@
       "claim_id": "C33",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:c5bc8fa506e49169",
-        "draft_id": "urn:local-nanopub:807b3e2e6c35cffa1787eeae3f16eb71a7157c24953d6849379bfcebc36fe8a7"
+        "draft_id": "urn:local-nanopub:4b0de02bb74a58b0a6388da012df18e8e2ce4e1214ca42efac9b1fd0a7e0de81"
       },
       "source_ref": [
         {
@@ -2606,6 +2617,15 @@
         "n": "3236"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "The sample count, region and collection window are stated in one sentence."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 8 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2625,14 +2645,6 @@
           "top_section": "4. Discussion"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "The sample count, region and collection window are stated in one sentence."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 8 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "4. Discussion",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2654,7 +2666,7 @@
       "claim_id": "C34",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:285268b7707635dc",
-        "draft_id": "urn:local-nanopub:43abdb8e6ec0da59a500da16e02a1e851b519b77afa97e6a88b9e01eaf2867d7"
+        "draft_id": "urn:local-nanopub:015fbc2fb8f263abbefe6340e091feae6d3446446f9a07b87964c13987c61da1"
       },
       "source_ref": [
         {
@@ -2678,6 +2690,15 @@
         "negation": "absence of reports, not absence of virus"
       },
       "status": "supported",
+      "confidence": {
+        "level": "medium",
+        "basis": "The sentence is a bounded negative statement; it is not rewritten as an absolute absence."
+      },
+      "semantic_review": {
+        "status": "reviewed",
+        "basis": "Quoted sentence compared with PDF page 9 and the surrounding paragraph; subject, direction and numbers checked against the quote."
+      },
+      "resolved_warnings": {},
       "evidence": [
         {
           "source_id": "paper1",
@@ -2697,14 +2718,6 @@
           "top_section": "4. Discussion"
         }
       ],
-      "confidence": {
-        "level": "medium",
-        "basis": "The sentence is a bounded negative statement; it is not rewritten as an absolute absence."
-      },
-      "semantic_review": {
-        "status": "reviewed",
-        "basis": "Quoted sentence compared with PDF page 9 and the surrounding paragraph; subject, direction and numbers checked against the quote."
-      },
       "section": "4. Discussion",
       "evidence_sufficiency": {
         "verdict": "sufficient",
@@ -2728,7 +2741,7 @@
       "claim_id": "C35",
       "identifiers": {
         "local_claim_urn": "urn:local-claim:c8bc6e1aa689520d",
-        "draft_id": "urn:local-nanopub:8ccb2aa1efe8c2d4ef93e0c19332117dac2496248f1ecd0d44ef68fd905f8e27"
+        "draft_id": "urn:local-nanopub:962b0acd435b14d823bfc2623a62200144e66e858d0ae7b8ef49dc463f91b36b"
       },
       "source_ref": [
         {
@@ -2864,9 +2877,9 @@
     "error_count": 0,
     "finding_count": 64,
     "commands": [
-      "python scripts/np_result.py finish --work work.json --map paper1=source_map.json --out out"
+      "python scripts/np_result.py finish --work work.json --map paper1=source_map.json --out ."
     ],
-    "notes": "Rebuilt from the published worked example with skill 2.1.0."
+    "notes": "Rebuilt from the published worked example with skill 2.2.1."
   },
   "extraction_metadata": {
     "work_file": "work.json",
@@ -2874,9 +2887,9 @@
     "error_count": 0,
     "finding_count": 64,
     "commands": [
-      "python scripts/np_result.py finish --work work.json --map paper1=source_map.json --out out"
+      "python scripts/np_result.py finish --work work.json --map paper1=source_map.json --out ."
     ],
-    "notes": "Rebuilt from the published worked example with skill 2.1.0."
+    "notes": "Rebuilt from the published worked example with skill 2.2.1."
   },
   "pending_reviews": [],
   "suppressed_duplicates": [],

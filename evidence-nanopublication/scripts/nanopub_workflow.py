@@ -526,27 +526,30 @@ def export_drafts(work, mappings, out_dir, visibility=None, emit_nq=False):
               'resolved_locations': resolved_locations, 'audit_status': result['status']}
     C.write_json(out_dir / 'audit.json', result)
     C.write_json(out_dir / 'claims.json', output)
-    with (out_dir / 'claims.jsonl').open('w', encoding='utf-8') as stream:
-        for claim in work['claims']:
-            claim_sources = sorted({ev.get('source_id') for ev in (claim.get('evidence') or [])
-                                    if isinstance(ev, dict)
-                                    and isinstance(ev.get('source_id'), str) and ev['source_id'] in sources})
-            stream.write(json.dumps({'claim': claim, 'draft_id': draft_ids.get(claim['id']),
-                                     'sources': [sources[sid] for sid in claim_sources],
-                                     'resolved_locations': resolved_locations[claim['id']]},
-                                    ensure_ascii=False) + '\n')
-    # The quad graph is written as JSON Lines by default: one JSON object per quad,
-    # machine-readable, and safe for hosts that allowlist text file extensions.
-    # Real N-Quads syntax stays available with --nq or via scripts/quads_to_nq.py.
-    with (out_dir / 'nanopubs.quads.jsonl').open('w', encoding='utf-8') as stream:
-        for quad in draft_quads:
-            stream.write(json.dumps(quad, ensure_ascii=False, sort_keys=True) + '\n')
+    # Line-oriented companions are written to the work directory only: two hosts have now
+    # rejected a text file for its extension (.nq in attempt 132140, .jsonl in attempt 133608),
+    # so everything that is delivered is .json/.md/.py/.txt.
+    C.write_json(out_dir / 'claims.rows.json',
+                 [{'claim': claim, 'draft_id': draft_ids.get(claim['id']),
+                   'sources': [sources[sid] for sid in sorted({ev.get('source_id')
+                                                               for ev in (claim.get('evidence') or [])
+                                                               if isinstance(ev, dict)
+                                                               and isinstance(ev.get('source_id'), str)
+                                                               and ev['source_id'] in sources})],
+                   'resolved_locations': resolved_locations[claim['id']]}
+                  for claim in work['claims']])
+    # The quad graph is a JSON array of quad records; scripts/quads_to_nq.py renders N-Quads
+    # from it, and --nq writes raw N-Quads for local use.
+    C.write_json(out_dir / 'nanopubs.quads.json', draft_quads)
     nq_path = out_dir / 'nanopubs.nq'
     if emit_nq:
         lines = quads_to_lines(draft_quads)
         nq_path.write_text('\n'.join(lines) + ('\n' if lines else ''), encoding='utf-8')
-    elif nq_path.exists():
-        nq_path.unlink()
+    else:
+        for stale in ('nanopubs.nq', 'nanopubs.quads.jsonl', 'claims.jsonl'):
+            leftover = out_dir / stale
+            if leftover.exists():
+                leftover.unlink()
     return result, draft_ids
 
 
@@ -652,8 +655,8 @@ def main():
         for entry in args.visibility:
             if '=' in entry:
                 input_paths.add(Path(entry.split('=', 1)[1]).resolve())
-        targets = [args.out_dir / name for name in ('audit.json', 'claims.json', 'claims.jsonl',
-                                                    'nanopubs.quads.jsonl', 'nanopubs.nq')]
+        targets = [args.out_dir / name for name in ('audit.json', 'claims.json', 'claims.rows.json',
+                                                    'nanopubs.quads.json', 'nanopubs.nq')]
         if any(target.resolve() in input_paths for target in targets):
             raise ValueError('Output would overwrite an input.')
         visibility = load_visibility(args.visibility, mappings)

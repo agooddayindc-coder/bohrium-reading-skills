@@ -1,7 +1,7 @@
 # Extraction report: worked-example-vetsci-2022
 
 - Status: **success** — Every required record passed automated checks and every claim carries an explicit review basis; unresolved source findings are listed in `unresolved` and do not make the deliverable incomplete.
-- Skill: evidence-nanopublication 2.2.0
+- Skill: evidence-nanopublication 2.2.1
 - Claims: 35 (supported: 35)
 - Source: A Quadruplex qRT-PCR for Differential Detection of Four Porcine Enteric Coronaviruses (2022) doi:10.3390/vetsci9110634
 - Block coverage: 9/15 (0.6)

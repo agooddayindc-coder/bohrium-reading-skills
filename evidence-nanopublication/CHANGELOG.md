@@ -3,12 +3,51 @@
 Version numbers track `SKILL.md` frontmatter and `np_common.SKILL_VERSION`. Each entry says
 what changed and which failure it was answering.
 
+## 2.2.1 — the second preflight rejection, and the end of that whole class
+
+Attempt 133608 was rejected before it ran, for the second time in two attempts and for the
+same reason with a different extension:
+
+```text
+outputs/benchmark/claims-20.jsonl 属于不支持的文件类型（unsupported Skill resource）
+```
+
+`.nq` was rejected in 132140, `.jsonl` in 133608. My `preflight.py` had guessed the allowlist
+and guessed wrong, which is worse than not checking at all: it printed `PASS` on a bundle the
+host then discarded. The allowlist is now derived from what actually happened rather than
+from what seemed likely:
+
+- **Allowed:** `.md`, `.markdown`, `.txt`, `.json`, `.py` — the types that have survived
+  preflight, plus `--allow` for anything a user has tested themselves.
+- **Rejected, encoded as blocking:** `.nq`, `.jsonl`, `.ttl`, `.trig`, `.rdf` and the binary
+  formats, each with the attempt that proved it.
+- **No extensionless files at all:** `LICENSE` is now `LICENSE.txt`. The 132140 rejection
+  named only `.nq`; whether the validator stops at the first offender is unknown, so the
+  bundle no longer contains anything it has to tolerate.
+
+Everything delivered is now `.json`, `.md`, `.py` or `.txt`:
+
+| was | now |
+|---|---|
+| `drafts/nanopubs.quads.jsonl` | `drafts/nanopubs.quads.json` (array of quad records) |
+| `drafts/claims.jsonl` | `drafts/claims.rows.json` (one record per claim) |
+| `candidates.jsonl` | `candidates.json` (array; `.jsonl` still readable on input) |
+| `agent_claims.jsonl` | `agent_claims.json` (array; `.jsonl` still readable on input) |
+| `benchmark/*.jsonl` | `benchmark/*.json` |
+| `LICENSE` | `LICENSE.txt` |
+
+Readers accept both shapes, so an agent that writes JSON Lines by habit still works;
+writers emit JSON arrays, so the deliverable cannot be rejected for its extension.
+
+New assertions: the draft directory contains only allowed extensions, and `preflight.py`
+blocks both `.nq` and `.jsonl`.
+
 ## 2.2.0 — preflight risk, criteria, and evidence of both
 
 **Bundle safety (this is why the version exists).** The previous attempt was rejected before
 it ran: a plain-text `.nq` file was not an accepted Skill resource type, and the whole bundle
 was discarded without entering the sandbox. Draft graphs are now written as
-`drafts/nanopubs.quads.jsonl` (one JSON object per quad). Raw N-Quads remain available with
+`drafts/nanopubs.quads.json` (a JSON array of quad records). Raw N-Quads remain available with
 `np_result.py finish --nq` or `scripts/quads_to_nq.py`. `scripts/preflight.py` checks file
 count, per-file and total size, strict UTF-8, symlinks and extension allowlists before upload,
 so the same rejection cannot happen twice for the same reason.

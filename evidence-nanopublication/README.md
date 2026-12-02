@@ -29,7 +29,7 @@ down as a review basis instead of being implied.
    without suppressing an otherwise exact claim.
 6. **Delivery** — `result.json` with `case_id`, the contract's fields and a machine-readable
    `verification` block, plus `audit.json`, `coverage.json`, `result_report.md` and a quad
-   graph in JSON Lines.
+   graph as a JSON array of quad records.
 7. **Self-check** — `preflight.py` validates the submission against the host's file limits
    *before* upload, which is the failure that already cost an entire attempt once.
 
@@ -49,10 +49,10 @@ esac
 python $S/nanopub_workflow.py init --map paper1=/app/work/source.json \
   --case /input/case.json --out /app/work/work.json
 python $S/np_prepare.py candidates --map paper1=/app/work/source.json \
-  --out /app/work/candidates.jsonl --max 60
-# read candidates.jsonl, write /app/work/agent_claims.jsonl
+  --out /app/work/candidates.json --max 60
+# read candidates.json, write /app/work/agent_claims.json
 python $S/np_prepare.py assemble --work /app/work/work.json \
-  --candidates /app/work/candidates.jsonl --claims /app/work/agent_claims.jsonl \
+  --candidates /app/work/candidates.json --claims /app/work/agent_claims.json \
   --out /app/work/work.json
 python $S/np_result.py finish --work /app/work/work.json \
   --map paper1=/app/work/source.json --case /input/case.json --out /app/output
@@ -62,7 +62,7 @@ python $S/preflight.py --root /app/output
 ```
 
 `finish` writes `result.json`, `audit.json`, `coverage.json`, `result_report.md` and
-`drafts/` (`claims.json`, `claims.jsonl`, `nanopubs.quads.jsonl`). If `audit.json` has
+`drafts/` (`claims.json`, `claims.rows.json`, `nanopubs.quads.json`). If `audit.json` has
 errors, fix the work file and rerun; never hand-edit `result.json`.
 
 ## Output files
@@ -73,16 +73,16 @@ errors, fix the work file and rerun; never hand-edit `result.json`.
 | `audit.json` | every finding with severity, code, claim id and detail |
 | `coverage.json` | result-like blocks with no bound claim, by section |
 | `result_report.md` | one-page human summary |
-| `drafts/nanopubs.quads.jsonl` | one JSON object per RDF quad: subject, predicate, object, literal flag, graph, claim id |
-| `drafts/claims.json` / `.jsonl` | reviewed claims with `draft_id` and resolved locations |
+| `drafts/nanopubs.quads.json` | an array of quad records: subject, predicate, object, literal flag, graph, claim id |
+| `drafts/claims.json` / `claims.rows.json` | reviewed claims with `draft_id` and resolved locations, as one object and as one record per claim |
 
-**Why JSON Lines and not `.nq`.** A plain-text `.nq` file was rejected once as an
-unsupported Skill resource type, and the attempt was discarded before it ran. The quad graph
-is therefore shipped as `nanopubs.quads.jsonl`, which any host accepts, and real N-Quads are
-one command away:
+**Why `.json` and not `.nq` or `.jsonl`.** Two attempts were discarded at preflight for a
+file extension: `.nq` in attempt 132140 and `.jsonl` in attempt 133608. Neither reached the
+sandbox. Everything delivered is therefore `.json`, `.md`, `.py` or `.txt` — the quad graph
+is a JSON array — and real N-Quads are one command away:
 
 ```bash
-python $S/quads_to_nq.py /app/output/drafts/nanopubs.quads.jsonl -o nanopubs.nq
+python $S/quads_to_nq.py /app/output/drafts/nanopubs.quads.json -o nanopubs.nq
 # or: python $S/np_result.py finish ... --nq
 ```
 
@@ -120,7 +120,7 @@ python $S/quads_to_nq.py /app/output/drafts/nanopubs.quads.jsonl -o nanopubs.nq
 SKILL.md                     operating instructions for the agent
 README.md                    this file
 CHANGELOG.md                 what changed between versions, and why
-LICENSE
+LICENSE.txt
 GITHUB_URL.txt
 references/method.md         granularity and sufficiency criteria, relation rules, boundaries
 references/field-guide.md    field dictionary and review vocabulary
@@ -138,7 +138,7 @@ scripts/nanopub_workflow.py  init, audit, coverage, quad drafts
 scripts/np_result.py         contract-aware result.json, reports, contract check
 scripts/doctor.py            environment and input preflight
 scripts/preflight.py         submission file-type and size preflight
-scripts/quads_to_nq.py       JSON Lines quads -> N-Quads
+scripts/quads_to_nq.py       quad array -> N-Quads
 scripts/selftest.py          35 offline assertions
 scripts/check_examples.py    validates the 24 atomicity examples
 benchmark/                   labelled sets, 20 claim samples, 20 questions, measurements, RESULTS.md
