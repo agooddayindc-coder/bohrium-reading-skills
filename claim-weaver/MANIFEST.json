@@ -16,8 +16,8 @@
     },
     {
       "path": "examples/cards.json",
-      "bytes": 11123,
-      "sha256": "c7c53de6135d28677c094ecfedf0853159d5eda3b17844adeae5056efcf521ba"
+      "bytes": 10851,
+      "sha256": "36b3b81c9c365f8b4b6a6d3ecf41df20132b9912385b216adaae18a1da5ba884"
     },
     {
       "path": "examples/demo.py",
