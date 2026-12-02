@@ -1,0 +1,272 @@
+{
+  "notice": "Twenty fictional teaching cards authored for this skill. These are not real scientific results, official cases, hidden answers or model-comparison evidence.",
+  "cards": [
+    {
+      "id": "C01",
+      "source": "At 25 °C, catalyst L raised conversion from 42% to 61% compared with the uncatalysed reaction; selectivity was 90%.",
+      "text": "At 25 °C, catalyst L raised conversion from 42% to 61% compared with the uncatalysed reaction.",
+      "subject": "catalyst L",
+      "relation": "increases",
+      "object": "conversion",
+      "qualifiers": {
+        "temperature": "25 °C",
+        "comparator": "uncatalysed reaction",
+        "baseline": "42%",
+        "value": "61%"
+      },
+      "lesson": "Separate conversion from selectivity; retain comparator and temperature.",
+      "fragments": [
+        "At 25 °C, catalyst L raised conversion from 42% to 61% compared with the uncatalysed reaction"
+      ]
+    },
+    {
+      "id": "C02",
+      "source": "At 25 °C, catalyst L raised conversion from 42% to 61% compared with the uncatalysed reaction; selectivity was 90%.",
+      "text": "At 25 °C, the catalyst L reaction had 90% selectivity.",
+      "subject": "catalyst L reaction selectivity",
+      "relation": "measured_as",
+      "object": "90%",
+      "qualifiers": {
+        "temperature": "25 °C"
+      },
+      "lesson": "An independent outcome gets its own card; the contextual sentence identifies the reaction.",
+      "fragments": [
+        "At 25 °C, catalyst L",
+        "selectivity was 90%."
+      ]
+    },
+    {
+      "id": "C03",
+      "source": "Films P and Q had tensile strengths of 18 MPa and 27 MPa, respectively, at 20 °C.",
+      "text": "At 20 °C, film P had a tensile strength of 18 MPa.",
+      "subject": "film P tensile strength",
+      "relation": "measured_as",
+      "object": "18 MPa",
+      "qualifiers": {
+        "temperature": "20 °C"
+      },
+      "lesson": "Resolve respectively: first material maps to first value."
+    },
+    {
+      "id": "C04",
+      "source": "Films P and Q had tensile strengths of 18 MPa and 27 MPa, respectively, at 20 °C.",
+      "text": "At 20 °C, film Q had a tensile strength of 27 MPa.",
+      "subject": "film Q tensile strength",
+      "relation": "measured_as",
+      "object": "27 MPa",
+      "qualifiers": {
+        "temperature": "20 °C"
+      },
+      "lesson": "Resolve respectively without reversing the material/value mapping."
+    },
+    {
+      "id": "C05",
+      "source": "In 60 surveyed plots, canopy cover was associated with soil moisture; the survey did not test a causal mechanism.",
+      "text": "In 60 surveyed plots, canopy cover was associated with soil moisture.",
+      "subject": "canopy cover",
+      "relation": "associated_with",
+      "object": "soil moisture",
+      "qualifiers": {
+        "sample": "60 plots",
+        "design": "survey"
+      },
+      "lesson": "Keep association distinct from causation.",
+      "fragments": [
+        "In 60 surveyed plots, canopy cover was associated with soil moisture"
+      ]
+    },
+    {
+      "id": "C06",
+      "source": "The survey did not test a causal mechanism linking canopy cover and soil moisture.",
+      "text": "The canopy-cover survey did not test a causal mechanism linking cover and soil moisture.",
+      "subject": "canopy-cover survey",
+      "relation": "has_limitation",
+      "object": "causal mechanism not tested",
+      "qualifiers": {
+        "domain": "canopy cover and soil moisture"
+      },
+      "lesson": "A stated untested mechanism is not a negative causal result."
+    },
+    {
+      "id": "C07",
+      "source": "At day 14, the seedling-height difference between watered and control groups was not statistically significant (p = 0.31).",
+      "text": "At day 14, no statistically significant seedling-height difference was detected between watered and control groups (p = 0.31).",
+      "subject": "watered versus control seedlings",
+      "relation": "no_detectable_difference",
+      "object": "height",
+      "qualifiers": {
+        "time": "day 14",
+        "p": "0.31",
+        "interpretation": "not evidence of equivalence"
+      },
+      "lesson": "Nonsignificance does not establish equivalence or a zero effect."
+    },
+    {
+      "id": "C08",
+      "source": "In the coastal sample, estimated mean salinity was 31.4 PSU (95% CI 30.8–32.0 PSU).",
+      "text": "In the coastal sample, estimated mean salinity was 31.4 PSU with a 95% CI of 30.8–32.0 PSU.",
+      "subject": "coastal sample mean salinity",
+      "relation": "measured_as",
+      "object": "31.4 PSU (95% CI 30.8–32.0 PSU)",
+      "qualifiers": {
+        "population": "coastal sample"
+      },
+      "lesson": "An estimate and its uncertainty interval remain one assertion."
+    },
+    {
+      "id": "C09",
+      "source": "Of 75 inspected leaves, 9 carried visible lesions.",
+      "text": "Visible lesions occurred on 9 of 75 inspected leaves.",
+      "subject": "visible lesions",
+      "relation": "detected_in",
+      "object": "9 of 75 inspected leaves",
+      "qualifiers": {
+        "unit": "leaves",
+        "sampling_scope": "inspected sample"
+      },
+      "lesson": "Keep the denominator and counting unit; do not infer plant-level prevalence."
+    },
+    {
+      "id": "C10",
+      "source": "Sensor R detected methane at 4 ppm under dry laboratory conditions.",
+      "text": "Sensor R detected methane at 4 ppm under dry laboratory conditions.",
+      "subject": "sensor R",
+      "relation": "used_for",
+      "object": "methane detection at 4 ppm",
+      "qualifiers": {
+        "environment": "dry laboratory"
+      },
+      "lesson": "Detection at a concentration does not establish a general detection limit."
+    },
+    {
+      "id": "C11",
+      "source": "The numerical solver used a time step of 0.002 s in simulation S1.",
+      "text": "Simulation S1 used a numerical-solver time step of 0.002 s.",
+      "subject": "simulation S1 solver time step",
+      "relation": "measured_as",
+      "object": "0.002 s",
+      "qualifiers": {
+        "run": "S1"
+      },
+      "lesson": "A configuration parameter is not a measured physical outcome."
+    },
+    {
+      "id": "C12",
+      "source": "In run S2, the numerical solver used a time step of 0.001 s.",
+      "text": "Simulation S2 used a numerical-solver time step of 0.001 s.",
+      "subject": "simulation S2 solver time step",
+      "relation": "measured_as",
+      "object": "0.001 s",
+      "qualifiers": {
+        "run": "S2"
+      },
+      "lesson": "Preserve run identity; do not merge different conditions."
+    },
+    {
+      "id": "C13",
+      "source": "In the held-out basin, model H achieved an RMSE of 2.6 mm per day for rainfall prediction.",
+      "text": "Model H achieved an RMSE of 2.6 mm per day for rainfall prediction in the held-out basin.",
+      "subject": "model H rainfall prediction RMSE",
+      "relation": "measured_as",
+      "object": "2.6 mm per day",
+      "qualifiers": {
+        "evaluation": "held-out basin"
+      },
+      "lesson": "Evaluation-domain qualifiers prevent unsupported generalization."
+    },
+    {
+      "id": "C14",
+      "source": "The authors hypothesised that pore collapse might explain the reduced flux; no structural measurements were made.",
+      "text": "The authors hypothesised that pore collapse might explain reduced flux, without structural measurements.",
+      "subject": "pore collapse",
+      "relation": "other",
+      "relation_detail": "hypothesised explanation for",
+      "object": "reduced flux",
+      "qualifiers": {
+        "modality": "author hypothesis",
+        "limitation": "no structural measurements"
+      },
+      "status": "inferred",
+      "polarity": "uncertain",
+      "role": "indirect",
+      "lesson": "Do not publish an author's proposed mechanism as an observed cause."
+    },
+    {
+      "id": "C15",
+      "source": "The experiment reports conductivity but does not report material density.",
+      "text": "The material density was 3.1 g/cm³.",
+      "subject": "material density",
+      "relation": "measured_as",
+      "object": "3.1 g/cm³",
+      "qualifiers": {},
+      "status": "unsupported",
+      "role": "indirect",
+      "lesson": "Keep the unsupported proposition and its missing-evidence reason; do not export a supported draft."
+    },
+    {
+      "id": "C16",
+      "source": "The reactor operated at 50 °C, not 80 °C, during the reported experiment.",
+      "text": "The reactor operated at 80 °C during the reported experiment.",
+      "subject": "reported reactor temperature",
+      "relation": "measured_as",
+      "object": "80 °C",
+      "qualifiers": {
+        "experiment": "reported experiment"
+      },
+      "status": "contradicted",
+      "role": "contradicts",
+      "lesson": "Explicit counterevidence remains visible and blocks supported export."
+    },
+    {
+      "id": "C17",
+      "source": "In version 1, the fitted coefficient for condition B was 0.7.",
+      "text": "Version 1 reported a fitted coefficient of 0.7 for condition B.",
+      "subject": "condition B fitted coefficient",
+      "relation": "measured_as",
+      "object": "0.7",
+      "qualifiers": {
+        "version": "1"
+      },
+      "lesson": "Retain version provenance rather than silently replacing an earlier result."
+    },
+    {
+      "id": "C18",
+      "source": "In corrected version 2, the fitted coefficient for condition B was 0.9.",
+      "text": "Corrected version 2 reported a fitted coefficient of 0.9 for condition B.",
+      "subject": "condition B fitted coefficient",
+      "relation": "measured_as",
+      "object": "0.9",
+      "qualifiers": {
+        "version": "corrected version 2"
+      },
+      "lesson": "The corrected result is a separate version-scoped assertion."
+    },
+    {
+      "id": "C19",
+      "source": "The diagram caption names the north and south sites; the numerical plot is unavailable.",
+      "text": "The north site had a higher flux than the south site.",
+      "subject": "north versus south site",
+      "relation": "increases",
+      "object": "flux",
+      "qualifiers": {
+        "visual_data": "unavailable"
+      },
+      "status": "uncertain",
+      "role": "indirect",
+      "lesson": "A group-name caption cannot substantiate an unseen numerical comparison."
+    },
+    {
+      "id": "C20",
+      "source": "Under nitrogen, the blue-emitting film had a peak wavelength of 460 nm after 6 hours.",
+      "text": "在氮气环境下，该蓝光薄膜在 6 小时后的峰值波长为 460 nm。",
+      "subject": "蓝光薄膜峰值波长",
+      "relation": "measured_as",
+      "object": "460 nm",
+      "qualifiers": {
+        "environment": "氮气",
+        "time": "6 小时"
+      },
+      "lesson": "Translate the assertion while keeping the exact original-language evidence."
+    }
+  ]
+}

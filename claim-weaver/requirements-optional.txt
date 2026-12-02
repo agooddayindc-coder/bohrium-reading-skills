@@ -1,0 +1,5 @@
+# Core text workflow uses only Python >=3.9 standard library.
+# Install only the extras needed for PDF, JSON Schema and independent RDF checks.
+PyMuPDF>=1.24,<3
+jsonschema>=4.20,<5
+rdflib>=7,<8

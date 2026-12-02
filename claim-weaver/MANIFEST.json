@@ -1,0 +1,108 @@
+{
+  "skill": "claim-weaver",
+  "version": "1.0.0",
+  "challenge_id": "product-arena-09-0e8befd4",
+  "notice": "Hashes cover every payload file except MANIFEST.json itself.",
+  "files": [
+    {
+      "path": "agents/openai.yaml",
+      "bytes": 343,
+      "sha256": "d8a59885be77d4cca56305280858f082047c39be414ddb1d01d338095fc0229f"
+    },
+    {
+      "path": "DESIGN.md",
+      "bytes": 3927,
+      "sha256": "542159b472564b0c80309c515cca04fb0189cea902b30b3ae2e9b5a6b5073576"
+    },
+    {
+      "path": "examples/cards.json",
+      "bytes": 11123,
+      "sha256": "c7c53de6135d28677c094ecfedf0853159d5eda3b17844adeae5056efcf521ba"
+    },
+    {
+      "path": "examples/demo.py",
+      "bytes": 4575,
+      "sha256": "6e3ee480b2f4d1e6b16791ac4d71cc53468e2fce69f6ed4553f5ffa636e50ae9"
+    },
+    {
+      "path": "examples/query.sparql",
+      "bytes": 311,
+      "sha256": "8c00794b46918235fbf641e0b81801da366bda016c42ad5967d9e538babbb65b"
+    },
+    {
+      "path": "GITHUB_URL.txt",
+      "bytes": 93,
+      "sha256": "4d4b847b48596442c74fb31e9d484cd05905e21d57330c7e73b8e8db94b906cf"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1238,
+      "sha256": "34024eb7bd1bf6cf4f4c9068e63642a32d70670cc4ffe47a4dacb9474aad5c15"
+    },
+    {
+      "path": "README.md",
+      "bytes": 6087,
+      "sha256": "c2c7fd4074536c35f704676e4e068f6d0a32f4aa049b4cd9445fed5f32ce6ff3"
+    },
+    {
+      "path": "references/extraction.md",
+      "bytes": 3786,
+      "sha256": "82eb6ee8e74e0c267f1aa54ecd8b13dec090829677c07ba711955bd547f6d6dc"
+    },
+    {
+      "path": "references/fields.md",
+      "bytes": 4138,
+      "sha256": "6c491d6b21d7f448b6255d2859be28032965e70ac55b72466fc8e7a7240cd122"
+    },
+    {
+      "path": "references/output.md",
+      "bytes": 2905,
+      "sha256": "091c2146d7b83f3eb2c73d8c946df85c3b85c053d2c611a4fe2c26e8f7c466ba"
+    },
+    {
+      "path": "requirements-optional.txt",
+      "bytes": 194,
+      "sha256": "4b943cdbfae6a202dea74e0a5f25ce86197cad87976fec1debf07557a7af9e34"
+    },
+    {
+      "path": "scripts/audit.py",
+      "bytes": 12888,
+      "sha256": "a4d91c2fd0aa6e676ac04c158c9f2ead542643cad9d95125c29471e507c0a107"
+    },
+    {
+      "path": "scripts/claim_weaver.py",
+      "bytes": 8099,
+      "sha256": "f42244801f290ad228c66de3c3b9e242f1104b9210a006a24c1b22f91e489a8e"
+    },
+    {
+      "path": "scripts/contract.py",
+      "bytes": 3268,
+      "sha256": "337a4cfcdab80b487a2a93e29e16214b9721d369bd4c39e14261f8a4c9f34b6d"
+    },
+    {
+      "path": "scripts/rdf_export.py",
+      "bytes": 3594,
+      "sha256": "a765393c0797c9bafd31579983ccb91dcf21c4c8b627010f7950b484b9f092d2"
+    },
+    {
+      "path": "scripts/source_map.py",
+      "bytes": 4637,
+      "sha256": "68d885067a506293c149343dcffe69e0fb2ff87c1feeec517e42c4bebf79594c"
+    },
+    {
+      "path": "SKILL.md",
+      "bytes": 9502,
+      "sha256": "a5268830a22e13fe83c044bc5aad531cfc9e075169bb5064b6e14a19905793b1"
+    },
+    {
+      "path": "tests/test_pipeline.py",
+      "bytes": 17214,
+      "sha256": "8a85db35b12c38624cd8e583a832e7148481686e126b4007e4c31bb19bd864f2"
+    },
+    {
+      "path": "VALIDATION.md",
+      "bytes": 2359,
+      "sha256": "40626680c8d944d01772beaa9bb15cd4900186abbc903147f224bda478a1ced0"
+    }
+  ]
+}

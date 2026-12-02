@@ -1,0 +1,4 @@
+interface:
+  display_name: "Claim Weaver · 原子断言与证据链"
+  short_description: "将论文结论拆为独立断言，绑定精确引文与来源，并导出可复核的知识草稿"
+  default_prompt: "使用 $claim-weaver 从所给论文提取独立断言，保留限定条件、精确证据和来源，并导出结构化草稿。"

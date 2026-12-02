@@ -1,0 +1,8 @@
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX cw: <urn:claim-weaver:vocab:>
+SELECT ?graph ?text ?relation ?polarity ?qualifiers WHERE {
+  GRAPH ?graph {
+    ?statement a rdf:Statement ; rdf:predicate ?relation ; cw:text ?text ;
+      cw:polarity ?polarity ; cw:qualifiers ?qualifiers .
+  }
+}
